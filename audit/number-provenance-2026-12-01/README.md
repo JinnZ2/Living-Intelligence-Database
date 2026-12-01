@@ -44,3 +44,12 @@ Signals on a row (not classes): `PRECISION_EXCESS` (2+ decimals on a dimensionle
 - Numbers in `.py` constants and thresholds (the 2026-11-10 default sweep covered verdict cores in 28 repos).
 - Superseded provenance folders (`v0_superseded`, `v1_superseded`), skipped on purpose.
 - Whether any value is *correct*. A sourced value can still be wrong. This pass only marks missing support.
+
+## Efficiency scope (added 2026-12-01, PROPOSED)
+
+`efficiency = useful_out / total_in` means something only with every part named. Two slots added to every row, VOID until filled:
+
+- `boundary`: where `total_in` is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number.
+- `environment_window`: the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply.
+
+Signal `EFFICIENCY_SCOPE_MISSING`: the key names an efficiency and `boundary`, `environment_window`, `units` and the goal ("useful to whom") are not stated. This repo: 242 rows.

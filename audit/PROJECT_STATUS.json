@@ -132,5 +132,22 @@
   "next_action": "Await oldest-first turn; then register baseline, work order, acceptance contract and required source artifacts.",
   "setup_metadata_limitations": [],
   "errors": [],
-  "repository_local_status_url": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/main/audit/PROJECT_STATUS.json"
+  "repository_local_status_url": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/main/audit/PROJECT_STATUS.json",
+  "scoped_passes": [
+    {
+      "name": "number-provenance-2026-12-01",
+      "kind": "scoped instrument pass (not a protocol stage)",
+      "status": "PROPOSED",
+      "register": "audit/number-provenance-2026-12-01/register.json",
+      "counts": {
+        "ontology:FALSE_POSITIVE": 1,
+        "ontology:UNSOURCED": 224,
+        "provenance:LABEL_WITHOUT_SOURCE": 214,
+        "provenance:UNSOURCED": 11
+      },
+      "efficiency_scope_missing": 242,
+      "observed_at": "2026-12-01T23:40:02.031805Z",
+      "note": "Marks unsourced numbers and evidence labels without sources. Does not change audit_phase or any completeness field."
+    }
+  ]
 }
