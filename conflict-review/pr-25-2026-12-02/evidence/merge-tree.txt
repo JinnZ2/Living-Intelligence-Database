@@ -1,0 +1,8 @@
+a58b5c0ad8f3c145c5ea331b4397ca1e190974e7
+100644 73223460f88cb1efe2d9e06614e9c1a6f1ddccf2 1	registry/DECLARED.json
+100644 8d91717ba268d28e17f9ce92d59d3a615c66ce00 2	registry/DECLARED.json
+100644 7518c3e8d314c3439e7eec1c2723c3e658ae7401 3	registry/DECLARED.json
+
+Auto-merging registry/DECLARED.json
+CONFLICT (content): Merge conflict in registry/DECLARED.json
+Auto-merging registry/sources.json

@@ -1,0 +1,29 @@
+main ontology/animal/bee.json sha256=c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9
+04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb:provenance/BE.json:18:    "entity_file_sha256": "c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9",
+04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb:provenance/BE.json:45:    "entity_file_sha256": "c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9",
+04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb:provenance/BE.json:72:    "entity_file_sha256": "c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9",
+04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb:provenance/BE.json:99:    "entity_file_sha256": "c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9",
+04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb:provenance/BE.json:126:    "entity_file_sha256": "c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9",
+04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb:provenance/BE.json:153:    "entity_file_sha256": "c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9",
+original ontology/animal/bee.json sha256=d56b63acffadc1d04bab9efaa30b87b43cb3b7f6e74c45f7b79cbb136fcc04fb
+72e6831fcc5699e2e29e6659cdcf7d61c44e1863:provenance/BE.json:181:    "entity_file_sha256": "d56b63acffadc1d04bab9efaa30b87b43cb3b7f6e74c45f7b79cbb136fcc04fb",
+main provenance/BE.json sha256=9ee458c3d00303aa6ed02d7fc6a521f4320a21d254ebdfef5a2ba6b3161141d3
+No literal full-hash hits.
+original provenance/BE.json sha256=457540189ed3771219d3abb241c2adad10e47aed3deaff23ba887e1d1bf48398
+No literal full-hash hits.
+main provenance/INDEX.json sha256=9e7e240224047a9d65244b05d7f749d0a1b9bbf3073496f56d76840dff843b23
+No literal full-hash hits.
+original provenance/INDEX.json sha256=dc676ae60f69966afc2581b6bbbddc0487d7c84405c46337220d4b57d0e3d6c7
+No literal full-hash hits.
+main registry/DECLARED.json sha256=e3ddabd88bebf15a270b65a95f617d0d157976bfe26e059413acfd0c0095bed6
+No literal full-hash hits.
+original registry/DECLARED.json sha256=50a47d75cab80d728b5f4779b600a60c8cfd1407f2abcc9a49d5b1583bbf13fb
+No literal full-hash hits.
+main registry/sources.json sha256=e5ced39a807e8ad8e02c2427923a716d568e88e5d4d92b99de14b84dc4d295da
+No literal full-hash hits.
+original registry/sources.json sha256=ed046dbabdfa5ec15cfb3149cfdae2e6c00afe93fdbcebfe8a27e4bf7dabd0be
+No literal full-hash hits.
+main audit/2026-11-24/reference/trace_check.py sha256=bd0213d05063a4cb21683ebf1caf95245702ba3ed70d9083c184f0b10e56a2af
+No literal full-hash hits.
+original audit/2026-11-24/reference/trace_check.py sha256=b741ccf35026727c8909b8606f4a32e3fdc4b7dbb5f81ec20cf5ce6b937accb8
+No literal full-hash hits.
