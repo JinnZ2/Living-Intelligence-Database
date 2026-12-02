@@ -1,0 +1,8 @@
+BRANCH intake/weekly-2026-11-10
+{"ref":"refs/heads/intake/weekly-2026-11-10","node_id":"REF_kwDOPVpw_9oAI3JlZnMvaGVhZHMvaW50YWtlL3dlZWtseS0yMDI2LTExLTEw","url":"https://api.github.com/repos/JinnZ2/Living-Intelligence-Database/git/refs/heads/intake/weekly-2026-11-10","object":{"sha":"711d64e7c22a9ec80d89bc7a6214672df70c4596","type":"commit","url":"https://api.github.com/repos/JinnZ2/Living-Intelligence-Database/git/commits/711d64e7c22a9ec80d89bc7a6214672df70c4596"}} registry/DECLARED.json | 57 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ registry/sources.json  | 16 ++++++++++++++
+ 2 files changed, 73 insertions(+)
+BRANCH review/intake-weekly-2026-11-24-machine-reading
+{"ref":"refs/heads/review/intake-weekly-2026-11-24-machine-reading","node_id":"REF_kwDOPVpw_9oAOnJlZnMvaGVhZHMvcmV2aWV3L2ludGFrZS13ZWVrbHktMjAyNi0xMS0yNC1tYWNoaW5lLXJlYWRpbmc","url":"https://api.github.com/repos/JinnZ2/Living-Intelligence-Database/git/refs/heads/review/intake-weekly-2026-11-24-machine-reading","object":{"sha":"04c56e376b9daa85d3b84086f430bf20bbda9276","type":"commit","url":"https://api.github.com/repos/JinnZ2/Living-Intelligence-Database/git/commits/04c56e376b9daa85d3b84086f430bf20bbda9276"}} registry/DECLARED.json | 57 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ registry/sources.json  | 16 ++++++++++++++
+ 2 files changed, 73 insertions(+)

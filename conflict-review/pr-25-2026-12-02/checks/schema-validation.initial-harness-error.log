@@ -1,0 +1,33 @@
+PASS schema structure schemas/attribute_reading.schema.json
+PASS schema structure schemas/cycle_registry.schema.json
+PASS schema structure schemas/reference_trace.schema.json
+PASS schema structure schemas/translation_loss_blocks.schema.json
+PASS schema structure schemas/pinned/reference_trace.0.1.0+status_history.schema.json
+PASS schema structure schemas/pinned/reference_trace.0.3.0.schema.json
+PASS schema structure schemas/pinned/reference_trace.0.4.0.schema.json
+FAIL registry/attribute_readings.json records 11 errors 22
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+Additional properties are not allowed ('claim', 'claim_support', 'date', 'entity', 'field', 'number_support', 'read', 'reader', 'readings_by', 'status', 'status_rule', 'value', 'works' were unexpected)
+'readings' is a required property
+FAIL registry/confidence_records.json records 1 errors 1
+Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)
+schemas 7

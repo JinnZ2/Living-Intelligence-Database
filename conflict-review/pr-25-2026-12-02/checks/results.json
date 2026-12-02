@@ -1,0 +1,206 @@
+[
+  {
+    "check": "preservation",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "conflict-review/pr-25-2026-12-02/check_preservation.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/preservation.log"
+  },
+  {
+    "check": "reference_canonical",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "audit/2026-11-24/reference/run_all.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 1,
+    "status": "FAIL",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_canonical.log"
+  },
+  {
+    "check": "reference_named_alternate",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "audit/2026-11-24/reference/run_all.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": {
+      "LID_ENTITY_FILE": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo/conflict-review/pr-25-2026-12-02/snapshots/original-head/ontology/animal/bee.json",
+      "LID_BEE": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo/conflict-review/pr-25-2026-12-02/snapshots/original-head/ontology/animal/bee.json"
+    },
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_named_alternate.log"
+  },
+  {
+    "check": "reference_original_frozen",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "audit/2026-11-24/reference/run_all.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/original-sandbox",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_original_frozen.log"
+  },
+  {
+    "check": "trace_selftest",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "audit/2026-11-24/reference/trace_check.py",
+      "--selftest"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/trace_selftest.log"
+  },
+  {
+    "check": "cycles",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/cycles_check.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/cycles.log"
+  },
+  {
+    "check": "cycles_selftest",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/cycles_check.py",
+      "--selftest"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/cycles_selftest.log"
+  },
+  {
+    "check": "phase",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/phase_check.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/phase.log"
+  },
+  {
+    "check": "phase_selftest",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/phase_check.py",
+      "--selftest"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/phase_selftest.log"
+  },
+  {
+    "check": "process_form",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/process_form.py"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/process_form.log"
+  },
+  {
+    "check": "process_form_selftest",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/process_form.py",
+      "--selftest"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/process_form_selftest.log"
+  },
+  {
+    "check": "pilot_check",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/pilot_process_form.py",
+      "--check"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/pilot_check.log"
+  },
+  {
+    "check": "extraction_check",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/extract_deviation.py",
+      "--check"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/extraction_check.log"
+  },
+  {
+    "check": "extraction_selftest",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/extract_deviation.py",
+      "--selftest"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/extraction_selftest.log"
+  },
+  {
+    "check": "provenance_stale",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/provenance_chain.py",
+      "stale"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/provenance_stale.log"
+  },
+  {
+    "check": "provenance_selftest",
+    "command": [
+      "/home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python",
+      "scripts/provenance_chain.py",
+      "--selftest"
+    ],
+    "cwd": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo",
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/provenance_selftest.log"
+  }
+]

@@ -1,0 +1,5 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/pilot_process_form.py --check
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+stored pilot record matches a rebuild from the trace: yes
+
+EXIT 0

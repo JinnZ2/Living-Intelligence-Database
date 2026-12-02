@@ -1,0 +1,11 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/phase_check.py
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+subjects: 2   carried items: 1   schema pass: RUN
+  SALMON  being_tense None
+    now      CY_SALMON_LIFE / spawning   observed_at None
+    carried  CY_SALMON_LIFE / juvenile -> geomagnetic imprint   still_acting yes   status PROPOSED (unsourced)
+  BE.hexagonal_cell_efficiency  being_tense None
+recorded gaps (0):
+violations (0):
+
+EXIT 0

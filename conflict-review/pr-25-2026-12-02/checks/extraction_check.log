@@ -1,0 +1,5 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/extract_deviation.py --check
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+registry/confidence_records.json matches a fresh extraction: yes
+
+EXIT 0

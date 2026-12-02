@@ -1,0 +1,54 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/provenance_chain.py --selftest
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+  ok    ids are 64 hex and distinct
+  ok    id does not depend on key order
+  ok    clean chain: nothing stale
+  ok    trace(assumption) finds A, B, C
+  ok    trace(assumption) leaves D out
+  ok    trace(source) finds A, B, C
+  ok    trace marks A direct, B and C downstream
+  ok    revised assumption appended, old entry unchanged
+  ok    stale flags A as ASSUMPTION_CHANGED
+  ok    stale flags B and C as INPUT_CHANGED
+  ok    stale leaves D alone
+  ok    trace still finds B, C after the change
+  ok    old steps still present after revision
+  ok    head of field a is the new step
+  ok    B, C still flagged while they point at superseded A
+  ok    appending an id already present is refused
+  ok    edited step value fires HASH_MISMATCH
+  ok    edited source text fires SOURCE_CHANGED
+  ok    missing source fires SOURCE_CHANGED
+  ok    field drift fires FIELD_CHANGED
+  ok    void mapping: null + reason -> VOID, reason kept
+  ok    void mapping: null, no reason -> VOID
+  ok    void mapping: open label slot -> LEXICAL_VOID
+  ok    void mapping: nothing maps to REJECTED
+  ok    backfill: null contested label -> LEXICAL_VOID, null capability -> VOID
+  ok    void mapping: value, no source -> UNMAPPED
+  ok    void mapping: value + source -> null
+  ok    attribute step: assumptions null, status null with a note
+  ok    id does not cover the entity file hash; the hash stays in params
+  ok    id covers status, assumptions, scope, field path and entity id
+  ok    id does not cover status_note, claim, void, snapshot_class, supersedes, declared_pre_run
+  ok    source id is the full sha256 of the exact string
+  ok    source entry reads opened and fetched from the string
+  ok    near-duplicate candidates: same first word + year, nothing merged
+  ok    bad void state fails the shape check
+  ok    bad snapshot_class fails the shape check
+  ok    bad claim state fails the shape check
+  ok    build: one step per field
+  ok    build twice: nothing appended
+  ok    build leaves the entity file untouched
+  ok    change one field: only that field's step is FIELD_CHANGED
+  ok    rebuild appends one superseding step for that field, keeps the old
+  ok    unchanged fields keep the file hash they were written under
+  ok    after rebuild nothing is stale
+  ok    status-only change: only that field's step is FIELD_CHANGED
+  ok    status-only revision: new step supersedes the old, old kept, value unchanged
+  ok    scope-only revision: new step supersedes the old, old kept
+  ok    unsourced value carries UNMAPPED
+  ok    stored steps pass the shape check
+selftest checks: 49   failed: 0
+
+EXIT 0

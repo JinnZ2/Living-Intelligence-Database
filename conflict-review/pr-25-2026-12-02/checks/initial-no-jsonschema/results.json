@@ -1,0 +1,179 @@
+[
+  {
+    "check": "preservation",
+    "command": [
+      "python3",
+      "conflict-review/pr-25-2026-12-02/check_preservation.py"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/preservation.log"
+  },
+  {
+    "check": "reference_canonical",
+    "command": [
+      "python3",
+      "audit/2026-11-24/reference/run_all.py"
+    ],
+    "environment": "VOID",
+    "exit_code": 1,
+    "status": "FAIL",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_canonical.log"
+  },
+  {
+    "check": "reference_named_alternate",
+    "command": [
+      "python3",
+      "audit/2026-11-24/reference/run_all.py"
+    ],
+    "environment": {
+      "LID_ENTITY_FILE": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo/conflict-review/pr-25-2026-12-02/snapshots/original-head/ontology/animal/bee.json",
+      "LID_BEE": "/home/ubuntu/wo_2026_12_02/items/c1-01/repo/conflict-review/pr-25-2026-12-02/snapshots/original-head/ontology/animal/bee.json"
+    },
+    "exit_code": 1,
+    "status": "FAIL",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_named_alternate.log"
+  },
+  {
+    "check": "trace_selftest",
+    "command": [
+      "python3",
+      "audit/2026-11-24/reference/trace_check.py",
+      "--selftest"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/trace_selftest.log"
+  },
+  {
+    "check": "cycles",
+    "command": [
+      "python3",
+      "scripts/cycles_check.py"
+    ],
+    "environment": "VOID",
+    "exit_code": 1,
+    "status": "FAIL",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/cycles.log"
+  },
+  {
+    "check": "cycles_selftest",
+    "command": [
+      "python3",
+      "scripts/cycles_check.py",
+      "--selftest"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/cycles_selftest.log"
+  },
+  {
+    "check": "phase",
+    "command": [
+      "python3",
+      "scripts/phase_check.py"
+    ],
+    "environment": "VOID",
+    "exit_code": 1,
+    "status": "FAIL",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/phase.log"
+  },
+  {
+    "check": "phase_selftest",
+    "command": [
+      "python3",
+      "scripts/phase_check.py",
+      "--selftest"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/phase_selftest.log"
+  },
+  {
+    "check": "process_form",
+    "command": [
+      "python3",
+      "scripts/process_form.py"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/process_form.log"
+  },
+  {
+    "check": "process_form_selftest",
+    "command": [
+      "python3",
+      "scripts/process_form.py",
+      "--selftest"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/process_form_selftest.log"
+  },
+  {
+    "check": "pilot_check",
+    "command": [
+      "python3",
+      "scripts/pilot_process_form.py",
+      "--check"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/pilot_check.log"
+  },
+  {
+    "check": "extraction_check",
+    "command": [
+      "python3",
+      "scripts/extract_deviation.py",
+      "--check"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/extraction_check.log"
+  },
+  {
+    "check": "extraction_selftest",
+    "command": [
+      "python3",
+      "scripts/extract_deviation.py",
+      "--selftest"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/extraction_selftest.log"
+  },
+  {
+    "check": "provenance_stale",
+    "command": [
+      "python3",
+      "scripts/provenance_chain.py",
+      "stale"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/provenance_stale.log"
+  },
+  {
+    "check": "provenance_selftest",
+    "command": [
+      "python3",
+      "scripts/provenance_chain.py",
+      "--selftest"
+    ],
+    "environment": "VOID",
+    "exit_code": 0,
+    "status": "PASS",
+    "log": "/home/ubuntu/wo_2026_12_02/items/c1-01/checks/provenance_selftest.log"
+  }
+]

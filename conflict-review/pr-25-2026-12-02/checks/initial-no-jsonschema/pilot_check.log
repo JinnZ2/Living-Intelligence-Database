@@ -1,0 +1,4 @@
+$ python3 scripts/pilot_process_form.py --check
+stored pilot record matches a rebuild from the trace: yes
+
+EXIT 0
