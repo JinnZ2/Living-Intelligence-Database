@@ -1,0 +1,15 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python conflict-review/pr-25-2026-12-02/check_preservation.py
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+PASS 52 exact snapshot bytes and Git blob identities
+PASS 31 new canonical files exactly match original-head
+PASS both changed executables preserve exact original-head with main archived
+PASS canonical bee, stored steps and historical summary remain byte-identical to main
+PASS 22 amendments preserve all main entries and append all six original entries
+PASS original main declaration bytes are an unchanged prefix before array closure
+PASS source IDs are unique, text hashes agree and both registries are unchanged subsets
+PASS every main-side changed path except declared/source union is unchanged
+PASS no original path deleted; no executable conflict markers; Python parses
+PASS scope JSON parses and 12 Python files compile without writing outputs
+checks: 10 failed: 0
+
+EXIT 0

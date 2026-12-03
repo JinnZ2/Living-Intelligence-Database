@@ -1,0 +1,4 @@
+$ python3 scripts/provenance_chain.py stale
+steps: 303   stale: 0   shape failures: 0
+
+EXIT 0

@@ -1,0 +1,17 @@
+$ python3 scripts/phase_check.py --selftest
+PASS  earlier phase carried: no violation  []
+PASS  carried phase equals phase_now  ['NOT_COMPLETED']
+PASS  carried phase later than phase_now  ['NOT_COMPLETED']
+PASS  cycle_ref not in the registry  ['CYCLE_REF_MISSING']
+PASS  phase the cycle does not list  ['PHASE_NOT_IN_CYCLE']
+PASS  still_acting outside the vocabulary  ['BAD_STILL_ACTING']
+PASS  still_acting unmeasured is allowed  []
+PASS  no source and no unsourced flag  ['UNSOURCED_NOT_FLAGGED']
+PASS  carried item marked CURRENTLY_BEING  ['CARRIED_TENSE']
+PASS  a cycle with no phase list is a recorded gap, not a pass and not a violation
+PASS  being_tense outside the vocabulary
+PASS  a carried item removed since the last committed file
+PASS  an unchanged file has no deletion
+checks: 13   failed: 0
+
+EXIT 0

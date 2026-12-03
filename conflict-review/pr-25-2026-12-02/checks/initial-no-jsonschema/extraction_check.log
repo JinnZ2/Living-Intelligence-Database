@@ -1,0 +1,4 @@
+$ python3 scripts/extract_deviation.py --check
+registry/confidence_records.json matches a fresh extraction: yes
+
+EXIT 0

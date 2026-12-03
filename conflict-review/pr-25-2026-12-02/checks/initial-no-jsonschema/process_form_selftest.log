@@ -1,0 +1,8 @@
+$ python3 scripts/process_form.py --selftest
+PASS  a bare scalar is LEGACY_SCALAR
+PASS  a full block is PROCESS_FORM (null driver or bounds allowed: recorded as not known)
+PASS  a partial block is INCOMPLETE and names the parts
+PASS  a form that is neither rate nor state is INCOMPLETE
+checks: 4   failed: 0
+
+EXIT 0

@@ -1,0 +1,25 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python audit/2026-11-24/reference/trace_check.py --selftest
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+PASS  clean trace exits 0  (exit 0, findings [])
+PASS  dangling dependency exits 1  (exit 1, findings ['DANGLING_DEP'])
+PASS  nesting violation exits 1  (exit 1, findings ['CYCLE_TOP_LEVEL', 'NESTING_VIOLATION'])
+PASS  INFO-only trace (GAP, no period, top-level cycle) exits 0  (exit 0, findings ['GAP', 'CYCLE_NO_PERIOD', 'CYCLE_TOP_LEVEL'])
+PASS  TRACED node without a source exits 1  (exit 1, findings ['NO_SOURCE'])
+PASS  noted CITATION_MISMATCH exits 1  (exit 1, findings ['NOTED_MISMATCH'])
+PASS  BAD_STATUS exits 1  (exit 1, findings ['BAD_STATUS'])
+PASS  PROPOSED cycle without a source: CYCLE_NO_SOURCE is INFO, exits 0  (exit 0, findings ['CYCLE_NO_SOURCE', 'CYCLE_TOP_LEVEL'])
+PASS  TRACED cycle without a source: CYCLE_NO_SOURCE is ERROR, exits 1  (exit 1, findings ['CYCLE_NO_SOURCE', 'CYCLE_TOP_LEVEL'])
+PASS  noted SCOPE_MISMATCH exits 1  (exit 1, findings ['NOTED_MISMATCH'])
+PASS  edge object to an existing node: clean, exits 0  (exit 0, findings [])
+PASS  edge object to a missing node: DANGLING_DEP, exits 1  (exit 1, findings ['DANGLING_DEP'])
+PASS  edge object with an unknown status: BAD_STATUS, exits 1  (exit 1, findings ['BAD_STATUS'])
+PASS  no correction on the entity: NO_CORRECTION, exits 1  (exit 1, divergence ['NO_CORRECTION'])
+PASS  same source id and same scope: no divergence, exits 0  (exit 0, divergence [])
+PASS  correction present but another source string: SOURCE_ID_DIFFERS, exits 1  (exit 1, divergence ['SOURCE_ID_DIFFERS'])
+PASS  correction present but another scope: SCOPE_DIFFERS, exits 1  (exit 1, divergence ['SCOPE_DIFFERS'])
+PASS  correction source missing from the registry: SOURCE_NOT_IN_REGISTRY, exits 1  (exit 1, divergence ['SOURCE_NOT_IN_REGISTRY'])
+PASS  historical mode: the entity check is not applied, exits 0  (exit 0, divergence [])
+PASS  edge status 'DERIVED (basis: OBSERVED)' is accepted, exits 0  (exit 0)
+checks: 20   failed: 0
+
+EXIT 0

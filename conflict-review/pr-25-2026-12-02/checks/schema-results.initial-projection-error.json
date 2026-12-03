@@ -1,0 +1,52 @@
+[
+  {
+    "side": "canonical",
+    "file": "registry/attribute_readings.json",
+    "mode": "full_file",
+    "errors": []
+  },
+  {
+    "side": "canonical",
+    "file": "registry/confidence_records.json",
+    "mode": "full_file",
+    "errors": [
+      "Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)"
+    ]
+  },
+  {
+    "side": "canonical",
+    "file": "registry/confidence_records.json",
+    "mode": "payload_projection_only",
+    "errors": [
+      "'record' is a required property",
+      "'version' is a required property",
+      "'date' is a required property",
+      "'status' is a required property"
+    ]
+  },
+  {
+    "side": "original-frozen",
+    "file": "registry/attribute_readings.json",
+    "mode": "full_file",
+    "errors": []
+  },
+  {
+    "side": "original-frozen",
+    "file": "registry/confidence_records.json",
+    "mode": "full_file",
+    "errors": [
+      "Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)"
+    ]
+  },
+  {
+    "side": "original-frozen",
+    "file": "registry/confidence_records.json",
+    "mode": "payload_projection_only",
+    "errors": [
+      "'record' is a required property",
+      "'version' is a required property",
+      "'date' is a required property",
+      "'status' is a required property"
+    ]
+  }
+]

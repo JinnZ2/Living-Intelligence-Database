@@ -1,0 +1,5 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/provenance_chain.py stale
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+steps: 303   stale: 0   shape failures: 0
+
+EXIT 0

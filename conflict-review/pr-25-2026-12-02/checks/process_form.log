@@ -1,0 +1,8 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/process_form.py
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+PROCESS_FORM   1 of 239 attributes
+INCOMPLETE     0 of 239 attributes
+LEGACY_SCALAR  238 of 239 attributes
+  BE.hexagonal_cell_efficiency  (record in registry/process_forms.json; legacy scalar kept beside it)
+
+EXIT 0

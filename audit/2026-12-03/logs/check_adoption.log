@@ -1,0 +1,14 @@
+PASS  canonical bee.json == original-head snapshot (adopted verbatim)
+PASS  canonical bee.json sha256 == d56b63ac... (PR #38 MANIFEST)
+PASS  BE.json: main's 6 steps unchanged as prefix of adopted 7
+PASS  BE.json: step 29bcd467 present
+PASS  BE.json: superseded step 36d6c752 stays
+PASS  BE.json: 29bcd467 supersedes 36d6c752
+PASS  BE.json: 29bcd467 inputs carry wrong citation + Hales 2001
+PASS  BE.json: snapshot original-head adopted verbatim
+PASS  INDEX.json == original-head snapshot
+PASS  registry/sources.json: main's entries are an unchanged subset (hash-pinned text untouched)
+PASS  reference/run_all.py exit 0, 0 failing lines
+
+lines: 13   failing: 0
+exit=0

@@ -1,0 +1,16 @@
+PASS schema structure schemas/attribute_reading.schema.json
+PASS schema structure schemas/cycle_registry.schema.json
+PASS schema structure schemas/reference_trace.schema.json
+PASS schema structure schemas/translation_loss_blocks.schema.json
+PASS schema structure schemas/pinned/reference_trace.0.1.0+status_history.schema.json
+PASS schema structure schemas/pinned/reference_trace.0.3.0.schema.json
+PASS schema structure schemas/pinned/reference_trace.0.4.0.schema.json
+PASS canonical full file registry/attribute_readings.json errors 0
+FAIL canonical full file registry/confidence_records.json errors 1
+  (root) Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)
+PASS canonical confidence_records block projection errors 0
+PASS original-frozen full file registry/attribute_readings.json errors 0
+FAIL original-frozen full file registry/confidence_records.json errors 1
+  (root) Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)
+PASS original-frozen confidence_records block projection errors 0
+Full-envelope confidence schema mismatch is preserved; projection PASS is not full-file PASS.

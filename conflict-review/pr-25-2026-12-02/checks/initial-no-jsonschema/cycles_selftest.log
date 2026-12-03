@@ -1,0 +1,16 @@
+$ python3 scripts/cycles_check.py --selftest
+PASS  clean pair: no violation  []
+PASS  child slower than parent  ['NESTING_VIOLATION']
+PASS  equal periods  ['NESTING_VIOLATION']
+PASS  parent that does not exist  ['CYCLE_DANGLING_PARENT']
+PASS  parent loop  ['PARENT_LOOP', 'PARENT_LOOP', 'NESTING_VIOLATION']
+PASS  retired status  ['RETIRED_STATUS']
+PASS  PROPOSED, no source, no flag  ['PROPOSED_NO_SOURCE_NO_FLAG']
+PASS  PROPOSED + unsourced flag: no violation  []
+PASS  unsourced flag on TRACED  ['UNSOURCED_FLAG_ON']
+PASS  TRACED without source  ['CYCLE_NO_SOURCE']
+PASS  duplicate id  ['DUPLICATE_ID']
+PASS  a missing period is a recorded gap, not a violation and not a zero
+checks: 12   failed: 0
+
+EXIT 0

@@ -1,0 +1,12 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/extract_deviation.py --selftest
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+PASS  'varies' and the plus-minus expression are both found, verbatim
+PASS  a range inside a plus-minus is kept as written
+PASS  prose with no expression gives no record
+PASS  'variable' is a near match, not an extraction
+PASS  every expression is a substring of its quote
+PASS  every quote is the entity file's prose, byte for byte
+PASS  no value, certainty or recurrence is filled
+checks: 7   failed: 0
+
+EXIT 0

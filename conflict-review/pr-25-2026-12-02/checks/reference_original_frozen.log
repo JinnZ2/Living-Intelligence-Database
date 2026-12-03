@@ -1,0 +1,18 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python audit/2026-11-24/reference/run_all.py
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/original-sandbox
+pin   PASS    v0.1 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.2 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.3 vs 0.1.0+status_history as received + status_history: 0 problem(s)
+pin   PASS    v0.4 vs 0.3.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.5 vs 0.4.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.6 vs 0.5.0 adopted: 0 problem(s)
+trace PASS    v0.1 historical (superseded by 0.2): stored findings reproduce: yes; ERROR 2   INFO 3; exit 1
+trace PASS    v0.2 historical (superseded by 0.3): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.3 historical (superseded by 0.4): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.4 historical (superseded by 0.5): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.5 historical (superseded by 0.6): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.6 current: ERROR 0   INFO 7; exit 0; stored findings reproduce: yes
+shape PASS    exactly one current trace: 1
+lines: 13   failing: 0
+
+EXIT 0

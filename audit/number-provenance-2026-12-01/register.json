@@ -5012,8 +5012,8 @@
    "units": null,
    "method": null,
    "fill_condition": "source + method + reference condition + units, or mark VOID",
-   "reviewer": null,
-   "review_outcome": null,
+   "reviewer": "Perplexity (GLM 5.3, self-report), for owner work order WO-R1 2026-12-03",
+   "review_outcome": "NUMBER_PROVENANCE = NO_SOURCE. Hales 2001 (Discrete Comput Geom 25:1-22, doi 10.1007/s004540010071) proves a 2D perimeter optimality of the hexagonal grid and contains no volume/wax ratio; Fejes Toth 1964 (Bull AMS 70:468-481) reports the bee cell is not optimal but gives no 0.97 for bee cells. Value 0.97 stays in place, flagged beside it in audit/2026-12-03/WO-R1-bee-canonical-adoption.md (owner order: value stays, flag beside it).",
    "status": "PROPOSED",
    "boundary": null,
    "environment_window": null
@@ -5037,8 +5037,8 @@
    "units": null,
    "method": null,
    "fill_condition": "source + method + reference condition + units, or mark VOID",
-   "reviewer": null,
-   "review_outcome": null,
+   "reviewer": "Perplexity (GLM 5.3, self-report), for owner work order WO-R1 2026-12-03",
+   "review_outcome": "NUMBER_PROVENANCE = NO_SOURCE. Hales 2001 (Discrete Comput Geom 25:1-22, doi 10.1007/s004540010071) proves a 2D perimeter optimality of the hexagonal grid and contains no volume/wax ratio; Fejes Toth 1964 (Bull AMS 70:468-481) reports the bee cell is not optimal but gives no 0.97 for bee cells. Value 0.97 stays in place, flagged beside it in audit/2026-12-03/WO-R1-bee-canonical-adoption.md (owner order: value stays, flag beside it).",
    "status": "PROPOSED",
    "boundary": null,
    "environment_window": null

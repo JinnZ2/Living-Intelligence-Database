@@ -1,0 +1,25 @@
+$ /home/ubuntu/wo_2026_12_02/items/c1-01/venv/bin/python scripts/cycles_check.py
+CWD /home/ubuntu/wo_2026_12_02/items/c1-01/repo
+cycles: 13   schema pass: RUN   status: {'PROPOSED': 2, 'TRACED': 10, 'UNKNOWN': 1}   unsourced: ['CY_WILDFLOWER', 'CY_SALMON_LIFE']
+nesting ladder (parent period / child period):
+  CY_MANUKA_BLOOM  in CY_YEAR          ratio            6.5   log10 0.81
+  CY_YEAR          in CY_SOLAR         ratio           11.0   log10 1.04
+  CY_SCALE         in CY_GLAND         ratio           12.0   log10 1.08
+  CY_DEV           in CY_YEAR          ratio           17.4   log10 1.24
+  CY_HEXFORM       in CY_SCALE         ratio         7200.0   log10 3.86
+  CY_WING          in CY_DAY           ratio     19872000.0   log10 7.30
+recorded gaps (11):
+  RATIO_NOT_COMPUTABLE  CY_DAY  CY_LIFE  period missing on CY_LIFE
+  RATIO_NOT_COMPUTABLE  CY_GLAND  CY_LIFE  period missing on CY_LIFE
+  RATIO_NOT_COMPUTABLE  CY_LIFE  CY_YEAR  period missing on CY_LIFE
+  CYCLE_NO_PERIOD  CY_LIFE  UNKNOWN
+  CYCLE_TOP_LEVEL  CY_SOLAR
+  RATIO_NOT_COMPUTABLE  CY_FLOWER_AGE  CY_MANUKA_BLOOM  period missing on CY_FLOWER_AGE
+  CYCLE_NO_PERIOD  CY_FLOWER_AGE  TRACED
+  RATIO_NOT_COMPUTABLE  CY_WILDFLOWER  CY_YEAR  period missing on CY_WILDFLOWER
+  CYCLE_NO_PERIOD  CY_WILDFLOWER  PROPOSED
+  CYCLE_TOP_LEVEL  CY_SALMON_LIFE
+  CYCLE_NO_PERIOD  CY_SALMON_LIFE  PROPOSED
+violations (0):
+
+EXIT 0
