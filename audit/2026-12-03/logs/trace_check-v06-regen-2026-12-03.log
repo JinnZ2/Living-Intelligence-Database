@@ -1,0 +1,10 @@
+command: /tmp/lid-venv/bin/python audit/2026-11-24/reference/trace_check.py audit/2026-11-24/reference/reference_trace_BE_hex_v0.6.json /tmp/regen-v06.json   (run from repo root, main @ 8740153)
+ERROR 0   INFO 7
+  INFO   GAP  E_SUN
+  INFO   GAP  D4_MANUKA
+  INFO   CYCLE_NO_PERIOD  CY_LIFE
+  INFO   CYCLE_TOP_LEVEL  CY_SOLAR
+  INFO   CYCLE_NO_PERIOD  CY_FLOWER_AGE
+  INFO   CYCLE_NO_PERIOD  CY_WILDFLOWER
+  INFO   CYCLE_NO_SOURCE  CY_WILDFLOWER
+exit=0
