@@ -1,0 +1,36 @@
+PASS  unchanged vs 25dfac1: ontology/animal/bee.json
+PASS  unchanged vs 25dfac1: provenance/BE.json
+PASS  unchanged vs 25dfac1: provenance/INDEX.json
+PASS  unchanged vs 25dfac1: registry/sources.json
+PASS  unchanged vs 25dfac1: audit/number-provenance-2026-12-01/register.json
+PASS  R1b-N1: ontology/animal/bee.json attributes.hexagonal_cell_efficiency.scope.evidence.source resolves
+PASS  R1b-N1: sources.json has 82b3eb83
+PASS  R1b-N2: ontology/animal/bee.json core_attributes.efficiency_factor resolves
+PASS  R1b-N2: core_attributes.efficiency_factor == 0.97 (value stays)
+PASS  R1b-N2: ontology/animal/bee.json patterns[0].efficiency_factor resolves
+PASS  R1b-N2: patterns[0].efficiency_factor == 0.97 (value stays)
+PASS  R1b-N2: register row NP-O201 present and NO_SOURCE
+PASS  R1b-N2: register row NP-O202 present and NO_SOURCE
+PASS  R1b-N3: ontology/animal/bee.json attributes.hexagonal_cell_efficiency.value resolves
+PASS  R1b-N3: attributes.hexagonal_cell_efficiency.value == 0.97 (value stays)
+PASS  R1b-N3: BE step 29bcd467 present, value 0.97
+PASS  29bcd467 supersedes 36d6c752
+PASS  superseded step 36d6c752 stays
+PASS  R1b-N1 cited string matches bee.json evidence.source
+PASS  R1b-N1 note says: WRONG_CITATION
+PASS  R1b-N1 note says: The Honeycomb Conjecture
+PASS  R1b-N1 note says: 25:1-22 (2001)
+PASS  R1b-N1 note says: arXiv math/9906042
+PASS  R1b-N1 note says: 2D perimeter only
+PASS  R1b-N1 correction says: Bull. AMS 70:468-481, 1964
+PASS  R1b-N1 correction says: less than 0.35% of the area of an opening
+PASS  R1b-N1 correction says: per cell
+PASS  R1b-N1 correction says: ideal geometry only
+PASS  R1b-N1 correction says: quite illusory
+PASS  R1b-N1 correction says: ~18% Fejes Toth cells
+PASS  R1b-N1 correction says: Apidologie 53:6
+PASS  R1b-N2 says NUMBER_PROVENANCE=NO_SOURCE (measured wax economy: NONE FOUND, WO-R5)
+PASS  R1b-N3 says NUMBER_PROVENANCE=NO_SOURCE (measured wax economy: NONE FOUND, WO-R5)
+
+checks: 33   failed: 0
+exit 0
