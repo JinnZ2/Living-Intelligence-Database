@@ -1,0 +1,4 @@
+ORIGINAL registry/confidence_records.json: INVALID (1 error(s))
+  - <root>: Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)
+PROJECTION registry/projections/confidence_records.schema-v0.4.0.json: VALID (0 error(s))
+exit=0
