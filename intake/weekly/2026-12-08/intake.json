@@ -1,0 +1,1864 @@
+{
+ "record": "WEEKLY_INTAKE",
+ "status": "PROPOSED; nothing here is reviewed",
+ "window": {
+  "since": "2026-11-24",
+  "until": "2026-12-08"
+ },
+ "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+ "queries_sha256": "6800a68886ded85dd5f224acb80971e134ca68f61d5d0327136ba85c974f3f9c",
+ "snapshots": [
+  {
+   "query_id": "be_comb_geometry",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28honeycomb+OR+%22comb+building%22+OR+%22comb+cell%22%29+AND+%28bee+OR+Apis%29%29+AND+FIRST_IDATE%3A%5B2026-11-24+TO+2026-12-08%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "be_comb_geometry.json",
+   "bytes": 45707,
+   "sha256": "1f5107684f03f1aad1c59123282488fbcf295e1ab7b8ef49983964a0d5193554",
+   "hit_count": 8
+  },
+  {
+   "query_id": "be_thermoregulation",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28thermoregulation+OR+%22brood+temperature%22+OR+%22nest+temperature%22%29+AND+%28Apis+OR+honeybee%29%29+AND+FIRST_IDATE%3A%5B2026-11-24+TO+2026-12-08%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "be_thermoregulation.json",
+   "bytes": 42657,
+   "sha256": "d0121046ce25a6591e8532f0e5ef32f0a47a1a65cdd061e948cc025f02b64e23",
+   "hit_count": 6
+  },
+  {
+   "query_id": "my_phosphorus",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28mycorrhiz%2A%29+AND+TITLE_ABS%3A%28phosphorus+OR+phosphate%29+AND+TITLE_ABS%3A%28transfer+OR+uptake+OR+mobiliz%2A+OR+transloc%2A+OR+%2232P%22+OR+%2233P%22+OR+hyphal%29%29+AND+FIRST_IDATE%3A%5B2026-11-24+TO+2026-12-08%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "my_phosphorus.json",
+   "bytes": 44607,
+   "sha256": "64679ca6529e746d59fe069736c282f428aa187407a0116642d31acf2b5484b2",
+   "hit_count": 6
+  },
+  {
+   "query_id": "root_water_uptake",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22root+water+uptake%22+AND+%28%22soil+water+potential%22+OR+drought%29%29+AND+FIRST_IDATE%3A%5B2026-11-24+TO+2026-12-08%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "root_water_uptake.json",
+   "bytes": 47046,
+   "sha256": "94694c5cb2cdf5e4237ea16f552a966adf5aede93afd814c1c1017701b0b7441",
+   "hit_count": 7
+  },
+  {
+   "query_id": "biosphere_recycling",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28biosphere+AND+%28%22nutrient+recycling%22+OR+%22biogeochemical+cycl%2A%22%29+AND+%28planetary+OR+Earth%29%29+AND+FIRST_IDATE%3A%5B2026-11-24+TO+2026-12-08%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "biosphere_recycling.json",
+   "bytes": 5832,
+   "sha256": "8a4ad7ffc0e71d8ab9097412c0e8ae2cbb4c55e7d4a70da72e13b4c839f3fe5a",
+   "hit_count": 1
+  }
+ ],
+ "not_run": [],
+ "counts": {
+  "kept": 26,
+  "removed": 2,
+  "candidates": 26,
+  "hypotheses": 22,
+  "hypotheses_by_rule": {
+   "HX1": 6,
+   "HX2": 1,
+   "HX3": 0,
+   "HX4": 15
+  },
+  "removed_by_reason": {
+   "F1 NO_ABSTRACT": 2
+  }
+ },
+ "removed": [
+  {
+   "query_id": "be_comb_geometry",
+   "pmid": null,
+   "doi": null,
+   "title": "The waggle dance in honeybees: a language - beyond metaphor",
+   "reason": "F1 NO_ABSTRACT"
+  },
+  {
+   "query_id": "root_water_uptake",
+   "pmid": null,
+   "doi": null,
+   "title": "Climate-selected microbiomes as evolutionary solutions and beyond conventional “inputs”",
+   "reason": "F1 NO_ABSTRACT"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "C:43101238:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43101238",
+    "doi": "10.3389/fmicb.2026.1987395",
+    "title": "Amplicon-based microbiome profiling of honey bee drones and dandelions-the role in contributing to microbial diversity and carrying antimicrobial resistance.",
+    "first_index_date": "2026-11-28",
+    "first_publication_date": "2026-11-12",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "c022d1403ea0d28995983e82134c479962d402a3e7528b515188d16a2a9916b0"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [
+    {
+     "span": "3-",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "4",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43090504:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43090504",
+    "doi": "10.3390/insects17111137",
+    "title": "Machine Learning Prediction of Oxalic Acid-Equivalent Residue on Honey Bees (&lt;i&gt;Apis mellifera&lt;/i&gt;) After Extended-Release Oxalic Acid-Glycerin Treatments.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-01",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "3bd01416e4ab40a59a11701bb36fdb030ddfc89a913f0c2c2f19ed3e84413ced"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "± 0.058",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R1: explicit ±",
+     "unit": null,
+     "pm": true,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "28.65%",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": true
+    },
+    {
+     "span": "23.28%",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": true
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43112699:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43112699",
+    "doi": "10.1088/1748-3190/aec827",
+    "title": "Integrated robotic agent for vibration-based interaction with honeybees.",
+    "first_index_date": "2026-12-01",
+    "first_publication_date": "2026-11-30",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "ba297e22a21389758e3fbf394d026ec35ebb19be91759f92c4d8cf4d7df0170e"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "The challenges associated with managing synthetic vibrations on honeycombs usually constrain studies about vibration-mediated interactions to laboratory conditions.",
+     "truncated": false
+    },
+    {
+     "quote": "Finally, we demonstrate that through an active sensing process, the system can detect the amount of material stored in honeycomb cells.",
+     "truncated": false
+    }
+   ],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43093662:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43093662",
+    "doi": "10.3390/pharmaceutics18111377",
+    "title": "3D-Printing Drug Delivery Systems for the Treatment of Infectious Diseases: Current Advances and Future Perspectives.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-10-27",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "0d8827b4401b086f66be4820a9a6abaf5274b39e3eb7605ac36f11c0b0e7ae8b"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "This narrative review aims to analyze the current state of 3D printing technology in the development of drug delivery systems tailored to the treatment of",
+     "truncated": true
+    }
+   ],
+   "numbers": [
+    {
+     "span": "3",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "3",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43081396:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43081396",
+    "doi": "10.3390/biotech15050097",
+    "title": "Antioxidants and Trace Elements in Honey: A Positive Balance for Honeybees and Beekeeping Production.",
+    "first_index_date": "2026-11-26",
+    "first_publication_date": "2026-10-23",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "5fe4e2452ffce9c8e615e891ef28fd154bdce744dcbf41d68ddc180db02dc9ed"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [
+    {
+     "span": "9.40",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R2: spread language with a percent, or a unitless decimal",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "± 1.53",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R1: explicit ±",
+     "unit": null,
+     "pm": true,
+     "pct": false
+    },
+    {
+     "span": "± 0.08 mm",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R1: explicit ±",
+     "unit": "mm",
+     "pm": true,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43082643:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43082643",
+    "doi": "10.3390/biomimetics11110790",
+    "title": "Effect of Criterion Dependence on the Selection of Biomimetic Crash Boxes: A Multi-Method and Stochastic Evaluation.",
+    "first_index_date": "2026-11-26",
+    "first_publication_date": "2026-11-01",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "76d1130c01928229b196fccc1991716f81ba89d135c1b12d15775e4e0c4da19a"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Peak crushing force, specific energy absorption, and crush force efficiency, the triplet most often combined in studies with verified numerical weights, form the primary set;",
+     "truncated": false
+    },
+    {
+     "quote": "48 combinations of six weighting schemes and eight ranking methods, and a separate SMAA-2 analysis per method, are applied.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "60 ×",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "×",
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "48",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43071390:BE:hexagonal_cell_efficiency",
+   "query_id": "be_comb_geometry",
+   "work": {
+    "pmid": "43071390",
+    "doi": "10.1002/advs.78717",
+    "title": "Micro/Nanoplastics: Structural Transformations, Reactivity Migration, and Emerging Separation Strategies.",
+    "first_index_date": "2026-11-24",
+    "first_publication_date": "2026-11-23",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "04a4cd667093bb93490a8826adbe1f36f42be265287fe3896e78d3d82ab5ac5e"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "claim": "Ratio of honey volume stored per unit wax mass in hexagonal cells compared to the next-best regular tessellation. Derives from the honeycomb conjecture: hexagons minimize total perimeter for equal-area tiling of a plane.",
+    "claim_sha256": "3c83177222a1a6ab9eb2edf4f951b50bc4f4dc574b49fd6fc31ab7408ce7913c",
+    "value": 0.97
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43090553:BE:collective_thermoregulation",
+   "query_id": "be_thermoregulation",
+   "work": {
+    "pmid": "43090553",
+    "doi": "10.3390/insects17111187",
+    "title": "Eusociality Shapes Honeybee Breeding: Genetic, Environmental and Temporal Drivers of Colony Phenotypes Favour an Integrated Programme of Population-Based Mass Selection and Landscape-Scale Conservation.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-13",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "81207bb2a4309154eac281f939bb1cce1164232c21f009a384ae7d8fa7f0b37b"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "claim": "Precision of honeybee cluster temperature maintenance — standard deviation of brood nest temperature from 35°C target across ambient temperatures ranging from -30°C to +45°C.",
+    "claim_sha256": "3610498d6ed3bf0f1885b67c253be41333c7d57f8249d2789b7ca331455b4c94",
+    "value": 0.94
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43119758:BE:collective_thermoregulation",
+   "query_id": "be_thermoregulation",
+   "work": {
+    "pmid": "43119758",
+    "doi": "10.1098/rspb.2026.0961",
+    "title": "Social context buffers individual impairment to sustain collective behaviour.",
+    "first_index_date": "2026-12-02",
+    "first_publication_date": "2026-12-01",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "a37d6c8feb2bdf7773169f441935437f915db4a73416d4165f09237969d1b51a"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "claim": "Precision of honeybee cluster temperature maintenance — standard deviation of brood nest temperature from 35°C target across ambient temperatures ranging from -30°C to +45°C.",
+    "claim_sha256": "3610498d6ed3bf0f1885b67c253be41333c7d57f8249d2789b7ca331455b4c94",
+    "value": 0.94
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "These findings suggest a decentralized mechanism of collective resilience, where context-dependent changes in individual behaviour sustain group-level thermoregulation under partial disruption.",
+     "truncated": false
+    }
+   ],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43092639:BE:collective_thermoregulation",
+   "query_id": "be_thermoregulation",
+   "work": {
+    "pmid": "43092639",
+    "doi": "10.3390/s26227162",
+    "title": "Air-Based Monitoring of Honey Bee Colony Diseases Using In-Hive Sensing and Machine Learning: System Overview and Laboratory Validation.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-13",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "b9bfed21be634e1545fe17ebe125c7453333ebc4047ce9a0352542ac38a15f20"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "claim": "Precision of honeybee cluster temperature maintenance — standard deviation of brood nest temperature from 35°C target across ambient temperatures ranging from -30°C to +45°C.",
+    "claim_sha256": "3610498d6ed3bf0f1885b67c253be41333c7d57f8249d2789b7ca331455b4c94",
+    "value": 0.94
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "We present an integrated framework for continuous, air-based monitoring of honey bee colony health, combining in-nest sensing of volatile organic compounds, oxidizing gases, gas resistance,",
+     "truncated": true
+    },
+    {
+     "quote": "The results demonstrate that machine learning analysis of in-cage air and microclimate measurements can separate cages with both brood and adult worker bees exposed to",
+     "truncated": true
+    },
+    {
+     "quote": "apis from unexposed ones under laboratory conditions, with temperature features ranked highest.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "20",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "20",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "13",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "1",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.961",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R2: spread language with a percent, or a unitless decimal",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "± 0.047",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R1: explicit ±",
+     "unit": null,
+     "pm": true,
+     "pct": false
+    },
+    {
+     "span": "± 0.195",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R1: explicit ±",
+     "unit": null,
+     "pm": true,
+     "pct": false
+    },
+    {
+     "span": "0.365",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43082195:BE:collective_thermoregulation",
+   "query_id": "be_thermoregulation",
+   "work": {
+    "pmid": "43082195",
+    "doi": "10.1038/s41598-026-78330-7",
+    "title": "Effects of heat stress on honey bee physiology and gut microbiome under laboratory conditions.",
+    "first_index_date": "2026-11-26",
+    "first_publication_date": "2026-11-18",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "8dd931979a190a7adfce2138159b7ebcbf53bf15ca2f21dd44c3ee0bfc1d8f21"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "claim": "Precision of honeybee cluster temperature maintenance — standard deviation of brood nest temperature from 35°C target across ambient temperatures ranging from -30°C to +45°C.",
+    "claim_sha256": "3610498d6ed3bf0f1885b67c253be41333c7d57f8249d2789b7ca331455b4c94",
+    "value": 0.94
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Honey bees were subjected to three temperature conditions (control, heat stress and heat shock) for two weeks.",
+     "truncated": false
+    },
+    {
+     "quote": "The honey bee microbiome adapted to the effects of heat stress, with temperature stress exerting selective, taxon-specific effects on gut microbiome rather than broad community",
+     "truncated": true
+    },
+    {
+     "quote": "Additionally, there was an absence of a strong effect of heat stress on the honey bee proteome, suggesting that the honey bee proteome adequately adapts",
+     "truncated": true
+    }
+   ],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43104427:BE:collective_thermoregulation",
+   "query_id": "be_thermoregulation",
+   "work": {
+    "pmid": "43104427",
+    "doi": "10.1186/s12889-026-29366-x",
+    "title": "Environmental and system-level factors associated with emergency medical service utilization and immediate on-scene symptom response: a population-based study.",
+    "first_index_date": "2026-11-28",
+    "first_publication_date": "2026-09-08",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "abf7242e712c1f725c6d7976a9d09c0e5dae6018472ae934c3b827f6ce1a7375"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "claim": "Precision of honeybee cluster temperature maintenance — standard deviation of brood nest temperature from 35°C target across ambient temperatures ranging from -30°C to +45°C.",
+    "claim_sha256": "3610498d6ed3bf0f1885b67c253be41333c7d57f8249d2789b7ca331455b4c94",
+    "value": 0.94
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Exploratory restricted cubic splines (RCS) evaluated the association between continuous on-scene treatment duration and clinical outcomes.ResultsGAM analysis revealed that extreme relative humidity (P = 0.003)",
+     "truncated": true
+    }
+   ],
+   "numbers": [
+    {
+     "span": "2021-2025",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "> 2.0",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "> 30 min",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "min",
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43093206:BE:collective_thermoregulation",
+   "query_id": "be_thermoregulation",
+   "work": {
+    "pmid": "43093206",
+    "doi": "10.3390/polym18222880",
+    "title": "From Nature to Nanotechnology: The Role of Selected Natural Compounds and Nanomaterials in Skin Wound Healing.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-17",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "3c81f2ea2c118ca9b0f1fc2fe96bbda0b1a181929c847bc30fcd4eb9f5a791c9"
+   },
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "claim": "Precision of honeybee cluster temperature maintenance — standard deviation of brood nest temperature from 35°C target across ambient temperatures ranging from -30°C to +45°C.",
+    "claim_sha256": "3610498d6ed3bf0f1885b67c253be41333c7d57f8249d2789b7ca331455b4c94",
+    "value": 0.94
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43130441:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": "43130441",
+    "doi": "10.1080/15592324.2026.2770312",
+    "title": "Arbuscular mycorrhizal regulation of phosphorus and nitrogen acquisition in woody plants: molecular mechanisms and ecosystem implications.",
+    "first_index_date": "2026-12-03",
+    "first_publication_date": "2026-12-03",
+    "pub_types": [
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "bb67c50149cbbd3ba1b4da8ddc053988f6ddc98c36528c2553b2a3e9b7db4fa7"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Arbuscular mycorrhizal (AM) symbiosis is an ancient and widespread association between plants and fungi of the subphylum Glomeromycotina.",
+     "truncated": false
+    },
+    {
+     "quote": "In woody plants, this symbiosis can infifluence phosphorus (P) and nitrogen (N) acquisition, nutrient-use efficiency, plant growth, and forest ecosystem functioning.",
+     "truncated": false
+    },
+    {
+     "quote": "Nutrients acquired by fungal hyphae are processed and transported through the fungal mycelium before being transferred to host roots across the arbuscular interface.",
+     "truncated": false
+    },
+    {
+     "quote": "Phosphorus is transported predominantly through fungal phosphate uptake and polyphosphate formation, whereas nitrogen can be assimilated into amino acids, particularly arginine, and transported within the",
+     "truncated": true
+    }
+   ],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43092262:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": "43092262",
+    "doi": "10.3390/plants15223633",
+    "title": "Ectomycorrhizal Fungi as Drivers of Forest Phosphorus Cycling: A Synthesis of Mineral Mobilization, Microbial Interactions, and Plant Phosphorus Acquisition.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-20",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "819204e1d0f16bd158406092d2c29ef33e618c8e822c5ade4d7094b316347214"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Phosphorus (P) is a major constraint on forest productivity, yet most soil P occurs in forms that roots cannot acquire directly.",
+     "truncated": false
+    },
+    {
+     "quote": "Ectomycorrhizal (ECM) fungi are widespread symbionts of dominant forest trees and can modify this limitation by extending hyphal networks, transforming soil P pools, and mediating",
+     "truncated": true
+    },
+    {
+     "quote": "ECM fungi also operate within spatially structured mycorrhizosphere and hyphosphere communities, recruiting bacteria that contribute complementary functions, such as phosphatase-mediated organic P hydrolysis.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:PPR1383800:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": null,
+    "doi": "10.21203/rs.3.rs-11919329/v1",
+    "title": "Carbon-budget dynamics of a closed ecological reactor model. II. Fungal organic-matter decomposition sustains plant biomass under phosphorus limitation (TECP Trajectory C, mode C)",
+    "first_index_date": "2026-12-03",
+    "first_publication_date": "2026-12-02",
+    "pub_types": [
+     "Preprint"
+    ],
+    "flags": [
+     "G2 PREPRINT"
+    ],
+    "abstract_sha256": "7eb6e38a0cdd2ba36b6a6dfefbd5a97db332d63ceeb78c2b702d87757486cbdd"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Phosphorus (P) has no gas-phase recycling pathway: its remobilisation from organic pools is the only long-term option, and P limitation on plant growth can compromise",
+     "truncated": true
+    },
+    {
+     "quote": "Building on the P-replete reference configuration of the Toroidal Ecological Coupled Platform (TECP) model, in which mycorrhizal cooperation is functionally negligible, this study asks whether",
+     "truncated": true
+    },
+    {
+     "quote": "the signal-gated transfer term remains negligible (4.0 × 10⁻¹⁰ over 50 days).",
+     "truncated": false
+    },
+    {
+     "quote": "Over 50 days, plant biomass stabilises at 58 % of its initial value without any cooperation controller, atmospheric carbon dioxide accumulates 30-fold, and the phosphorus",
+     "truncated": true
+    },
+    {
+     "quote": "Conclusions Fungal organic-matter decomposition is the dominant mechanism sustaining plant biomass under P limitation, and the mechanism is more accurately described as organic-matter recycling than",
+     "truncated": true
+    }
+   ],
+   "numbers": [
+    {
+     "span": "0",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.001",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "63.6 %",
+     "role": "CONDITIONAL_CHANGE",
+     "rule": "R6: change verb with a percent or fold: a change under a condition, not a spread",
+     "unit": null,
+     "pm": false,
+     "pct": true
+    },
+    {
+     "span": "166.5 %",
+     "role": "CONDITIONAL_CHANGE",
+     "rule": "R6: change verb with a percent or fold: a change under a condition, not a spread",
+     "unit": null,
+     "pm": false,
+     "pct": true
+    },
+    {
+     "span": "4.0 ×",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "×",
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43138303:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": "43138303",
+    "doi": "10.1126/sciadv.aei2100",
+    "title": "Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush.",
+    "first_index_date": "2026-12-05",
+    "first_publication_date": "2026-12-04",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "7d1b8d0eba2f8419908f1985c28fd857804e11004eefe2cc4f5b0378472f9a9b"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Here, we present geochemical analyses, root exudate and tissue metabolomics, and bacterial and fungal community profiling of the sagebrush rhizosphere, which reveal distinct patterns of",
+     "truncated": true
+    },
+    {
+     "quote": "Microbial community analyses show higher relative abundances of arbuscular mycorrhizal fungi and lower relative abundances of saprotrophs in the deep rhizosphere.",
+     "truncated": false
+    },
+    {
+     "quote": "In the deep rhizosphere, organic acids enhance apatite mineral weathering and catechol-containing coumarins mobilize P by weakening iron-phosphorus associations.",
+     "truncated": false
+    }
+   ],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43120938:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": "43120938",
+    "doi": "10.1111/1758-2229.70487",
+    "title": "Plant Microbiome Responses to Multi-Driver Climate Stress: Mechanisms, Cross-Kingdom Interactions, and Translational Priorities.",
+    "first_index_date": "2026-12-02",
+    "first_publication_date": "2026-12-01",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "69045d7d2199a41789777e88f4ec9aad5a63c22e2e0ac1b423f6aa7df34d72fb"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Plant-beneficial bacteria and arbuscular mycorrhizal fungi operate through complementary pathways that span ACC deaminase-mediated ethylene regulation, hyphal water transport, glomalin-mediated soil aggregate stabilization, and hyphosphere-mediated",
+     "truncated": true
+    }
+   ],
+   "numbers": [
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2-",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43108921:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": "43108921",
+    "doi": "10.1111/nph.71784",
+    "title": "Plant host identity shapes the taxonomic composition and functional potential of the Rhizophagus irregularis hyphosphere microbiome.",
+    "first_index_date": "2026-11-30",
+    "first_publication_date": "2026-11-30",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "1ad1434f06ecaf5ae4dc96cb52fbb18ca19a6d6c05611e5a06acf5c235f4bea3"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Most land plants rely on symbioses with arbuscular mycorrhizal (AM) fungi for mineral nutrient acquisition.",
+     "truncated": false
+    },
+    {
+     "quote": "The microbial community showed an enhanced capacity to mobilize organic phosphorus (P) and the ability to process complex carbohydrates, with Streptomyces identified as key co-drivers.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "3",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43145596:ROOT_NET:water_uptake_efficiency",
+   "query_id": "root_water_uptake",
+   "work": {
+    "pmid": "43145596",
+    "doi": "10.1111/nph.71803",
+    "title": "Root-hairless maize shows a larger and faster response of leaf water potential to atmospheric demand in the field. ",
+    "first_index_date": "2026-12-07",
+    "first_publication_date": "2026-12-06",
+    "pub_types": [
+     "IM",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "a18b8036532b9aecf9a5e32e81a446248765a8131b35bd5e3e7f46f1a9870753"
+   },
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "claim": "Hydraulic efficiency of root architecture — fraction of available soil water extracted per unit root length per day at field capacity, relative to theoretical maximum given soil hydraulic conductivity.",
+    "claim_sha256": "bf826957475f393c27fd29d993c79747719193660ff172f5be1ff881592052f3",
+    "value": 0.93
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Root hairs constitute most of the absorptive root surface area, yet their contribution to root water uptake is disputed.",
+     "truncated": false
+    },
+    {
+     "quote": "We tracked transpiration, leaf and soil water potential at high temporal resolution (10-15 min) through 9 hot days in field-grown wild-type (WT) (B73) and root-hairless",
+     "truncated": true
+    },
+    {
+     "quote": "In both soils, WTs maintained midday leaf water potential above -1.5 MPa, whereas in mutants, water potential decreased by an additional 1-1.5 MPa at a",
+     "truncated": true
+    },
+    {
+     "quote": "From the diurnal cycle to sub-hourly fluctuations, an increase in transpiration lowered leaf water potential several times further and faster in mutants than in WTs,",
+     "truncated": true
+    },
+    {
+     "quote": "WT leaf water potential lagged transpiration by 1-2 h, and hourly fluctuations displaced it a quarter to a sixth as far as in mutants, whereas",
+     "truncated": true
+    },
+    {
+     "quote": "At high atmospheric demand, the root-hairless mutant buffered leaf water potential poorly against fluctuations in transpiration, in magnitude and in timing.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "10-15 min",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "min",
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "73",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "3",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "1.5 MPa",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "MPa",
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43075482:ROOT_NET:water_uptake_efficiency",
+   "query_id": "root_water_uptake",
+   "work": {
+    "pmid": "43075482",
+    "doi": "10.3389/fpls.2026.2004974",
+    "title": "Cropland recovery after degradation: soil legacies, nutrient constraints and evidence for hysteresis.",
+    "first_index_date": "2026-11-24",
+    "first_publication_date": "2026-11-09",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "bf439139dec818568db94ca5c0b0aa46eda4c44ed54637fd2e4a38d6edffb600"
+   },
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "claim": "Hydraulic efficiency of root architecture — fraction of available soil water extracted per unit root length per day at field capacity, relative to theoretical maximum given soil hydraulic conductivity.",
+    "claim_sha256": "bf826957475f393c27fd29d993c79747719193660ff172f5be1ff881592052f3",
+    "value": 0.93
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43092223:ROOT_NET:water_uptake_efficiency",
+   "query_id": "root_water_uptake",
+   "work": {
+    "pmid": "43092223",
+    "doi": "10.3390/plants15223593",
+    "title": "From Water Status to Hydraulic Performance: Synthesizing Responses to Water Deficit in Soybean and Common Bean.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-17",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "cb84b69944b7c3320a6fd5483384054a0bef0091746cd18c22dee95502fd9d95"
+   },
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "claim": "Hydraulic efficiency of root architecture — fraction of available soil water extracted per unit root length per day at field capacity, relative to theoretical maximum given soil hydraulic conductivity.",
+    "claim_sha256": "bf826957475f393c27fd29d993c79747719193660ff172f5be1ff881592052f3",
+    "value": 0.93
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Drought increasingly constrains grain legume production, yet the water relations and hydraulic mechanisms underlying responses to water deficit remain poorly integrated.",
+     "truncated": false
+    }
+   ],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43107401:ROOT_NET:water_uptake_efficiency",
+   "query_id": "root_water_uptake",
+   "work": {
+    "pmid": "43107401",
+    "doi": "10.7717/peerj.21961",
+    "title": "Daily ecohydrological responses of live fuel moisture across five live fuel types at a subtropical mountain forest site in Southwest China.",
+    "first_index_date": "2026-11-30",
+    "first_publication_date": "2026-11-25",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "2799e05a3645c7b6ef8aca15e82e4a81368a62a3716106639d0c71ab38f6268b"
+   },
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "claim": "Hydraulic efficiency of root architecture — fraction of available soil water extracted per unit root length per day at field capacity, relative to theoretical maximum given soil hydraulic conductivity.",
+    "claim_sha256": "bf826957475f393c27fd29d993c79747719193660ff172f5be1ff881592052f3",
+    "value": 0.93
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "BackgroundLive fuel moisture content (LFMC) is a key factor linking meteorological drought, fuel flammability and forest fire risk.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "0.631",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R2: spread language with a percent, or a unitless decimal",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "5-",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "5-",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "3",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "1",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.83",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.68",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.63",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.43",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "0.33",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43094667:ROOT_NET:water_uptake_efficiency",
+   "query_id": "root_water_uptake",
+   "work": {
+    "pmid": "43094667",
+    "doi": "10.3389/fmicb.2026.2000297",
+    "title": "Contrasting microbial and environmental associations link water availability to soil multifunctionality in the rhizosheath and bulk soil of &lt;i&gt;Eremopyrum distans&lt;/i&gt;.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-11",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "6216f41a07358e831a8c1f5450ea728cbcda1dc9bd6ba25658897c728e853218"
+   },
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "claim": "Hydraulic efficiency of root architecture — fraction of available soil water extracted per unit root length per day at field capacity, relative to theoretical maximum given soil hydraulic conductivity.",
+    "claim_sha256": "bf826957475f393c27fd29d993c79747719193660ff172f5be1ff881592052f3",
+    "value": 0.93
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43091688:ROOT_NET:water_uptake_efficiency",
+   "query_id": "root_water_uptake",
+   "work": {
+    "pmid": "43091688",
+    "doi": "10.3390/ijms272210058",
+    "title": "From Setpoints to System Dynamics: Integrating Light, CO&lt;sub&gt;2&lt;/sub&gt; and Fertigation in Controlled-Environment Agriculture.",
+    "first_index_date": "2026-11-27",
+    "first_publication_date": "2026-11-10",
+    "pub_types": [
+     "review-article",
+     "Review",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "15cc058a1c10da9b2f13ed5af9b307fa5f535448424834b0905382c8c0dfa6ea"
+   },
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "claim": "Hydraulic efficiency of root architecture — fraction of available soil water extracted per unit root length per day at field capacity, relative to theoretical maximum given soil hydraulic conductivity.",
+    "claim_sha256": "bf826957475f393c27fd29d993c79747719193660ff172f5be1ff881592052f3",
+    "value": 0.93
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [],
+   "numbers": [
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "2",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  },
+  {
+   "id": "C:43116183:BIOSPHERE:-",
+   "query_id": "biosphere_recycling",
+   "work": {
+    "pmid": "43116183",
+    "doi": "10.1016/j.isci.2026.118068",
+    "title": "Exploring viral diversity and functions in the deep-sea sediments of the Bay of Bengal: A first viromic account.",
+    "first_index_date": "2026-12-02",
+    "first_publication_date": "2026-11-04",
+    "pub_types": [
+     "research-article",
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "5c7e1b878ff7fd9858f763c1125958aa3140a48a872a0d0ee8f1aab71033837e"
+   },
+   "touches": {
+    "entity": "BIOSPHERE",
+    "field": null,
+    "claim": null,
+    "claim_sha256": null,
+    "value": null
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Overall, the Bay of Bengal deep-sea sediment harbors highly diverse, largely uncharacterized viral communities with potential roles in benthic biogeochemical cycling.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "3,747 m",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "m",
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "70%",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": true
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H:HX1:C:43090504:BE:hexagonal_cell_efficiency",
+   "rule": "HX1",
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "candidate": "C:43090504:BE:hexagonal_cell_efficiency"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on BE.hexagonal_cell_efficiency = 0.97.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "± 0.058",
+    "28.65%",
+    "23.28%"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX1:C:43081396:BE:hexagonal_cell_efficiency",
+   "rule": "HX1",
+   "touches": {
+    "entity": "BE",
+    "field": "hexagonal_cell_efficiency",
+    "candidate": "C:43081396:BE:hexagonal_cell_efficiency"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on BE.hexagonal_cell_efficiency = 0.97.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "9.40",
+    "± 1.53"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX1:C:43092639:BE:collective_thermoregulation",
+   "rule": "HX1",
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "candidate": "C:43092639:BE:collective_thermoregulation"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on BE.collective_thermoregulation = 0.94.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "0.961",
+    "± 0.047",
+    "± 0.195",
+    "0.365"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX4:C:43092639:BE:collective_thermoregulation",
+   "rule": "HX4",
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "candidate": "C:43092639:BE:collective_thermoregulation"
+   },
+   "statement": "The abstract names biosphere-carried conditions (temperature) for BE, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "temperature"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43082195:BE:collective_thermoregulation",
+   "rule": "HX4",
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "candidate": "C:43082195:BE:collective_thermoregulation"
+   },
+   "statement": "The abstract names biosphere-carried conditions (temperature) for BE, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "temperature"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX1:C:43104427:BE:collective_thermoregulation",
+   "rule": "HX1",
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "candidate": "C:43104427:BE:collective_thermoregulation"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on BE.collective_thermoregulation = 0.94.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "> 2.0"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX4:C:43104427:BE:collective_thermoregulation",
+   "rule": "HX4",
+   "touches": {
+    "entity": "BE",
+    "field": "collective_thermoregulation",
+    "candidate": "C:43104427:BE:collective_thermoregulation"
+   },
+   "statement": "The abstract names biosphere-carried conditions (temperature) for BE, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "temperature"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43130441:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43130441:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient, soil) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient",
+    "soil"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43092262:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43092262:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient, soil) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient",
+    "soil"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX1:C:PPR1383800:MY:phosphorus_transfer_efficiency",
+   "rule": "HX1",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:PPR1383800:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on MY.phosphorus_transfer_efficiency = 0.85.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "0.001"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX4:C:PPR1383800:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:PPR1383800:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43138303:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43138303:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient, soil) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient",
+    "soil"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43120938:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43120938:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient, soil) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient",
+    "soil"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43108921:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43108921:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient, soil) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient",
+    "soil"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX2:C:43145596:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX2",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43145596:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract reports quantities in MPa, a unit that also bounds a condition in this field's measurement_limits; the regime bound may be informed by this work.",
+   "falsifier": "A reader finds the abstract's quantity in that unit is not the same condition, or not a bound.",
+   "evidence_spans": [
+    "MPa"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX2"
+  },
+  {
+   "id": "H:HX4:C:43145596:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43145596:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (soil, water) for ROOT_NET, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "soil",
+    "water"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43075482:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43075482:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (soil, water) for ROOT_NET, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "soil",
+    "water"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43092223:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43092223:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (water) for ROOT_NET, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "water"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX1:C:43107401:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX1",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43107401:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on ROOT_NET.water_uptake_efficiency = 0.93.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "0.631",
+    "0.83",
+    "0.68",
+    "0.63",
+    "0.43",
+    "0.33"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX4:C:43107401:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43107401:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (soil, water) for ROOT_NET, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "soil",
+    "water"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43094667:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43094667:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (soil, water) for ROOT_NET, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "soil",
+    "water"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  },
+  {
+   "id": "H:HX4:C:43091688:ROOT_NET:water_uptake_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "ROOT_NET",
+    "field": "water_uptake_efficiency",
+    "candidate": "C:43091688:ROOT_NET:water_uptake_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (water) for ROOT_NET, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "water"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  }
+ ]
+}
