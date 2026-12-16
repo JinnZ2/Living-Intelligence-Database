@@ -4,7 +4,7 @@
 
 A co-created ontological database that structures living intelligences across biological, mineral, energetic, geometric, temporal, and relational domains. It serves as a knowledge representation system bridging biological patterns, symbolic compression, and computational architectures.
 
-Co-created by JinnZ v2, GPT-5, and collective living systems under MIT license.
+Co-created by JinnZ v2, GPT-5, and collective living systems under CC0 1.0 Universal licence.
 
 ## Repository Structure
 
