@@ -52,6 +52,13 @@
     "archetype": "bridge"
   },
   "substrate_layer": "substrate_primary",
+  "review_note_2026_12_21": {
+    "status": "UNMEASURED, not disputed",
+    "scope": "kin recognition and preferential routing to offspring in forests",
+    "note": "Karst 2023 (a review, no new data) found no peer-reviewed published study in forests on this claim; its own words are no evidence and remains to be demonstrated, not disputed. Zero studies is a VOID denominator, not a negative result. Description and values above are kept as written and were not checked by this note.",
+    "see": "docs/KARST_2023_METHOD_REVIEW.md (T13, section 0)",
+    "added": "2026-12-21"
+  },
   "attributes": {
     "core_efficiency_factor": {
       "value": 0.94,
