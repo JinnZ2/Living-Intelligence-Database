@@ -2,7 +2,7 @@
   "id": "ELECTROSTATIC",
   "name": "Electrostatic field",
   "ontology": "energy",
-  "description": "The electrostatic field is the charge-gradient field treated in classical electrostatics, including boundary-value problems and dielectrics.",
+  "description": "The electrostatic field is the negative gradient of a scalar potential, and charge density sets that potential. Classical electrostatics also covers boundary-value problems and dielectrics.",
   "links": [
     {
       "relation": "synergy",

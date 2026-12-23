@@ -91,3 +91,7 @@ Crystal stays the lattice and mineral category. Its schema requires `"ontology":
 - 60-5: Deer, Howie & Zussman removed from ice and graphite. Klein & Hurlbut pages not opened.
 - 60-6: geology added to the two checkers. Layer L2, beside plasma, because these records are Earth bodies and processes.
 - 60-7 taken. 60-8: root_networks left out of the new plant entries. 60-9 left. 60-10 left. 60-11: lattice_type dropped on feldspar, mica, and olivine.
+
+## LIDFIX2, 2026-12-23
+
+- The rebuilt index has 679 relations, not 680.
