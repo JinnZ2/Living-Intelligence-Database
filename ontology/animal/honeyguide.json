@@ -1,0 +1,23 @@
+{
+  "id": "HONEYGUIDE",
+  "name": "Greater honeyguide",
+  "ontology": "animal",
+  "description": "Greater honeyguides lead human honey-hunters to bees' nests. A specialized Yao call raised guiding and nest finds in the Niassa study.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "BE"
+    },
+    {
+      "relation": "synergy",
+      "target": "STORYTELLER"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Spottiswoode, Begg & Begg (2016) Science 353:387-389, DOI 10.1126/science.aaf4885.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

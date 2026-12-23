@@ -1,0 +1,23 @@
+{
+  "id": "DIFFUSION",
+  "name": "Diffusion model",
+  "ontology": "ai",
+  "description": "A generative model that learns to reverse a gradual noising process. The 2020 paper reports image-synthesis scores on CIFAR-10 and LSUN.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "GAN"
+    },
+    {
+      "relation": "synergy",
+      "target": "NEURAL_NET"
+    }
+  ],
+  "substrate_layer": "both",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Ho, Jain & Abbeel (2020) Denoising Diffusion Probabilistic Models, NeurIPS, arXiv:2006.11239.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

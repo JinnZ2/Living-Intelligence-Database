@@ -1,0 +1,23 @@
+{
+  "id": "PERMAFROST",
+  "name": "Permafrost",
+  "ontology": "geology",
+  "description": "Permafrost is ground that stays at or below 0 C. Ground ice, thaw, and cold-climate weathering shape those landscapes.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "ICE"
+    },
+    {
+      "relation": "synergy",
+      "target": "SOIL"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "French (2007) The Periglacial Environment, 3rd edition, Wiley.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

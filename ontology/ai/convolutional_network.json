@@ -1,0 +1,23 @@
+{
+  "id": "CNN",
+  "name": "Convolutional network",
+  "ontology": "ai",
+  "description": "Convolutional networks classify handwritten characters by using local filters on 2D shapes. The 1998 paper also describes graph transformer networks for documents.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "NEURAL_NET"
+    },
+    {
+      "relation": "geometry_link",
+      "target": "TREE_GRAPH"
+    }
+  ],
+  "substrate_layer": "both",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "LeCun, Bottou, Bengio & Haffner (1998) Proceedings of the IEEE 86:2278-2324, DOI 10.1109/5.726791.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

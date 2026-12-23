@@ -1,0 +1,23 @@
+{
+  "id": "SPHAGNUM",
+  "name": "Sphagnum",
+  "ontology": "plant",
+  "description": "Sphagnum grows at the apex, acidifies its surroundings by cation exchange, and its remains accumulate as peat where decay is slow.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "MOSS"
+    },
+    {
+      "relation": "synergy",
+      "target": "MY"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Clymo & Hayward (1982) The Ecology of Sphagnum, in Bryophyte Ecology, DOI 10.1007/978-94-009-5891-3_8.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

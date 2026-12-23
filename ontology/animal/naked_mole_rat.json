@@ -1,0 +1,23 @@
+{
+  "id": "NAKED_MOLE",
+  "name": "Naked mole-rat",
+  "ontology": "animal",
+  "description": "Eusocial mammal. In the colony Jarvis observed, one female bred and the other animals formed task groups by size.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "ANT"
+    },
+    {
+      "relation": "synergy",
+      "target": "BE"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Jarvis (1981) Eusociality in a Mammal, Science 212:571-573, DOI 10.1126/science.7209555.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

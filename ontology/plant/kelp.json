@@ -1,0 +1,23 @@
+{
+  "id": "KELP",
+  "name": "Kelp forest",
+  "ontology": "plant",
+  "description": "Giant kelp Macrocystis pyrifera forms forests in several ocean regions. The review treats kelp communities as structured habitats.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "MANGROVE"
+    },
+    {
+      "relation": "resonance",
+      "target": "FLUX"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Dayton (1985) Ecology of Kelp Communities, Annual Review of Ecology and Systematics 16:215-245, DOI 10.1146/annurev.es.16.110185.001243.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

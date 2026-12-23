@@ -41,7 +41,7 @@ KEYS = FIELDS + ("sources", "status")
 OPTIONAL = ("notes",)
 STATUS = ("OBSERVED", "DERIVED", "PROPOSED",
           "DERIVED (basis: PROPOSED)", "DERIVED (basis: OBSERVED)")
-PER_TYPE = ("ai", "animal", "crystal", "energy", "plant", "plasma", "shape",
+PER_TYPE = ("ai", "animal", "crystal", "energy", "geology", "plant", "plasma", "shape",
             "social", "temporal")
 
 

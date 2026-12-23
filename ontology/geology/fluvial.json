@@ -1,0 +1,23 @@
+{
+  "id": "FLUVIAL",
+  "name": "Fluvial system",
+  "ontology": "geology",
+  "description": "A river basin moves sediment by erosion, transport, and deposition, from uplands to channels and lowlands.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "FLUX"
+    },
+    {
+      "relation": "synergy",
+      "target": "SOIL"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Schumm (1977) The Fluvial System, Wiley.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

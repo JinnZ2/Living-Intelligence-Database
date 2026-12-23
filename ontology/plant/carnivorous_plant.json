@@ -1,0 +1,23 @@
+{
+  "id": "CARNIV_PLANT",
+  "name": "Carnivorous plant",
+  "ontology": "plant",
+  "description": "Carnivory has evolved more than once. Most carnivorous plants occupy bright, nutrient-poor, wet habitats, and the trait has photosynthetic costs.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "VENUS"
+    },
+    {
+      "relation": "synergy",
+      "target": "ROOT_NET"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Ellison & Gotelli (2001) Trends in Ecology & Evolution 16:623-629, DOI 10.1016/S0169-5347(01)02269-8.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

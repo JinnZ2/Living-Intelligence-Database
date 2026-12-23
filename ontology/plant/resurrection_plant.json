@@ -1,0 +1,23 @@
+{
+  "id": "RESURRECTION",
+  "name": "Resurrection plant",
+  "ontology": "plant",
+  "description": "Some southern African flowering plants survive drying of vegetative tissue to air-dryness and recover after rewetting.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "MOSS"
+    },
+    {
+      "relation": "synergy",
+      "target": "TARDI"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Gaff (1971) Science 174:1033-1034, DOI 10.1126/science.174.4013.1033.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "PLANT_ION",
+  "name": "Plant membrane ion transport",
+  "ontology": "plant",
+  "description": "Root mineral uptake depends on plasma-membrane transporters, including the H+-ATPase and transporters for potassium, phosphate, and nitrate.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "ROOT_NET"
+    },
+    {
+      "relation": "synergy",
+      "target": "PHLOEM_XYLEM"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Maathuis & Sanders (1999) Current Opinion in Plant Biology 2:236-243, DOI 10.1016/S1369-5266(99)80041-7.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}
