@@ -1,0 +1,182 @@
+{
+  "record": "EXISTENCE_LEAD_CHECKS",
+  "status": "PROPOSED",
+  "date": "2026-12-23",
+  "reader": "Grok 4.7",
+  "note": "Checks of the leads in registry/existence_leads.json. The original lead strings are unchanged. A bibliographic record shows that a work exists and how it is cited. It does not show that the work supports any entity value. Abstracts were not used as evidence for ontology fields.",
+  "lookup": "Crossref works API, 2026-12-23, plus the earlier Chemical Geology volume 158 table of contents and the Nature Plants volume 4 issue 6 table of contents.",
+  "checks": [
+    {
+      "surname": "Dorigo",
+      "year": "1997",
+      "title_as_lead": "Ant colony system",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Dorigo, Gambardella",
+        "title": "Ant colony system: a cooperative learning approach to the traveling salesman problem",
+        "venue": "IEEE Transactions on Evolutionary Computation",
+        "year": 1997,
+        "volume": "1",
+        "pages": "53-66",
+        "doi": "10.1109/4235.585892"
+      },
+      "differs": "Lead title is shortened. A DOI sometimes recalled as 10.1109/TEVC.1997.585893 was not the Crossref record; the located DOI is 10.1109/4235.585892.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Goss",
+      "year": "1989",
+      "title_as_lead": "Self-organized shortcuts in the Argentine ant",
+      "state": "FOUND_AS_CITED",
+      "found": {
+        "authors": "Goss, Aron, Deneubourg, Pasteels",
+        "title": "Self-organized shortcuts in the Argentine ant",
+        "venue": "Naturwissenschaften",
+        "year": 1989,
+        "volume": "76",
+        "pages": "579-581",
+        "doi": "10.1007/BF00462870"
+      },
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Alexander",
+      "year": "1975",
+      "title_as_lead": "The mechanics of hopping by kangaroos",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Alexander, Vernon",
+        "title": "The mechanics of hopping by kangaroos (Macropodidae)",
+        "venue": "Journal of Zoology",
+        "year": 1975,
+        "volume": "177",
+        "pages": "265-303",
+        "doi": "10.1111/j.1469-7998.1975.tb05983.x"
+      },
+      "differs": "Published title adds '(Macropodidae)'. Second author is Vernon.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Sumbre",
+      "year": "2001",
+      "title_as_lead": "Octopus shows controlled arm coordination despite decentralized neural design",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Sumbre, Gutfreund, Fiorito, Flash, Hochner",
+        "title": "Control of Octopus Arm Extension by a Peripheral Motor Program",
+        "venue": "Science",
+        "year": 2001,
+        "volume": "293",
+        "pages": "1845-1848",
+        "doi": "10.1126/science.1060976",
+        "pmid": "11546877"
+      },
+      "differs": "The lead title is a paraphrase. The published title is the peripheral-motor-program title.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Seeley",
+      "year": "2004",
+      "title_as_lead": "Group decision making in nest-site selection by honey bees",
+      "state": "FOUND_AS_CITED",
+      "found": {
+        "authors": "Seeley, Visscher",
+        "title": "Group decision making in nest-site selection by honey bees",
+        "venue": "Apidologie",
+        "year": 2004,
+        "volume": "35",
+        "pages": "101-116",
+        "doi": "10.1051/apido:2004004"
+      },
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Boddy",
+      "year": "2010",
+      "title_as_lead": "Mycelial foraging and network dynamics",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Boddy, Wood, Redman, Hynes, Fricker",
+        "title": "Fungal network responses to grazing",
+        "venue": "Fungal Genetics and Biology",
+        "year": 2010,
+        "volume": "47",
+        "pages": "522-530",
+        "doi": "10.1016/j.fgb.2010.01.006"
+      },
+      "differs": "No work with the lead title was the located record. The nearest Boddy 2010 paper located is the grazing-network paper named in the lead.",
+      "not_found": "A paper titled 'Mycelial foraging and network dynamics' was not located.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Brady",
+      "year": "1999",
+      "title_as_lead": "Rates and mechanisms of biotite dissolution under conditions relevant to pedogenesis",
+      "state": "NOT_FOUND_INDEXED",
+      "found_nearest": {
+        "authors": "Brady, Dorn, Brazel, Clark, Moore, Glidewell",
+        "title": "Direct measurement of the combined effects of lichen, rainfall, and temperature on silicate weathering",
+        "venue": "Geochimica et Cosmochimica Acta",
+        "year": 1999,
+        "volume": "63",
+        "pages": "3293-3300",
+        "doi": "10.1016/S0016-7037(99)00251-3"
+      },
+      "not_found": "The lead title was not located. Chemical Geology volume 158 (1999) contents list no Brady article; pages 141-144 are a tourmaline boron paper and pages 145-154 are a lithium isotope method paper.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Read",
+      "year": "2004",
+      "title_as_lead": "Mycorrhizas and nutrient cycling in ecosystems",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Read, Perez-Moreno",
+        "title": "Mycorrhizas and nutrient cycling in ecosystems - a journey towards relevance?",
+        "venue": "New Phytologist",
+        "year": 2003,
+        "volume": "157",
+        "pages": "475-492",
+        "doi": "10.1046/j.1469-8137.2003.00704.x"
+      },
+      "differs": "Year is 2003, not 2004. Volume is 157, not 163. The published title adds 'a journey towards relevance?'.",
+      "note": "The lead already recorded that New Phytologist 163:459 (2004) is a different paper. This check agrees with that bibliographic split. The 2004 pages were not re-opened as a full article.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Simard",
+      "year": "2018",
+      "title_as_lead": "Mycorrhizal networks facilitate tree communication",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Simard",
+        "title": "Mycorrhizal Networks Facilitate Tree Communication, Learning, and Memory",
+        "venue": "Signaling and Communication in Plants (Springer chapter)",
+        "year": 2018,
+        "pages": "191-213",
+        "doi": "10.1007/978-3-319-75596-0_10"
+      },
+      "differs": "Published title ends 'learning, and memory'. Venue is a Springer chapter, not Nature Plants.",
+      "not_found": "Nature Plants volume 4 issue 6 (June 2018) table of contents, fetched 2026-12-23, lists no Simard article.",
+      "evidence_for_a_field": false
+    },
+    {
+      "surname": "Tlalka",
+      "year": "2008",
+      "title_as_lead": "Quantitative fluorescence imaging of Phanerochaete velutina",
+      "state": "FOUND_DIFFERS",
+      "found": {
+        "authors": "Tlalka, Bebber, Darrah, Watkinson, Fricker",
+        "title": "Quantifying dynamic resource allocation illuminates foraging strategy in Phanerochaete velutina",
+        "venue": "Fungal Genetics and Biology",
+        "year": 2008,
+        "volume": "45",
+        "pages": "1111-1121",
+        "doi": "10.1016/j.fgb.2008.03.015"
+      },
+      "differs": "The lead title was not the published title. The located 2008 Tlalka paper is the Fungal Genetics and Biology paper, not an ISME Journal article.",
+      "not_found": "No ISME Journal article with the lead title was located in this check.",
+      "evidence_for_a_field": false
+    }
+  ]
+}
