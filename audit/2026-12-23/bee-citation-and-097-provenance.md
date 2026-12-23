@@ -72,3 +72,57 @@ PR #39 keeps both the live file and `registry/projections/confidence_records.sch
 
 - A located Hales paper matching "DCG 36:5-69" (1999) that proves the honeycomb conjecture.
 - A measured wax-economy study that reports the ratio 0.97 for hexagonal cells.
+
+## LIDFIX1 additions, 2026-12-23
+
+`ontology/animal/bee.json` is still untouched. This section confirms records already on `main`.
+
+### Work already on main
+
+`attributes.hexagonal_cell_efficiency.scope.evidence.correction.source` on `main` reads `Hales (2001) Discrete Comput Geom 25:1-22`. The correction scope is `2D cross-section perimeter`.
+
+`audit/2026-12-03/WO-R1b/notes.json` records:
+
+- R1b-N1: `WRONG_CITATION` for `Hales (1999) 'Proof of the Honeycomb Conjecture', Discrete & Computational Geometry 36:5-69`, corrected to Hales, "The Honeycomb Conjecture", Discrete Comput Geom 25:1-22 (2001), arXiv math/9906042, 2D perimeter only.
+- R1b-N2: `NUMBER_PROVENANCE=NO_SOURCE` for `core_attributes.efficiency_factor` and `patterns[0].efficiency_factor`, register rows NP-O201 and NP-O202.
+- R1b-N3: `NUMBER_PROVENANCE` for `attributes.hexagonal_cell_efficiency.value`.
+
+This note confirms those records. It does not replace them.
+
+### Four places 0.97 sits in bee.json
+
+Read on `main`:
+
+- `core_attributes.efficiency_factor` = 0.97
+- `attributes.hexagonal_cell_efficiency.value` = 0.97
+- `patterns[0].efficiency_factor` = 0.97 (`patterns[0].name` is `hexagonal_tessellation`; register row NP-O202)
+- `attributes.hexagonal_tessellation.value` = 0.97
+
+The tessellation source line reads: `Hales (1999) 'The honeycomb conjecture', Discrete and Computational Geometry 25:1-22`. Volume and pages match the 2001 paper. The year 1999 is wrong; the paper was published in 2001.
+
+### Register outcomes
+
+NP-O201 `candidate_class` is `UNSOURCED`. Its `review_outcome` reads: `NUMBER_PROVENANCE = NO_SOURCE.`
+
+NP-O202 `candidate_class` is `UNSOURCED`. Its `review_outcome` reads: `NUMBER_PROVENANCE = NO_SOURCE.`
+
+### Fejes Tóth 1964
+
+The AMS PDF again returned HTTP 403 in this pass, so the printed page was not re-opened here.
+
+`audit/2026-12-03/WO-R5_bee_sources.md` on `main` records read depth `Full text` and quotes page 473:
+
+> By building such cells the bees would save per cell less than 0.35% of the area of an opening (and a much smaller percentage of the surface-area of a cell).
+
+> Under such conditions the above 'saving' is quite illusory.
+
+The open item in the earlier section of this note is closed by that file. This pass did not re-read the AMS scan.
+
+### Where 0.97 entered
+
+`git show` on these commits. The git author is the pusher, not proof of who wrote the number.
+
+- `2231bc8`, 2025-10-14, `Create bee.json`: adds `core_attributes.efficiency_factor` 0.97. The commit names no source and no model.
+- `2b6e769`, 2026-03-31: adds `patterns[0]` `hexagonal_tessellation` with `efficiency_factor` 0.97. Git author Claude.
+- `8946f8f`, 2026-07-02: adds `attributes.hexagonal_cell_efficiency` with value 0.97 and the source string `Hales (1999) 'Proof of the Honeycomb Conjecture', Discrete & Computational Geometry 36:5-69`. Git author Claude.
+- `a061a5b`, 2026-07-03: adds `attributes.hexagonal_tessellation` with value 0.97 and the source string `Hales (1999) 'The honeycomb conjecture', Discrete and Computational Geometry 25:1-22`. Git author Claude.
