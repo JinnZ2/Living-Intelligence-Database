@@ -591,7 +591,7 @@
       "name": "Gunnison's prairie dog",
       "ontology": "animal",
       "path": "ontology/animal/prairie_dog.json",
-      "description": "Alarm calls of Gunnison's prairie dogs carried information about the colour and shape of individual humans who elicited the calls.",
+      "description": "Alarm calls of Gunnison's prairie dogs carried information about the colour of clothes and the general shape of individual humans who elicited the calls.",
       "substrate_layer": "substrate_primary"
     },
     {

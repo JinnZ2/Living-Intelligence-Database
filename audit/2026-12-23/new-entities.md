@@ -85,7 +85,7 @@ Crystal stays the lattice and mineral category. Its schema requires `"ontology":
 
 ## LIDFIX1, 2026-12-23
 
-- 60-1 left unchanged. The 1991 prairie-dog abstract and PDF could not be opened (publisher abstract elided; PDF hosts returned 403).
+- 60-1 done. The ScienceDirect abstract for DOI 10.1016/S0003-3472(05)80117-4 says: "Field experiments at two natural colonies showed that the prairie dogs are able to encode information into their alarm calls about the colour of clothes and general shape of individual humans eliciting alarm calls." The prairie-dog description now says the alarm calls carried information about the colour of clothes and the general shape of individual humans who elicited the calls. The 1991 PDF was not opened.
 - 60-2 and 60-3: SAGUARO renamed DESERT_SUCC; link to SUN removed because SUN is Sunflower.
 - 60-4: first sentence now follows the Read & Perez-Moreno summary: some ectomycorrhizal fungi have the potential to mobilise nitrogen and phosphorus from organic polymers.
 - 60-5: Deer, Howie & Zussman removed from ice and graphite. Klein & Hurlbut pages not opened.
