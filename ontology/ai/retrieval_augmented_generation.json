@@ -1,0 +1,23 @@
+{
+  "id": "RAG",
+  "name": "Retrieval-augmented generation",
+  "ontology": "ai",
+  "description": "RAG joins a parametric seq2seq model with a dense Wikipedia index, so generation can condition on retrieved passages.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "LLM"
+    },
+    {
+      "relation": "synergy",
+      "target": "GNN"
+    }
+  ],
+  "substrate_layer": "language_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Lewis et al. (2020) Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, NeurIPS, arXiv:2005.11401.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Geology Intelligence Schema",
+  "type": "object",
+  "required": ["id", "name", "ontology"],
+  "properties": {
+    "coordination": { "$ref": "coordination.schema.json" },
+    "gate_sensing": { "$ref": "gate_sensing.schema.json" },
+    "functional_intelligence": { "$ref": "functional_intelligence.schema.json" },
+    "observation_context": { "$ref": "observation_context.schema.json" },
+    "id": { "type": "string" },
+    "emoji": { "type": "string" },
+    "name": { "type": "string" },
+    "ontology": { "const": "geology" },
+    "symbolic_code": { "type": "string" },
+    "description": { "type": "string" },
+    "links": { "type": "array" },
+    "entropy_profile": {
+      "type": "object",
+      "properties": {
+        "stability": { "type": "string", "enum": ["low", "medium", "high"] },
+        "adaptability": { "type": "string", "enum": ["low", "medium", "high"] },
+        "archetype": { "type": "string", "enum": ["chassis", "engine", "bridge", "cycle", "sensor"] }
+      }
+    },
+    "substrate_layer": {
+      "type": "string",
+      "enum": ["language_primary", "substrate_primary", "both"]
+    },
+    "metadata": { "type": "object" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "BRISTLECONE",
+  "name": "Bristlecone pine",
+  "ontology": "plant",
+  "description": "White Mountain bristlecone pines include trees dated by growth rings to more than 4,000 years. The wood holds a long climate record.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "OLD_GROWTH"
+    },
+    {
+      "relation": "resonance",
+      "target": "TEMPORAL"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Schulman (1958) Bristlecone Pine, Oldest Known Living Thing, National Geographic 113(3):354-372.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  },
+  "root_networks": true
+}

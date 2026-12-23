@@ -1,6 +1,22 @@
 {
   "entities": [
     {
+      "id": "ALPHAGO",
+      "name": "Policy-value tree search",
+      "ontology": "ai",
+      "path": "ontology/ai/alphago_mcts.json",
+      "description": "AlphaGo combines policy and value networks with Monte Carlo tree search. The 2016 paper reports a 5-0 match against a human European champion.",
+      "substrate_layer": "both"
+    },
+    {
+      "id": "ACO",
+      "name": "Ant colony optimization",
+      "ontology": "ai",
+      "path": "ontology/ai/ant_colony_optimization.json",
+      "description": "Ant colony system is a cooperative search method for the traveling salesman problem, using pheromone-like trails.",
+      "substrate_layer": "both"
+    },
+    {
       "id": "AUTOENC",
       "name": "Autoencoder",
       "ontology": "ai",
@@ -12,6 +28,38 @@
         "archetype": "bridge"
       },
       "substrate_layer": "language_primary"
+    },
+    {
+      "id": "BAYES_NET",
+      "name": "Bayesian network",
+      "ontology": "ai",
+      "path": "ontology/ai/bayesian_network.json",
+      "description": "A Bayesian network represents uncertain beliefs as a graph and updates them by propagation.",
+      "substrate_layer": "language_primary"
+    },
+    {
+      "id": "CNN",
+      "name": "Convolutional network",
+      "ontology": "ai",
+      "path": "ontology/ai/convolutional_network.json",
+      "description": "Convolutional networks classify handwritten characters by using local filters on 2D shapes. The 1998 paper also describes graph transformer networks for documents.",
+      "substrate_layer": "both"
+    },
+    {
+      "id": "DIFFUSION",
+      "name": "Diffusion model",
+      "ontology": "ai",
+      "path": "ontology/ai/diffusion_model.json",
+      "description": "A generative model that learns to reverse a gradual noising process. The 2020 paper reports image-synthesis scores on CIFAR-10 and LSUN.",
+      "substrate_layer": "both"
+    },
+    {
+      "id": "ECHO_STATE",
+      "name": "Echo state network",
+      "ontology": "ai",
+      "path": "ontology/ai/echo_state_network.json",
+      "description": "An echo state network trains only the readout weights. The recurrent state is treated as an echo of the input history.",
+      "substrate_layer": "both"
     },
     {
       "id": "EVOL_ALG",
@@ -66,6 +114,22 @@
       "substrate_layer": "language_primary"
     },
     {
+      "id": "LSTM",
+      "name": "Long short-term memory",
+      "ontology": "ai",
+      "path": "ontology/ai/lstm.json",
+      "description": "LSTM keeps a constant error flow through gated memory cells so a recurrent net can bridge long time lags.",
+      "substrate_layer": "both"
+    },
+    {
+      "id": "MOE",
+      "name": "Mixture of experts",
+      "ontology": "ai",
+      "path": "ontology/ai/mixture_of_experts.json",
+      "description": "A sparsely gated layer routes each input to a few expert networks, so capacity can grow without evaluating every expert.",
+      "substrate_layer": "both"
+    },
+    {
       "id": "NEURAL_NET",
       "name": "Neural Network",
       "ontology": "ai",
@@ -92,6 +156,14 @@
       "substrate_layer": "language_primary"
     },
     {
+      "id": "RAG",
+      "name": "Retrieval-augmented generation",
+      "ontology": "ai",
+      "path": "ontology/ai/retrieval_augmented_generation.json",
+      "description": "RAG joins a parametric seq2seq model with a dense Wikipedia index, so generation can condition on retrieved passages.",
+      "substrate_layer": "language_primary"
+    },
+    {
       "id": "SWARM_AI",
       "name": "Swarm Intelligence",
       "ontology": "ai",
@@ -102,6 +174,14 @@
         "adaptability": "high",
         "archetype": "cycle"
       },
+      "substrate_layer": "language_primary"
+    },
+    {
+      "id": "TRANSFORMER",
+      "name": "Transformer",
+      "ontology": "ai",
+      "path": "ontology/ai/transformer.json",
+      "description": "A sequence model built from attention, without recurrence or convolution. The 2017 paper reports translation results on WMT 2014.",
       "substrate_layer": "language_primary"
     },
     {
@@ -118,6 +198,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "ARCHERFISH",
+      "name": "Archerfish",
+      "ontology": "animal",
+      "path": "ontology/animal/archerfish.json",
+      "description": "Archerfish learn to judge the absolute size of aerial targets despite refraction at the water surface, including from novel viewpoints.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "BX",
       "name": "Bat",
       "ontology": "animal",
@@ -128,6 +216,14 @@
         "adaptability": "high",
         "archetype": "sensor"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "BEAVER",
+      "name": "Beaver",
+      "ontology": "animal",
+      "path": "ontology/animal/beaver.json",
+      "description": "Beaver dams change riparian habitat. In the central Adirondacks, engineered wetlands held herbaceous plants not found in unengineered riparian forest, and landscape richness rose by over 33 percent in that study.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -235,6 +331,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "ELECTRIC_EEL",
+      "name": "Electric eel",
+      "ontology": "animal",
+      "path": "ontology/animal/electric_eel.json",
+      "description": "High-voltage discharges activate prey motor neurons. Volleys can freeze free-swimming prey; doublets can make hidden prey twitch.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "EL",
       "name": "Elephant",
       "ontology": "animal",
@@ -300,6 +404,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "HONEYGUIDE",
+      "name": "Greater honeyguide",
+      "ontology": "animal",
+      "path": "ontology/animal/honeyguide.json",
+      "description": "Greater honeyguides lead human honey-hunters to bees' nests. A specialized Yao call raised guiding and nest finds in the Niassa study.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "HUMPBACK",
       "name": "Humpback Song",
       "ontology": "animal",
@@ -352,6 +464,30 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "LYREBIRD",
+      "name": "Superb lyrebird",
+      "ontology": "animal",
+      "path": "ontology/animal/lyrebird.json",
+      "description": "Male superb lyrebirds match four song types to distinct dance movements, in a predictable sequence. Males can sing without dancing.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "MANTIS_SHRIMP",
+      "name": "Mantis shrimp",
+      "ontology": "animal",
+      "path": "ontology/animal/mantis_shrimp.json",
+      "description": "The midband of the stomatopod eye carries carotenoid colour filters and tiered microvilli associated with colour and polarization vision.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "MEERKAT",
+      "name": "Meerkat",
+      "ontology": "animal",
+      "path": "ontology/animal/meerkat.json",
+      "description": "Meerkats guard from raised sites. Guarding increased when animals were fed, and there was no fixed rota.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "MONARCH",
       "name": "Monarch Butterfly",
       "ontology": "animal",
@@ -388,6 +524,14 @@
         "adaptability": "high",
         "archetype": "engine"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "NAKED_MOLE",
+      "name": "Naked mole-rat",
+      "ontology": "animal",
+      "path": "ontology/animal/naked_mole_rat.json",
+      "description": "Eusocial mammal. In the colony Jarvis observed, one female bred and the other animals formed task groups by size.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -440,6 +584,14 @@
         "adaptability": "medium",
         "archetype": "cycle"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "PRAIRIE_DOG",
+      "name": "Gunnison's prairie dog",
+      "ontology": "animal",
+      "path": "ontology/animal/prairie_dog.json",
+      "description": "Alarm calls of Gunnison's prairie dogs carried information about the colour and shape of individual humans who elicited the calls.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -534,6 +686,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "SNAP_SHRIMP",
+      "name": "Snapping shrimp",
+      "ontology": "animal",
+      "path": "ontology/animal/snapping_shrimp.json",
+      "description": "The snap of Alpheus heterochaelis comes from collapse of a cavitation bubble made by a fast water jet, not from claw contact.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "SP",
       "name": "Spider",
       "ontology": "animal",
@@ -544,6 +704,14 @@
         "adaptability": "medium",
         "archetype": "bridge"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "STARLING",
+      "name": "Starling flock",
+      "ontology": "animal",
+      "path": "ontology/animal/starling.json",
+      "description": "In starling flocks, the correlation length of velocity fluctuations grows with flock size. The correlations are scale-free.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -625,6 +793,22 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "APATITE",
+      "name": "Apatite",
+      "ontology": "crystal",
+      "path": "ontology/crystal/apatite.json",
+      "description": "Calcium phosphate mineral, treated in standard systematic mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "CALCITE",
+      "name": "Calcite",
+      "ontology": "crystal",
+      "path": "ontology/crystal/calcite.json",
+      "description": "Calcium carbonate mineral, treated in standard rock-forming mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "CRYSTAL_LATTICE",
       "name": "Crystal Lattice",
       "ontology": "crystal",
@@ -651,6 +835,62 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "FELDSPAR",
+      "name": "Feldspar",
+      "ontology": "crystal",
+      "path": "ontology/crystal/feldspar.json",
+      "description": "Framework silicate group, treated at length in rock-forming mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "GRAPHITE",
+      "name": "Graphite",
+      "ontology": "crystal",
+      "path": "ontology/crystal/graphite.json",
+      "description": "Carbon mineral with a layered lattice, treated in standard systematic mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "GYPSUM",
+      "name": "Gypsum",
+      "ontology": "crystal",
+      "path": "ontology/crystal/gypsum.json",
+      "description": "Hydrated calcium sulfate mineral, treated in standard systematic mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "HALITE",
+      "name": "Halite",
+      "ontology": "crystal",
+      "path": "ontology/crystal/halite.json",
+      "description": "Sodium chloride mineral, treated in standard systematic mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "ICE",
+      "name": "Ice",
+      "ontology": "crystal",
+      "path": "ontology/crystal/ice.json",
+      "description": "Crystalline water ice. Permafrost ground ice is a separate geology record. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "MAGNETITE",
+      "name": "Magnetite",
+      "ontology": "crystal",
+      "path": "ontology/crystal/magnetite.json",
+      "description": "Iron oxide mineral, treated in standard systematic mineralogy. Oceanic crust magnetization is a separate geology record. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "MICA",
+      "name": "Mica",
+      "ontology": "crystal",
+      "path": "ontology/crystal/mica.json",
+      "description": "Sheet silicate group, treated in rock-forming mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "OBS",
       "name": "Obsidian",
       "ontology": "crystal",
@@ -661,6 +901,22 @@
         "adaptability": "low",
         "archetype": "chassis"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "OLIVINE",
+      "name": "Olivine",
+      "ontology": "crystal",
+      "path": "ontology/crystal/olivine.json",
+      "description": "Orthosilicate mineral group, treated in rock-forming mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "PYRITE",
+      "name": "Pyrite",
+      "ontology": "crystal",
+      "path": "ontology/crystal/pyrite.json",
+      "description": "Iron sulfide mineral, treated in standard systematic mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -703,6 +959,22 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "ZIRCON",
+      "name": "Zircon",
+      "ontology": "crystal",
+      "path": "ontology/crystal/zircon.json",
+      "description": "Zirconium silicate mineral, treated in standard systematic mineralogy. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "BIOELECTRIC",
+      "name": "Bioelectric field",
+      "ontology": "energy",
+      "path": "ontology/energy/bioelectric_field.json",
+      "description": "Ion flows and voltage gradients regulate cell behaviour and can carry patterning information in development and regeneration.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "BIOGRID2",
       "name": "BioGrid 2.0",
       "ontology": "energy",
@@ -714,6 +986,14 @@
         "archetype": "bridge"
       },
       "substrate_layer": "language_primary"
+    },
+    {
+      "id": "CHEM_GRAD",
+      "name": "Chemical gradient",
+      "ontology": "energy",
+      "path": "ontology/energy/chemical_gradient.json",
+      "description": "Dodder seedlings orient growth along host-plant volatile gradients and can distinguish one host's volatiles from another's.",
+      "substrate_layer": "substrate_primary"
     },
     {
       "id": "CONSCIOUSNESS_BR",
@@ -755,6 +1035,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "ELECTROSTATIC",
+      "name": "Electrostatic field",
+      "ontology": "energy",
+      "path": "ontology/energy/electrostatic_field.json",
+      "description": "The electrostatic field is the charge-gradient field treated in classical electrostatics, including boundary-value problems and dielectrics.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "EMOTION_BR",
       "name": "Emotion Bridge",
       "ontology": "energy",
@@ -779,6 +1067,14 @@
         "archetype": "engine"
       },
       "substrate_layer": "both"
+    },
+    {
+      "id": "GEOMAGNETIC",
+      "name": "Geomagnetic recording in oceanic crust",
+      "ontology": "energy",
+      "path": "ontology/energy/geomagnetic_field.json",
+      "description": "Magnetic anomalies over oceanic ridges are explained by crust magnetized as it forms and moves away from the ridge while Earth's field reverses.",
+      "substrate_layer": "substrate_primary"
     },
     {
       "id": "GRAV",
@@ -846,6 +1142,22 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "OSMOTIC",
+      "name": "Osmotic and membrane water gradient",
+      "ontology": "energy",
+      "path": "ontology/energy/osmotic_gradient.json",
+      "description": "Water and mineral ions cross plant membranes through proteins. Pure lipid bilayers pass water only slowly and ions hardly at all.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "POROUS_FLOW",
+      "name": "Porous-media flow",
+      "ontology": "energy",
+      "path": "ontology/energy/porous_flow.json",
+      "description": "Darcy's experiments on water flow through sand relate discharge to the hydraulic gradient. The relation is the basis of aquifer flow calculations.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "PRESSURE",
       "name": "Pressure Field",
       "ontology": "energy",
@@ -898,6 +1210,70 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "AQUIFER",
+      "name": "Aquifer",
+      "ontology": "geology",
+      "path": "ontology/geology/aquifer.json",
+      "description": "Groundwater flow through porous media follows the hydraulic gradient. Aquifers are the geologic bodies that store and transmit that water.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "DUNE",
+      "name": "Sand dune",
+      "ontology": "geology",
+      "path": "ontology/geology/dune.json",
+      "description": "Wind moves sand by saltation and builds ripples and dunes. The forms are regular over scales much larger than a grain.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "FLUVIAL",
+      "name": "Fluvial system",
+      "ontology": "geology",
+      "path": "ontology/geology/fluvial.json",
+      "description": "A river basin moves sediment by erosion, transport, and deposition, from uplands to channels and lowlands.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "KARST",
+      "name": "Karst",
+      "ontology": "geology",
+      "path": "ontology/geology/karst.json",
+      "description": "Karst landscapes form where soluble rock dissolves. Flow, caves, and water supply are organised by that dissolution.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "PERMAFROST",
+      "name": "Permafrost",
+      "ontology": "geology",
+      "path": "ontology/geology/permafrost.json",
+      "description": "Permafrost is ground that stays at or below 0 C. Ground ice, thaw, and cold-climate weathering shape those landscapes.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "PLATE",
+      "name": "Plate tectonics",
+      "ontology": "geology",
+      "path": "ontology/geology/plate_tectonics.json",
+      "description": "Continental drift was argued from the mobility of continental blocks. Later, magnetic stripes on the ocean floor were read as a record of seafloor spreading.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "SOIL",
+      "name": "Soil",
+      "ontology": "geology",
+      "path": "ontology/geology/soil.json",
+      "description": "Soil properties are treated as a function of climate, organisms, topography, parent material, and time.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "ANT_ACACIA",
+      "name": "Ant-acacia",
+      "ontology": "plant",
+      "path": "ontology/plant/ant_acacia.json",
+      "description": "Swollen-thorn acacias feed and house Pseudomyrmex ants. The ants protect the plant from insects and neighbouring plants.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "ASPEN",
       "name": "Aspen Grove",
       "ontology": "plant",
@@ -921,6 +1297,22 @@
         "adaptability": "high",
         "archetype": "engine"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "BRISTLECONE",
+      "name": "Bristlecone pine",
+      "ontology": "plant",
+      "path": "ontology/plant/bristlecone.json",
+      "description": "White Mountain bristlecone pines include trees dated by growth rings to more than 4,000 years. The wood holds a long climate record.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "CARNIV_PLANT",
+      "name": "Carnivorous plant",
+      "ontology": "plant",
+      "path": "ontology/plant/carnivorous_plant.json",
+      "description": "Carnivory has evolved more than once. Most carnivorous plants occupy bright, nutrient-poor, wet habitats, and the trait has photosynthetic costs.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -976,6 +1368,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "DODDER",
+      "name": "Dodder",
+      "ontology": "plant",
+      "path": "ontology/plant/dodder.json",
+      "description": "Cuscuta pentagona seedlings grow toward host-plant volatiles and can prefer tomato volatiles over wheat volatiles.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "DUCKWEED",
       "name": "Duckweed",
       "ontology": "plant",
@@ -989,6 +1389,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "ECM",
+      "name": "Ectomycorrhiza",
+      "ontology": "plant",
+      "path": "ontology/plant/ectomycorrhiza.json",
+      "description": "Ectomycorrhizas cycle nutrients in ecosystems. The 2003 review asks how far mycorrhizal research has moved toward that ecosystem role.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "FE",
       "name": "Fern",
       "ontology": "plant",
@@ -999,6 +1407,14 @@
         "adaptability": "low",
         "archetype": "chassis"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "KELP",
+      "name": "Kelp forest",
+      "ontology": "plant",
+      "path": "ontology/plant/kelp.json",
+      "description": "Giant kelp Macrocystis pyrifera forms forests in several ocean regions. The review treats kelp communities as structured habitats.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -1113,6 +1529,22 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "AQUAPORIN",
+      "name": "Plant aquaporin",
+      "ontology": "plant",
+      "path": "ontology/plant/plant_aquaporin.json",
+      "description": "Some plant membrane proteins function as water channels. Their role in tissue water flow is studied with molecular and biophysical methods.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "PLANT_ION",
+      "name": "Plant membrane ion transport",
+      "ontology": "plant",
+      "path": "ontology/plant/plant_ion_transport.json",
+      "description": "Root mineral uptake depends on plasma-membrane transporters, including the H+-ATPase and transporters for potassium, phosphate, and nitrate.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "QUORUM",
       "name": "Quorum Biofilm",
       "ontology": "plant",
@@ -1123,6 +1555,14 @@
         "adaptability": "high",
         "archetype": "engine"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "RESURRECTION",
+      "name": "Resurrection plant",
+      "ontology": "plant",
+      "path": "ontology/plant/resurrection_plant.json",
+      "description": "Some southern African flowering plants survive drying of vegetative tissue to air-dryness and recover after rewetting.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -1139,6 +1579,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "SAGUARO",
+      "name": "Saguaro and desert succulents",
+      "ontology": "plant",
+      "path": "ontology/plant/saguaro.json",
+      "description": "Agaves and cacti exchange carbon dioxide and water under desert constraints of water, temperature, and light. CAM gas exchange is part of that physiology.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "SAWGRASS",
       "name": "Sawgrass",
       "ontology": "plant",
@@ -1152,6 +1600,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "SEAGRASS",
+      "name": "Seagrass",
+      "ontology": "plant",
+      "path": "ontology/plant/seagrass.json",
+      "description": "Seagrasses stabilize sediment, cycle nutrients, and have declined under nutrient and sediment runoff and other coastal stressors.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "SLIME",
       "name": "Slime Mold",
       "ontology": "plant",
@@ -1162,6 +1618,14 @@
         "adaptability": "high",
         "archetype": "sensor"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "SPHAGNUM",
+      "name": "Sphagnum",
+      "ontology": "plant",
+      "path": "ontology/plant/sphagnum.json",
+      "description": "Sphagnum grows at the apex, acidifies its surroundings by cation exchange, and its remains accumulate as peat where decay is slow.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -1591,6 +2055,26 @@
   ],
   "relations": [
     {
+      "source": "ALPHAGO",
+      "target": "RL_AGENT",
+      "relation": "synergy"
+    },
+    {
+      "source": "ALPHAGO",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "ACO",
+      "target": "SWARM_AI",
+      "relation": "synergy"
+    },
+    {
+      "source": "ACO",
+      "target": "ANT",
+      "relation": "synergy"
+    },
+    {
       "source": "AUTOENC",
       "target": "NEURAL_NET",
       "relation": "synergy"
@@ -1614,6 +2098,46 @@
       "source": "AUTOENC",
       "target": "ECHO",
       "relation": "temporal_bridge"
+    },
+    {
+      "source": "BAYES_NET",
+      "target": "GNN",
+      "relation": "synergy"
+    },
+    {
+      "source": "BAYES_NET",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "CNN",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "CNN",
+      "target": "TREE_GRAPH",
+      "relation": "geometry_link"
+    },
+    {
+      "source": "DIFFUSION",
+      "target": "GAN",
+      "relation": "synergy"
+    },
+    {
+      "source": "DIFFUSION",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "ECHO_STATE",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "ECHO_STATE",
+      "target": "ECHO",
+      "relation": "resonance"
     },
     {
       "source": "EVOL_ALG",
@@ -1711,6 +2235,26 @@
       "relation": "temporal_bridge"
     },
     {
+      "source": "LSTM",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "LSTM",
+      "target": "TEMPORAL",
+      "relation": "resonance"
+    },
+    {
+      "source": "MOE",
+      "target": "LLM",
+      "relation": "synergy"
+    },
+    {
+      "source": "MOE",
+      "target": "LSTM",
+      "relation": "synergy"
+    },
+    {
       "source": "NEURAL_NET",
       "target": "FRACTAL",
       "relation": "geometry_link"
@@ -1756,6 +2300,16 @@
       "relation": "resonance"
     },
     {
+      "source": "RAG",
+      "target": "LLM",
+      "relation": "synergy"
+    },
+    {
+      "source": "RAG",
+      "target": "GNN",
+      "relation": "synergy"
+    },
+    {
       "source": "SWARM_AI",
       "target": "BE",
       "relation": "synergy"
@@ -1781,6 +2335,16 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "TRANSFORMER",
+      "target": "LLM",
+      "relation": "synergy"
+    },
+    {
+      "source": "TRANSFORMER",
+      "target": "NEURAL_NET",
+      "relation": "synergy"
+    },
+    {
       "source": "AN",
       "target": "BE",
       "relation": "synergy"
@@ -1799,6 +2363,16 @@
       "source": "AN",
       "target": "ANT",
       "relation": "energy_coupling"
+    },
+    {
+      "source": "ARCHERFISH",
+      "target": "OC",
+      "relation": "synergy"
+    },
+    {
+      "source": "ARCHERFISH",
+      "target": "LIGHT_BR",
+      "relation": "energy_mode"
     },
     {
       "source": "BX",
@@ -1829,6 +2403,16 @@
       "source": "BX",
       "target": "SP",
       "relation": "connected_to"
+    },
+    {
+      "source": "BEAVER",
+      "target": "MANGROVE",
+      "relation": "synergy"
+    },
+    {
+      "source": "BEAVER",
+      "target": "FLUX",
+      "relation": "resonance"
     },
     {
       "source": "BE",
@@ -2056,6 +2640,16 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "ELECTRIC_EEL",
+      "target": "ELECTRIC_FIELD",
+      "relation": "energy_mode"
+    },
+    {
+      "source": "ELECTRIC_EEL",
+      "target": "MORMYRID",
+      "relation": "synergy"
+    },
+    {
       "source": "EL",
       "target": "WH",
       "relation": "synergy"
@@ -2196,6 +2790,16 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "HONEYGUIDE",
+      "target": "BE",
+      "relation": "synergy"
+    },
+    {
+      "source": "HONEYGUIDE",
+      "target": "STORYTELLER",
+      "relation": "synergy"
+    },
+    {
       "source": "HUMPBACK",
       "target": "WH",
       "relation": "synergy"
@@ -2316,6 +2920,36 @@
       "relation": "connected_to"
     },
     {
+      "source": "LYREBIRD",
+      "target": "HUMPBACK",
+      "relation": "synergy"
+    },
+    {
+      "source": "LYREBIRD",
+      "target": "SINE_WAVE",
+      "relation": "resonance"
+    },
+    {
+      "source": "MANTIS_SHRIMP",
+      "target": "CHAMELEON",
+      "relation": "synergy"
+    },
+    {
+      "source": "MANTIS_SHRIMP",
+      "target": "QUARTZ",
+      "relation": "resonance"
+    },
+    {
+      "source": "MEERKAT",
+      "target": "WOLF_PACK",
+      "relation": "synergy"
+    },
+    {
+      "source": "MEERKAT",
+      "target": "BE",
+      "relation": "synergy"
+    },
+    {
       "source": "MONARCH",
       "target": "BE",
       "relation": "synergy"
@@ -2409,6 +3043,16 @@
       "source": "MTN_LION",
       "target": "CYCLE",
       "relation": "temporal_bridge"
+    },
+    {
+      "source": "NAKED_MOLE",
+      "target": "ANT",
+      "relation": "synergy"
+    },
+    {
+      "source": "NAKED_MOLE",
+      "target": "BE",
+      "relation": "synergy"
     },
     {
       "source": "OC",
@@ -2514,6 +3158,16 @@
       "source": "PE",
       "target": "NEGENTROPY",
       "relation": "energy_coupling"
+    },
+    {
+      "source": "PRAIRIE_DOG",
+      "target": "WOLF",
+      "relation": "synergy"
+    },
+    {
+      "source": "PRAIRIE_DOG",
+      "target": "CROW",
+      "relation": "synergy"
     },
     {
       "source": "MANTIS",
@@ -2711,6 +3365,16 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "SNAP_SHRIMP",
+      "target": "PRESSURE",
+      "relation": "energy_mode"
+    },
+    {
+      "source": "SNAP_SHRIMP",
+      "target": "OC",
+      "relation": "synergy"
+    },
+    {
       "source": "SP",
       "target": "SPIRAL",
       "relation": "geometry_link"
@@ -2724,6 +3388,16 @@
       "source": "SP",
       "target": "FRACTAL",
       "relation": "resonance"
+    },
+    {
+      "source": "STARLING",
+      "target": "SWARM_AI",
+      "relation": "synergy"
+    },
+    {
+      "source": "STARLING",
+      "target": "FRACTAL",
+      "relation": "geometry_link"
     },
     {
       "source": "STORYTELLER",
@@ -2891,6 +3565,31 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "APATITE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "APATITE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "CALCITE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "CALCITE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "CALCITE",
+      "target": "KARST",
+      "relation": "synergy"
+    },
+    {
       "source": "CRYSTAL_LATTICE",
       "target": "QUARTZ",
       "relation": "energy_coupling"
@@ -2916,6 +3615,86 @@
       "relation": "resonance"
     },
     {
+      "source": "FELDSPAR",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "FELDSPAR",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "GRAPHITE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "GRAPHITE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "GYPSUM",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "GYPSUM",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "HALITE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "HALITE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "ICE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "ICE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "ICE",
+      "target": "PERMAFROST",
+      "relation": "synergy"
+    },
+    {
+      "source": "MAGNETITE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "MAGNETITE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "MAGNETITE",
+      "target": "GEOMAGNETIC",
+      "relation": "synergy"
+    },
+    {
+      "source": "MICA",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "MICA",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
       "source": "OBS",
       "target": "PLASMA_FIELD",
       "relation": "energy_coupling"
@@ -2929,6 +3708,26 @@
       "source": "OBS",
       "target": "FRACTAL",
       "relation": "geometry_link"
+    },
+    {
+      "source": "OLIVINE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "OLIVINE",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "PYRITE",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "PYRITE",
+      "target": "QUARTZ",
+      "relation": "synergy"
     },
     {
       "source": "QUARTZ",
@@ -2986,6 +3785,26 @@
       "relation": "geometry_link"
     },
     {
+      "source": "ZIRCON",
+      "target": "CRYSTAL_LATTICE",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "ZIRCON",
+      "target": "QUARTZ",
+      "relation": "synergy"
+    },
+    {
+      "source": "BIOELECTRIC",
+      "target": "ELECTRIC_FIELD",
+      "relation": "synergy"
+    },
+    {
+      "source": "BIOELECTRIC",
+      "target": "ELECTRIC_EEL",
+      "relation": "synergy"
+    },
+    {
       "source": "BIOGRID2",
       "target": "ROSETTA_SHAPE",
       "relation": "synergy"
@@ -3014,6 +3833,16 @@
       "source": "BIOGRID2",
       "target": "FLUX",
       "relation": "connected_to"
+    },
+    {
+      "source": "CHEM_GRAD",
+      "target": "DODDER",
+      "relation": "synergy"
+    },
+    {
+      "source": "CHEM_GRAD",
+      "target": "FLUX",
+      "relation": "synergy"
     },
     {
       "source": "CONSCIOUSNESS_BR",
@@ -3081,6 +3910,16 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "ELECTROSTATIC",
+      "target": "ELECTRIC_FIELD",
+      "relation": "synergy"
+    },
+    {
+      "source": "ELECTROSTATIC",
+      "target": "QUARTZ",
+      "relation": "resonance"
+    },
+    {
       "source": "EMOTION_BR",
       "target": "CONSCIOUSNESS_BR",
       "relation": "synergy"
@@ -3119,6 +3958,16 @@
       "source": "FLUX",
       "target": "SPIRAL",
       "relation": "geometry_link"
+    },
+    {
+      "source": "GEOMAGNETIC",
+      "target": "MAGNETIC_FIELD",
+      "relation": "synergy"
+    },
+    {
+      "source": "GEOMAGNETIC",
+      "target": "PLATE",
+      "relation": "synergy"
     },
     {
       "source": "GRAV",
@@ -3226,6 +4075,26 @@
       "relation": "connected_to"
     },
     {
+      "source": "OSMOTIC",
+      "target": "AQUAPORIN",
+      "relation": "synergy"
+    },
+    {
+      "source": "OSMOTIC",
+      "target": "FLUX",
+      "relation": "synergy"
+    },
+    {
+      "source": "POROUS_FLOW",
+      "target": "FLUX",
+      "relation": "synergy"
+    },
+    {
+      "source": "POROUS_FLOW",
+      "target": "AQUIFER",
+      "relation": "synergy"
+    },
+    {
       "source": "PRESSURE",
       "target": "FLUX",
       "relation": "synergy"
@@ -3301,6 +4170,86 @@
       "relation": "resonance"
     },
     {
+      "source": "AQUIFER",
+      "target": "POROUS_FLOW",
+      "relation": "synergy"
+    },
+    {
+      "source": "AQUIFER",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "DUNE",
+      "target": "FLUX",
+      "relation": "synergy"
+    },
+    {
+      "source": "DUNE",
+      "target": "SOIL",
+      "relation": "synergy"
+    },
+    {
+      "source": "FLUVIAL",
+      "target": "FLUX",
+      "relation": "synergy"
+    },
+    {
+      "source": "FLUVIAL",
+      "target": "SOIL",
+      "relation": "synergy"
+    },
+    {
+      "source": "KARST",
+      "target": "CALCITE",
+      "relation": "synergy"
+    },
+    {
+      "source": "KARST",
+      "target": "AQUIFER",
+      "relation": "synergy"
+    },
+    {
+      "source": "PERMAFROST",
+      "target": "ICE",
+      "relation": "synergy"
+    },
+    {
+      "source": "PERMAFROST",
+      "target": "SOIL",
+      "relation": "synergy"
+    },
+    {
+      "source": "PLATE",
+      "target": "GEOMAGNETIC",
+      "relation": "synergy"
+    },
+    {
+      "source": "PLATE",
+      "target": "MAGNETITE",
+      "relation": "synergy"
+    },
+    {
+      "source": "SOIL",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "SOIL",
+      "target": "MY",
+      "relation": "synergy"
+    },
+    {
+      "source": "ANT_ACACIA",
+      "target": "ANT",
+      "relation": "synergy"
+    },
+    {
+      "source": "ANT_ACACIA",
+      "target": "MY",
+      "relation": "synergy"
+    },
+    {
       "source": "ASPEN",
       "target": "ROOT_NET",
       "relation": "synergy"
@@ -3354,6 +4303,26 @@
       "source": "BAMBOO",
       "target": "FE",
       "relation": "connected_to"
+    },
+    {
+      "source": "BRISTLECONE",
+      "target": "OLD_GROWTH",
+      "relation": "synergy"
+    },
+    {
+      "source": "BRISTLECONE",
+      "target": "TEMPORAL",
+      "relation": "resonance"
+    },
+    {
+      "source": "CARNIV_PLANT",
+      "target": "VENUS",
+      "relation": "synergy"
+    },
+    {
+      "source": "CARNIV_PLANT",
+      "target": "ROOT_NET",
+      "relation": "synergy"
     },
     {
       "source": "CORDYCEPS",
@@ -3461,6 +4430,16 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "DODDER",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "DODDER",
+      "target": "FLUX",
+      "relation": "resonance"
+    },
+    {
       "source": "DUCKWEED",
       "target": "CYANO",
       "relation": "synergy"
@@ -3486,6 +4465,16 @@
       "relation": "temporal_bridge"
     },
     {
+      "source": "ECM",
+      "target": "MY",
+      "relation": "synergy"
+    },
+    {
+      "source": "ECM",
+      "target": "MOTHER_TREE",
+      "relation": "synergy"
+    },
+    {
       "source": "FE",
       "target": "FRACTAL",
       "relation": "geometry_link"
@@ -3498,6 +4487,16 @@
     {
       "source": "FE",
       "target": "SPIRAL",
+      "relation": "resonance"
+    },
+    {
+      "source": "KELP",
+      "target": "MANGROVE",
+      "relation": "synergy"
+    },
+    {
+      "source": "KELP",
+      "target": "FLUX",
       "relation": "resonance"
     },
     {
@@ -3696,6 +4695,26 @@
       "relation": "temporal_bridge"
     },
     {
+      "source": "AQUAPORIN",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "AQUAPORIN",
+      "target": "PHLOEM_XYLEM",
+      "relation": "synergy"
+    },
+    {
+      "source": "PLANT_ION",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "PLANT_ION",
+      "target": "PHLOEM_XYLEM",
+      "relation": "synergy"
+    },
+    {
       "source": "QUORUM",
       "target": "MY",
       "relation": "synergy"
@@ -3726,6 +4745,16 @@
       "relation": "temporal_bridge"
     },
     {
+      "source": "RESURRECTION",
+      "target": "MOSS",
+      "relation": "synergy"
+    },
+    {
+      "source": "RESURRECTION",
+      "target": "TARDI",
+      "relation": "synergy"
+    },
+    {
       "source": "ROOT_NET",
       "target": "MY",
       "relation": "synergy"
@@ -3734,6 +4763,16 @@
       "source": "ROOT_NET",
       "target": "FLUX",
       "relation": "resonance"
+    },
+    {
+      "source": "SAGUARO",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
+      "source": "SAGUARO",
+      "target": "SUN",
+      "relation": "energy_mode"
     },
     {
       "source": "SAWGRASS",
@@ -3759,6 +4798,16 @@
       "source": "SAWGRASS",
       "target": "CYCLE",
       "relation": "temporal_bridge"
+    },
+    {
+      "source": "SEAGRASS",
+      "target": "MANGROVE",
+      "relation": "synergy"
+    },
+    {
+      "source": "SEAGRASS",
+      "target": "ROOT_NET",
+      "relation": "synergy"
     },
     {
       "source": "SLIME",
@@ -3789,6 +4838,16 @@
       "source": "SLIME",
       "target": "FLUX",
       "relation": "energy_coupling"
+    },
+    {
+      "source": "SPHAGNUM",
+      "target": "MOSS",
+      "relation": "synergy"
+    },
+    {
+      "source": "SPHAGNUM",
+      "target": "MY",
+      "relation": "synergy"
     },
     {
       "source": "SUN",

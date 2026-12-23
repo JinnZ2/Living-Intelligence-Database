@@ -1,0 +1,23 @@
+{
+  "id": "LSTM",
+  "name": "Long short-term memory",
+  "ontology": "ai",
+  "description": "LSTM keeps a constant error flow through gated memory cells so a recurrent net can bridge long time lags.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "NEURAL_NET"
+    },
+    {
+      "relation": "resonance",
+      "target": "TEMPORAL"
+    }
+  ],
+  "substrate_layer": "both",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Hochreiter & Schmidhuber (1997) Neural Computation 9:1735-1780, DOI 10.1162/neco.1997.9.8.1735.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

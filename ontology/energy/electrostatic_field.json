@@ -1,0 +1,23 @@
+{
+  "id": "ELECTROSTATIC",
+  "name": "Electrostatic field",
+  "ontology": "energy",
+  "description": "The electrostatic field is the charge-gradient field treated in classical electrostatics, including boundary-value problems and dielectrics.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "ELECTRIC_FIELD"
+    },
+    {
+      "relation": "resonance",
+      "target": "QUARTZ"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Jackson (1998) Classical Electrodynamics, 3rd edition, Wiley.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

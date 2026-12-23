@@ -1,0 +1,23 @@
+{
+  "id": "BAYES_NET",
+  "name": "Bayesian network",
+  "ontology": "ai",
+  "description": "A Bayesian network represents uncertain beliefs as a graph and updates them by propagation.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "GNN"
+    },
+    {
+      "relation": "synergy",
+      "target": "NEURAL_NET"
+    }
+  ],
+  "substrate_layer": "language_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Pearl (1988) Probabilistic Reasoning in Intelligent Systems, Morgan Kaufmann.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

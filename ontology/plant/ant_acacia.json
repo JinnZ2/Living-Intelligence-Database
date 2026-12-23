@@ -1,0 +1,24 @@
+{
+  "id": "ANT_ACACIA",
+  "name": "Ant-acacia",
+  "ontology": "plant",
+  "description": "Swollen-thorn acacias feed and house Pseudomyrmex ants. The ants protect the plant from insects and neighbouring plants.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "ANT"
+    },
+    {
+      "relation": "synergy",
+      "target": "MY"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Janzen (1966) Evolution 20:249-275, DOI 10.1111/j.1558-5646.1966.tb03364.x.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  },
+  "root_networks": true
+}
