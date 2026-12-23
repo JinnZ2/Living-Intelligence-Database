@@ -2,7 +2,7 @@
   "id": "BEAVER",
   "name": "Beaver",
   "ontology": "animal",
-  "description": "Beaver dams change riparian habitat. In the central Adirondacks, engineered wetlands held herbaceous plants not found in unengineered riparian forest, and landscape richness rose by over 33 percent in that study.",
+  "description": "Beaver dams change riparian habitat. In the central Adirondacks, engineered wetlands held herbaceous plants not found in unengineered riparian forest, and beaver increased the number of species of herbaceous plants in the riparian zone by over 33 percent.",
   "links": [
     {
       "relation": "synergy",

@@ -28,7 +28,7 @@ Crystal stays the lattice and mineral category. Its schema requires `"ontology":
 
 - KELP Kelp forest
 - SEAGRASS Seagrass
-- SAGUARO Saguaro and desert succulents
+- DESERT_SUCC Desert succulents (agaves and cacti)
 - BRISTLECONE Bristlecone pine
 - CARNIV_PLANT Carnivorous plant
 - DODDER Dodder
@@ -82,3 +82,12 @@ Crystal stays the lattice and mineral category. Its schema requires `"ontology":
 ## Validation
 
 `./pipeline.sh`: 183 passed, 0 failed, 0 skipped. Index: 182 entities, 680 relations. Two known held links remain.
+
+## LIDFIX1, 2026-12-23
+
+- 60-1 left unchanged. The 1991 prairie-dog abstract and PDF could not be opened (publisher abstract elided; PDF hosts returned 403).
+- 60-2 and 60-3: SAGUARO renamed DESERT_SUCC; link to SUN removed because SUN is Sunflower.
+- 60-4: first sentence now follows the Read & Perez-Moreno summary: some ectomycorrhizal fungi have the potential to mobilise nitrogen and phosphorus from organic polymers.
+- 60-5: Deer, Howie & Zussman removed from ice and graphite. Klein & Hurlbut pages not opened.
+- 60-6: geology added to the two checkers. Layer L2, beside plasma, because these records are Earth bodies and processes.
+- 60-7 taken. 60-8: root_networks left out of the new plant entries. 60-9 left. 60-10 left. 60-11: lattice_type dropped on feldspar, mica, and olivine.

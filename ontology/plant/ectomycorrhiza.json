@@ -2,7 +2,7 @@
   "id": "ECM",
   "name": "Ectomycorrhiza",
   "ontology": "plant",
-  "description": "Ectomycorrhizas cycle nutrients in ecosystems. The 2003 review asks how far mycorrhizal research has moved toward that ecosystem role.",
+  "description": "Some ectomycorrhizal fungi have the potential to be directly involved in mobilization of nitrogen and phosphorus from the organic polymers in which they are sequestered. The 2003 review asks how far mycorrhizal research has moved toward that ecosystem role.",
   "links": [
     {
       "relation": "synergy",
@@ -19,6 +19,5 @@
     "added": "2026-12-23",
     "source_checked": "Read & Perez-Moreno (2003) New Phytologist 157:475-492, DOI 10.1046/j.1469-8137.2003.00704.x.",
     "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
-  },
-  "root_networks": true
+  }
 }

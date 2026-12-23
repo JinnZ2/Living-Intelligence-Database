@@ -224,7 +224,6 @@
     "KELP": "Kelp forest",
     "ANT_ACACIA": "Ant-acacia",
     "DODDER": "Dodder",
-    "SAGUARO": "Saguaro and desert succulents",
     "SEAGRASS": "Seagrass",
     "PLANT_ION": "Plant membrane ion transport",
     "TRANSFORMER": "Transformer",
@@ -261,7 +260,8 @@
     "KARST": "Karst",
     "AQUIFER": "Aquifer",
     "PERMAFROST": "Permafrost",
-    "DUNE": "Sand dune"
+    "DUNE": "Sand dune",
+    "DESERT_SUCC": "Desert succulents (agaves and cacti)"
   },
   "constants": {
     "phi": {

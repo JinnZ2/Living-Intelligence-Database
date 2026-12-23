@@ -32,6 +32,7 @@ INDEX_FILE = ROOT / "ontology_index.json"
 _ONTOLOGY_LAYER = {
     "shape":      "L0",   # geometric invariants, physical forms
     "crystal":    "L1",   # thermodynamic mineral structure
+    "geology":    "L2",   # Earth bodies and processes
     "energy":     "L1",   # field dynamics, thermodynamic conversion
     "plasma":     "L2",   # planetary-scale energy
     "plant":      "L3",   # ecological systems

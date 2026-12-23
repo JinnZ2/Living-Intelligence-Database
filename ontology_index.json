@@ -223,7 +223,7 @@
       "name": "Beaver",
       "ontology": "animal",
       "path": "ontology/animal/beaver.json",
-      "description": "Beaver dams change riparian habitat. In the central Adirondacks, engineered wetlands held herbaceous plants not found in unengineered riparian forest, and landscape richness rose by over 33 percent in that study.",
+      "description": "Beaver dams change riparian habitat. In the central Adirondacks, engineered wetlands held herbaceous plants not found in unengineered riparian forest, and beaver increased the number of species of herbaceous plants in the riparian zone by over 33 percent.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -1368,6 +1368,14 @@
       "substrate_layer": "substrate_primary"
     },
     {
+      "id": "DESERT_SUCC",
+      "name": "Desert succulents (agaves and cacti)",
+      "ontology": "plant",
+      "path": "ontology/plant/desert_succulents.json",
+      "description": "Agaves and cacti exchange carbon dioxide and water under desert constraints of water, temperature, and light. CAM gas exchange is part of that physiology.",
+      "substrate_layer": "substrate_primary"
+    },
+    {
       "id": "DODDER",
       "name": "Dodder",
       "ontology": "plant",
@@ -1393,7 +1401,7 @@
       "name": "Ectomycorrhiza",
       "ontology": "plant",
       "path": "ontology/plant/ectomycorrhiza.json",
-      "description": "Ectomycorrhizas cycle nutrients in ecosystems. The 2003 review asks how far mycorrhizal research has moved toward that ecosystem role.",
+      "description": "Some ectomycorrhizal fungi have the potential to be directly involved in mobilization of nitrogen and phosphorus from the organic polymers in which they are sequestered. The 2003 review asks how far mycorrhizal research has moved toward that ecosystem role.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -1576,14 +1584,6 @@
         "adaptability": "medium",
         "archetype": "bridge"
       },
-      "substrate_layer": "substrate_primary"
-    },
-    {
-      "id": "SAGUARO",
-      "name": "Saguaro and desert succulents",
-      "ontology": "plant",
-      "path": "ontology/plant/saguaro.json",
-      "description": "Agaves and cacti exchange carbon dioxide and water under desert constraints of water, temperature, and light. CAM gas exchange is part of that physiology.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -4430,6 +4430,11 @@
       "relation": "energy_coupling"
     },
     {
+      "source": "DESERT_SUCC",
+      "target": "ROOT_NET",
+      "relation": "synergy"
+    },
+    {
       "source": "DODDER",
       "target": "ROOT_NET",
       "relation": "synergy"
@@ -4763,16 +4768,6 @@
       "source": "ROOT_NET",
       "target": "FLUX",
       "relation": "resonance"
-    },
-    {
-      "source": "SAGUARO",
-      "target": "ROOT_NET",
-      "relation": "synergy"
-    },
-    {
-      "source": "SAGUARO",
-      "target": "SUN",
-      "relation": "energy_mode"
     },
     {
       "source": "SAWGRASS",
