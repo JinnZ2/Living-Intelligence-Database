@@ -1,0 +1,2 @@
+PASS  committed projection matches fresh derivation (dropped: ['counts', 'patterns', 'near_matches'])
+exit=0
