@@ -5937,8 +5937,8 @@
    "units": null,
    "method": "manual_entry",
    "fill_condition": "a source showing the measurement/observation/proof, or relabel evidence_type and mark VOID",
-   "reviewer": null,
-   "review_outcome": null,
+   "reviewer": "Claude (model: see commit trailer), for owner work order WO-R3 item E 2026-12-03",
+   "review_outcome": "NUMBER_PROVENANCE = NO_SOURCE. The cited source does not support the value: Hales 2001 (Discrete Comput Geom 25:1-22, doi 10.1007/s004540010071) proves 2D perimeter optimality and contains no volume/wax ratio; Fejes Toth 1964 (Bull AMS 70:468-481) reports the bee cell is not optimal and gives no 0.97. Same finding as NP-O201/O202 (WO-R1, audit/2026-12-03/WO-R1-bee-canonical-adoption.md section 4). Value 0.97 stays; flag beside it.",
    "status": "PROPOSED",
    "boundary": null,
    "environment_window": null
@@ -11717,6 +11717,61 @@
    "status": "PROPOSED",
    "boundary": null,
    "environment_window": null
+  },
+  {
+   "id": "NP-O226",
+   "table": "ontology",
+   "file": "ontology/animal/bee.json",
+   "json_path": "attributes.hexagonal_cell_efficiency.value",
+   "value": 0.97,
+   "candidate_class": "SOURCE_DOES_NOT_SUPPORT",
+   "signals": [
+    "PRECISION_EXCESS",
+    "EFFICIENCY_SCOPE_MISSING"
+   ],
+   "source_present": true,
+   "evidence_type_claimed": "mathematical_proof",
+   "method": null,
+   "fill_condition": "a source that states the volume/wax ratio with method, reference condition and units, or mark VOID",
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "reviewer": "Claude (model: see commit trailer), for owner work order WO-R3 item E 2026-12-03",
+   "review_outcome": "NUMBER_PROVENANCE = NO_SOURCE. The cited source does not support the value: Hales 2001 (Discrete Comput Geom 25:1-22, doi 10.1007/s004540010071) proves 2D perimeter optimality and contains no volume/wax ratio; Fejes Toth 1964 (Bull AMS 70:468-481) reports the bee cell is not optimal and gives no 0.97. Same finding as NP-O201/O202 (WO-R1, audit/2026-12-03/WO-R1-bee-canonical-adoption.md section 4). Value 0.97 stays; flag beside it.",
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null,
+   "added": "2026-12-03, WO-R3 item E; scanner numcheck.py cleared this value because a source field is present on its chain (has_source true); the cited source does not support the number, which a field check cannot see"
+  },
+  {
+   "id": "NP-P226",
+   "table": "provenance",
+   "file": "provenance/BE.json",
+   "json_path": "attributes.hexagonal_cell_efficiency",
+   "entity": "BE",
+   "entity_path": "ontology/animal/bee.json",
+   "step_id": "29bcd4671a6661b3654ff92900676fd3b0745ec9704d61361473779f231e7def",
+   "value": 0.97,
+   "candidate_class": "SOURCE_DOES_NOT_SUPPORT",
+   "signals": [
+    "method=manual_entry",
+    "EFFICIENCY_SCOPE_MISSING"
+   ],
+   "source_present": true,
+   "evidence_type_claimed": "mathematical_proof",
+   "reproducibility_claimed": "certain",
+   "method": "manual_entry",
+   "fill_condition": "a source showing the 0.97 volume/wax ratio, or relabel evidence_type and mark VOID",
+   "supersedes_step_of": "NP-P012 (step 36d6c752...)",
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "reviewer": "Claude (model: see commit trailer), for owner work order WO-R3 item E 2026-12-03",
+   "review_outcome": "NUMBER_PROVENANCE = NO_SOURCE. The cited source does not support the value: Hales 2001 (Discrete Comput Geom 25:1-22, doi 10.1007/s004540010071) proves 2D perimeter optimality and contains no volume/wax ratio; Fejes Toth 1964 (Bull AMS 70:468-481) reports the bee cell is not optimal and gives no 0.97. Same finding as NP-O201/O202 (WO-R1, audit/2026-12-03/WO-R1-bee-canonical-adoption.md section 4). Value 0.97 stays; flag beside it.",
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null,
+   "added": "2026-12-03, WO-R3 item E; scanner numcheck.py cleared this value because a source field is present on its chain (has_source true); the cited source does not support the number, which a field check cannot see"
   }
  ]
 }

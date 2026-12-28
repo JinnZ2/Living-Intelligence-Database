@@ -17,6 +17,7 @@ Pilot of a cross-repo pass that marks numbers which may be pattern fills: values
 | `LABEL_WITHOUT_SOURCE` | Carries an evidence label (`lab_measurement`, `field_observation`, `cyclic_observation`, `mathematical_proof`) and no source. The label claims more than the record holds. |
 | `SUM_MISMATCH` | Sibling fractions, weights or percentages that should close to 1 or 100 and don't. |
 | `FALSE_POSITIVE` | Flagged by the scanner, cleared on reading, with the reason. |
+| `SOURCE_DOES_NOT_SUPPORT` | A source field is present, so the scanner clears the value, but the cited source does not contain the number. Added 2026-12-03 (WO-R3 E, PROPOSED); a field check cannot find these, only reading the source can. |
 
 Signals on a row (not classes): `PRECISION_EXCESS` (2+ decimals on a dimensionless score with no method), `REPEATED_VALUE xN files` (same value in many unrelated entities), `method=manual_entry`.
 
@@ -53,3 +54,12 @@ Signals on a row (not classes): `PRECISION_EXCESS` (2+ decimals on a dimensionle
 - `environment_window`: the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply.
 
 Signal `EFFICIENCY_SCOPE_MISSING`: the key names an efficiency and `boundary`, `environment_window`, `units` and the goal ("useful to whom") are not stated. This repo: 242 rows.
+
+## Added 2026-12-03 (WO-R3 item E, PROPOSED)
+
+- `NP-O226`: `ontology/animal/bee.json` `attributes.hexagonal_cell_efficiency.value` = 0.97, class `SOURCE_DOES_NOT_SUPPORT`. No row existed: the attribute carries a source field (Hales), so `numcheck.py` cleared it.
+- `NP-P226`: `provenance/BE.json` step `29bcd467...` (the WO-R1 adoption step) for the same field, same class.
+- `NP-P012` (step `36d6c752...`, superseded by `29bcd467...`): `reviewer` and `review_outcome` slots filled with the same NO_SOURCE outcome.
+- Correction to `audit/2026-12-03/WO-R1-bee-canonical-adoption.md` section 4: it says "No register row exists" for `hexagonal_cell_efficiency`. That holds for the ontology value. A provenance row did exist (`NP-P012`, reviewer empty). That file is not edited; this note sits beside it.
+- `efficiency_factor` 0.97 (`NP-O201`, `NP-O202`) was already filled by WO-R1; not touched.
+- The summary block counts are the 2026-12-01 pilot counts and are not recomputed.
