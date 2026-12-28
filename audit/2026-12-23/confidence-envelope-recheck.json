@@ -1,0 +1,12 @@
+{
+  "record": "CONFIDENCE_ENVELOPE_RECHECK",
+  "status": "PROPOSED",
+  "date": "2026-12-23",
+  "file": "registry/confidence_records.json",
+  "schema": "schemas/translation_loss_blocks.schema.json",
+  "result": "FAIL",
+  "error": "Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)",
+  "repair_in_place": false,
+  "related_pr": 39,
+  "note": "Both the live envelope and the PR #39 projection are kept. This recheck does not edit either file."
+}

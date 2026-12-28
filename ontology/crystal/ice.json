@@ -1,0 +1,29 @@
+{
+  "id": "ICE",
+  "name": "Ice",
+  "ontology": "crystal",
+  "description": "Crystalline water ice. Permafrost ground ice is a separate geology record. No lattice constant or efficiency number is entered; those values were not read from a source for this record.",
+  "links": [
+    {
+      "relation": "energy_coupling",
+      "target": "CRYSTAL_LATTICE"
+    },
+    {
+      "relation": "synergy",
+      "target": "QUARTZ"
+    },
+    {
+      "relation": "synergy",
+      "target": "PERMAFROST"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Klein & Hurlbut (1993) Manual of Mineralogy, 21st edition, Wiley. Identification only; no numeric property was copied from this book. Deer, Howie & Zussman (2013) was removed: its table of contents lists neither ice nor graphite. The Klein & Hurlbut page for this mineral was not opened.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  },
+  "lattice_type": "hexagonal ice",
+  "structure": "hexagonal ice"
+}

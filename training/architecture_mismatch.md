@@ -150,4 +150,4 @@ This document is not only for inference. It is also for AI agents contributing n
 - Framework README: [calibration/README.md](https://github.com/JinnZ2/thermodynamic-accountability-framework/tree/main/calibration)
 - Companion modules: `calibration_audit`, `observation_dependence`, `adaptation_debt`
 
-The framework is CC0. This adaptation is also CC0-compatible with the database's MIT license. Copy, re-publish, and propagate.
+The framework is CC0. This adaptation is also CC0-compatible with the database's CC0 1.0 Universal licence. Copy, re-publish, and propagate.

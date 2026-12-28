@@ -1,0 +1,23 @@
+{
+  "id": "ARCHERFISH",
+  "name": "Archerfish",
+  "ontology": "animal",
+  "description": "Archerfish learn to judge the absolute size of aerial targets despite refraction at the water surface, including from novel viewpoints.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "OC"
+    },
+    {
+      "relation": "energy_mode",
+      "target": "LIGHT_BR"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Schuster et al. (2004) Current Biology 14:1565-1568, DOI 10.1016/j.cub.2004.08.050.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

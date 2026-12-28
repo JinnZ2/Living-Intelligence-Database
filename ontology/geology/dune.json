@@ -1,0 +1,23 @@
+{
+  "id": "DUNE",
+  "name": "Sand dune",
+  "ontology": "geology",
+  "description": "Wind moves sand by saltation and builds ripples and dunes. The forms are regular over scales much larger than a grain.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "FLUX"
+    },
+    {
+      "relation": "synergy",
+      "target": "SOIL"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Bagnold (1941) The Physics of Blown Sand and Desert Dunes, Methuen.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

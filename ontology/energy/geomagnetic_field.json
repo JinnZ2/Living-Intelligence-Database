@@ -1,0 +1,23 @@
+{
+  "id": "GEOMAGNETIC",
+  "name": "Geomagnetic recording in oceanic crust",
+  "ontology": "energy",
+  "description": "Magnetic anomalies over oceanic ridges are explained by crust magnetized as it forms and moves away from the ridge while Earth's field reverses.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "MAGNETIC_FIELD"
+    },
+    {
+      "relation": "synergy",
+      "target": "PLATE"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Vine & Matthews (1963) Nature 199:947-949, DOI 10.1038/199947a0.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

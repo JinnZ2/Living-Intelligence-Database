@@ -1,0 +1,23 @@
+{
+  "id": "ECHO_STATE",
+  "name": "Echo state network",
+  "ontology": "ai",
+  "description": "An echo state network trains only the readout weights. The recurrent state is treated as an echo of the input history.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "NEURAL_NET"
+    },
+    {
+      "relation": "resonance",
+      "target": "ECHO"
+    }
+  ],
+  "substrate_layer": "both",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Jaeger (2001) GMD Report 148; DOI 10.24406/publica-fhg-291111.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "TRANSFORMER",
+  "name": "Transformer",
+  "ontology": "ai",
+  "description": "A sequence model built from attention, without recurrence or convolution. The 2017 paper reports translation results on WMT 2014.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "LLM"
+    },
+    {
+      "relation": "synergy",
+      "target": "NEURAL_NET"
+    }
+  ],
+  "substrate_layer": "language_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Vaswani et al. (2017) Attention Is All You Need, NeurIPS, arXiv:1706.03762.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}
