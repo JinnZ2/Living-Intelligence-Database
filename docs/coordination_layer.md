@@ -123,3 +123,9 @@ each differently:
 | `validation/audit.py` | `relational_confidence`, counted into the confidence distribution |
 | `validation/grounding_inspector.py` | the cross-domain counts into a score; `relational_confidence` compared against that score |
 | `validation/goal_refiner.py` | only whether the key `cross_domain_count` is present (adds to a score) |
+
+Correction, 2026-12-21 (added; the table above is kept as written): the `mycelium.json`
+row says the network claims are "flagged as contested". That label came from the Karst 2023
+abstract and is a mislabel. Karst 2023 is a review of existing field studies with no new
+data and does not call the claims disputed. Status: UNMEASURED (CMN-channel attribution not
+isolated). Full read and testable items: `docs/KARST_2023_METHOD_REVIEW.md`.

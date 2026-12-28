@@ -1,0 +1,68 @@
+{
+ "status": "PROPOSED",
+ "order": "WO-R1b, owner message 2026-12-03 17:19 CST",
+ "date": "2026-12-03",
+ "agent": "Perplexity Computer",
+ "model": "Claude Opus 5.5 (self-report)",
+ "rule": "Append-only sidecar. No target file below is edited; each note names the exact file and JSON path (or registry id) it sits beside.",
+ "notes": [
+  {
+   "id": "R1b-N1",
+   "kind": "WRONG_CITATION",
+   "beside": [
+    {
+     "file": "ontology/animal/bee.json",
+     "json_path": "attributes.hexagonal_cell_efficiency.scope.evidence.source"
+    },
+    {
+     "file": "registry/sources.json",
+     "source_id": "82b3eb8372a3528ecd8d9a7727a15218d883dab31cc46bbd64ac73dbafe0123d"
+    }
+   ],
+   "cited_as": "Hales (1999) 'Proof of the Honeycomb Conjecture', Discrete & Computational Geometry 36:5-69",
+   "note": "WRONG_CITATION -> Hales, \"The Honeycomb Conjecture\", Discrete Comput Geom 25:1-22 (2001), arXiv math/9906042, 2D perimeter only.",
+   "correction_text": "Fejes Toth (Bull. AMS 70:468-481, 1964): his ideal cell (two hexagons and two rhombi) saves \"less than 0.35% of the area of an opening\" per cell (p. 473), in ideal geometry only; with real wall width he calls the saving \"quite illusory\" (p. 473). It is not 0.35% of total wax or of cell surface. Natural combs hold up to ~18% Fejes Toth cells (Yang et al. 2022, Apidologie 53:6, doi 10.1007/s13592-022-00915-8); the paper's own words: \"an average of no more than 18% Fejes Toth cells on natural combs\".",
+   "correct_source_id": "d7edcf682f167b9c7b1fea102fd52c821ee78d80ab366078dfef9628f4c12dec"
+  },
+  {
+   "id": "R1b-N2",
+   "kind": "NUMBER_PROVENANCE",
+   "beside": [
+    {
+     "file": "ontology/animal/bee.json",
+     "json_path": "core_attributes.efficiency_factor",
+     "value": 0.97
+    },
+    {
+     "file": "ontology/animal/bee.json",
+     "json_path": "patterns[0].efficiency_factor",
+     "value": 0.97
+    }
+   ],
+   "register_rows": [
+    "NP-O201",
+    "NP-O202"
+   ],
+   "note": "NUMBER_PROVENANCE=NO_SOURCE (measured wax economy: NONE FOUND, WO-R5). Value stays."
+  },
+  {
+   "id": "R1b-N3",
+   "kind": "NUMBER_PROVENANCE",
+   "beside": [
+    {
+     "file": "ontology/animal/bee.json",
+     "json_path": "attributes.hexagonal_cell_efficiency.value",
+     "value": 0.97
+    },
+    {
+     "file": "provenance/BE.json",
+     "step_id": "29bcd4671a6661b3654ff92900676fd3b0745ec9704d61361473779f231e7def",
+     "value": 0.97
+    }
+   ],
+   "register_rows": [],
+   "register_rows_note": "No ontology row on main; NP-O226 / NP-P226 proposed in open draft #40, not merged, not touched here.",
+   "note": "NUMBER_PROVENANCE=NO_SOURCE (measured wax economy: NONE FOUND, WO-R5). Value stays."
+  }
+ ]
+}

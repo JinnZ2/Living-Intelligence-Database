@@ -1,0 +1,23 @@
+{
+  "id": "AQUIFER",
+  "name": "Aquifer",
+  "ontology": "geology",
+  "description": "Groundwater flow through porous media follows the hydraulic gradient. Aquifers are the geologic bodies that store and transmit that water.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "POROUS_FLOW"
+    },
+    {
+      "relation": "synergy",
+      "target": "ROOT_NET"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Darcy (1856) Les fontaines publiques de la ville de Dijon; Freeze & Cherry (1979) Groundwater, Prentice-Hall.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

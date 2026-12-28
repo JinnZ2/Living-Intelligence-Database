@@ -1,0 +1,52 @@
+{
+ "since": "2026-12-07",
+ "until": "2026-12-21",
+ "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+ "entries": [
+  {
+   "query_id": "be_comb_geometry",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28honeycomb+OR+%22comb+building%22+OR+%22comb+cell%22%29+AND+%28bee+OR+Apis%29%29+AND+FIRST_IDATE%3A%5B2026-12-07+TO+2026-12-21%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "be_comb_geometry.json",
+   "bytes": 20698,
+   "sha256": "38634cb074a495717df4a7625e39dce65c7f779ef975e47f7c0d5a40dab7f5c7",
+   "hit_count": 3
+  },
+  {
+   "query_id": "be_thermoregulation",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28thermoregulation+OR+%22brood+temperature%22+OR+%22nest+temperature%22%29+AND+%28Apis+OR+honeybee%29%29+AND+FIRST_IDATE%3A%5B2026-12-07+TO+2026-12-21%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "be_thermoregulation.json",
+   "bytes": 14093,
+   "sha256": "6de234d5540e5870d23e1b65d1db5c27a3aa5be2814404c62df369466a554478",
+   "hit_count": 2
+  },
+  {
+   "query_id": "my_phosphorus",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28mycorrhiz%2A%29+AND+TITLE_ABS%3A%28phosphorus+OR+phosphate%29+AND+TITLE_ABS%3A%28transfer+OR+uptake+OR+mobiliz%2A+OR+transloc%2A+OR+%2232P%22+OR+%2233P%22+OR+hyphal%29%29+AND+FIRST_IDATE%3A%5B2026-12-07+TO+2026-12-21%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "my_phosphorus.json",
+   "bytes": 37897,
+   "sha256": "11ae8c111885fdb3e8ee01c55168bfe3b3681c92132cf3b11e0feca343cfd1c1",
+   "hit_count": 6
+  },
+  {
+   "query_id": "root_water_uptake",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22root+water+uptake%22+AND+%28%22soil+water+potential%22+OR+drought%29%29+AND+FIRST_IDATE%3A%5B2026-12-07+TO+2026-12-21%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "root_water_uptake.json",
+   "bytes": 131620,
+   "sha256": "16c6a33ddccbc2383351b6de81180a7ecc94b6283994cd555f581fdd44d7ab1c",
+   "hit_count": 19
+  },
+  {
+   "query_id": "biosphere_recycling",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28biosphere+AND+%28%22nutrient+recycling%22+OR+%22biogeochemical+cycl%2A%22%29+AND+%28planetary+OR+Earth%29%29+AND+FIRST_IDATE%3A%5B2026-12-07+TO+2026-12-21%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "biosphere_recycling.json",
+   "bytes": 5874,
+   "sha256": "9a73f361cffda16f160ce1870c73160b2ef0208c11452bcab01ec7e072de96e1",
+   "hit_count": 1
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "MANTIS_SHRIMP",
+  "name": "Mantis shrimp",
+  "ontology": "animal",
+  "description": "The midband of the stomatopod eye carries carotenoid colour filters and tiered microvilli associated with colour and polarization vision.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "CHAMELEON"
+    },
+    {
+      "relation": "resonance",
+      "target": "QUARTZ"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Marshall (1988) Nature 333:557-560, DOI 10.1038/333557a0.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

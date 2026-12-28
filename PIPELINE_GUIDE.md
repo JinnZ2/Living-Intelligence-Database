@@ -200,3 +200,7 @@ git commit -m "Create my_new_entity.json"
 | `Missing required 'id' or 'name'` | Ensure your entity JSON has `id`, `name`, and `ontology` fields |
 | `Validation error` | Check your entity against the schema in `schemas/<type>.schema.json` |
 | Entity not in index | Run `./pipeline.sh build` to regenerate the index |
+
+## Note added 2026-12-23 (PROPOSED)
+
+Geology is added as its own ontology type, `ontology/geology/`, with `schemas/geology.schema.json`. Crystal remains the lattice and mineral category. Soil, aquifers, karst, rivers, dunes, permafrost, and plate motion are not lattice minerals, so they are not filed under crystal. The table above is left as it was.

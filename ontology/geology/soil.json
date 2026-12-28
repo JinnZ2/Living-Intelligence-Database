@@ -1,0 +1,23 @@
+{
+  "id": "SOIL",
+  "name": "Soil",
+  "ontology": "geology",
+  "description": "Soil properties are treated as a function of climate, organisms, topography, parent material, and time.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "ROOT_NET"
+    },
+    {
+      "relation": "synergy",
+      "target": "MY"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Jenny (1941) Factors of Soil Formation, McGraw-Hill.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "KARST",
+  "name": "Karst",
+  "ontology": "geology",
+  "description": "Karst landscapes form where soluble rock dissolves. Flow, caves, and water supply are organised by that dissolution.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "CALCITE"
+    },
+    {
+      "relation": "synergy",
+      "target": "AQUIFER"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "metadata": {
+    "status": "PROPOSED",
+    "added": "2026-12-23",
+    "source_checked": "Ford & Williams (2007) Karst Hydrogeology and Geomorphology, Wiley.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+  }
+}
