@@ -1,0 +1,275 @@
+{
+ "record": "WEEKLY_INTAKE",
+ "status": "PROPOSED; nothing here is reviewed",
+ "window": {
+  "since": "2026-12-14",
+  "until": "2026-12-28"
+ },
+ "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+ "queries_sha256": "6800a68886ded85dd5f224acb80971e134ca68f61d5d0327136ba85c974f3f9c",
+ "snapshots": [
+  {
+   "query_id": "be_comb_geometry",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28honeycomb+OR+%22comb+building%22+OR+%22comb+cell%22%29+AND+%28bee+OR+Apis%29%29+AND+FIRST_IDATE%3A%5B2026-12-14+TO+2026-12-28%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "be_comb_geometry.json",
+   "bytes": 2282,
+   "sha256": "e1914a4fcbf2f0f13b8ed1ac313c10ad944ae7f1ba5b8fd8d0ee10387e1a5efa",
+   "hit_count": 1
+  },
+  {
+   "query_id": "be_thermoregulation",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28thermoregulation+OR+%22brood+temperature%22+OR+%22nest+temperature%22%29+AND+%28Apis+OR+honeybee%29%29+AND+FIRST_IDATE%3A%5B2026-12-14+TO+2026-12-28%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "be_thermoregulation.json",
+   "bytes": 8351,
+   "sha256": "f2aa0d1b7bf618d91ce4ee08d00c286941c3d7da2dd3e5881d439d1a98e9f7d4",
+   "hit_count": 1
+  },
+  {
+   "query_id": "my_phosphorus",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%28mycorrhiz%2A%29+AND+TITLE_ABS%3A%28phosphorus+OR+phosphate%29+AND+TITLE_ABS%3A%28transfer+OR+uptake+OR+mobiliz%2A+OR+transloc%2A+OR+%2232P%22+OR+%2233P%22+OR+hyphal%29%29+AND+FIRST_IDATE%3A%5B2026-12-14+TO+2026-12-28%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "my_phosphorus.json",
+   "bytes": 20224,
+   "sha256": "46a8d821aa707e8108c073f8453d8f562670ec6f63c8613a7d6e67917f50abfd",
+   "hit_count": 4
+  },
+  {
+   "query_id": "root_water_uptake",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22root+water+uptake%22+AND+%28%22soil+water+potential%22+OR+drought%29%29+AND+FIRST_IDATE%3A%5B2026-12-14+TO+2026-12-28%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "root_water_uptake.json",
+   "bytes": 27496,
+   "sha256": "c2b1aaa0b706b3bf3a84f96aa123a8f909e93c686c2a96eee57afcc8362b2062",
+   "hit_count": 4
+  },
+  {
+   "query_id": "biosphere_recycling",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28biosphere+AND+%28%22nutrient+recycling%22+OR+%22biogeochemical+cycl%2A%22%29+AND+%28planetary+OR+Earth%29%29+AND+FIRST_IDATE%3A%5B2026-12-14+TO+2026-12-28%5D&format=json&resultType=core&pageSize=100&cursorMark=%2A",
+   "state": "SAVED",
+   "file": "biosphere_recycling.json",
+   "bytes": 7972,
+   "sha256": "315777908eaa5ec2e3495f8d2dccf54df2bdc9c357a52b9c8db0c0656d938515",
+   "hit_count": 2
+  }
+ ],
+ "not_run": [],
+ "counts": {
+  "kept": 1,
+  "removed": 11,
+  "candidates": 1,
+  "hypotheses": 3,
+  "hypotheses_by_rule": {
+   "HX1": 1,
+   "HX2": 0,
+   "HX3": 1,
+   "HX4": 1
+  },
+  "removed_by_reason": {
+   "F1 NO_ABSTRACT": 2,
+   "F4 SEEN_IN_EARLIER_INTAKE": 9
+  }
+ },
+ "removed": [
+  {
+   "query_id": "be_comb_geometry",
+   "pmid": null,
+   "doi": null,
+   "title": "Functional hydrogel dressings for skin wound healing: from materials to clinical translation",
+   "reason": "F1 NO_ABSTRACT"
+  },
+  {
+   "query_id": "be_thermoregulation",
+   "pmid": "43187701",
+   "doi": "10.1038/s42003-026-10795-8",
+   "title": "Bumble bee workers adopt new roles and reshape social networks after queen loss.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "my_phosphorus",
+   "pmid": null,
+   "doi": "10.64898/2026.12.15.774109",
+   "title": "Ammonium-nitrogen coupled with phosphorus uptake and transport in the arbuscular fungus–cotton symbiotic system",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "my_phosphorus",
+   "pmid": "43210313",
+   "doi": "10.1007/978-1-0716-5803-1_19",
+   "title": "Root Exudation and Beneficial Microbes in the Rhizosphere.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "my_phosphorus",
+   "pmid": "43201009",
+   "doi": "10.3389/fpls.2026.1971832",
+   "title": "Mixed inoculation with arbuscular mycorrhizal fungi alleviates drought stress and improves alfalfa forage quality, photosynthesis and nutrient absorption.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "root_water_uptake",
+   "pmid": "43204913",
+   "doi": "10.1016/j.micres.2026.128882",
+   "title": "Water uptake by arbuscular mycorrhizal extraradical hyphae: Important or not?",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "root_water_uptake",
+   "pmid": "43206679",
+   "doi": "10.1186/s12870-026-09961-1",
+   "title": "Spatio-temporal variation of deep soil water use patterns of dominant understory herbaceous plants in subtropical forests with seasonal drought.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "root_water_uptake",
+   "pmid": "43187994",
+   "doi": "10.1186/s12870-026-09962-0",
+   "title": "Genome‑wide identification, evolutionary dynamics, and functional characterization of the CsOSCA gene family in tea plants.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "root_water_uptake",
+   "pmid": "43217083",
+   "doi": "10.1016/j.dib.2026.113505",
+   "title": "Tomato crop monitoring through LoRaWAN IoT devices: the dataset of a three-year long testbed.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "biosphere_recycling",
+   "pmid": "43202190",
+   "doi": "10.1093/sumbio/qvag045",
+   "title": "Marine holobionts: a model arena for host-microbe biology, from ecosystem function to biotechnology.",
+   "reason": "F4 SEEN_IN_EARLIER_INTAKE"
+  },
+  {
+   "query_id": "biosphere_recycling",
+   "pmid": null,
+   "doi": null,
+   "title": "How microbes could sustain life on the moon",
+   "reason": "F1 NO_ABSTRACT"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "C:43238527:MY:phosphorus_transfer_efficiency",
+   "query_id": "my_phosphorus",
+   "work": {
+    "pmid": "43238527",
+    "doi": "10.3390/jof12120959",
+    "title": "Phosphorus Supply and Mycorrhizal Inoculation Affect Selenium Accumulation and the Plant-to-Soil Selenium Ratio in Maize on a Calcareous Soil.",
+    "first_index_date": "2026-12-25",
+    "first_publication_date": "2026-12-18",
+    "pub_types": [
+     "Journal Article"
+    ],
+    "flags": [],
+    "abstract_sha256": "6743cc0968ca26ce5ed5954b66a599ac5a8f859bc2902f8467b688507a9e0bbd"
+   },
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "claim": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+    "claim_sha256": "6d3791f6b2c6f18a0a84f62d25f1de5217dcca6749021e3821e2d1affc439b3d",
+    "value": 0.85
+   },
+   "touched_record_unindexed": false,
+   "quote_candidates": [
+    {
+     "quote": "Phosphorus (P) supply and arbuscular mycorrhizal fungi (AMF) are proposed remedies, but whether they act on the same component is unresolved.",
+     "truncated": false
+    },
+    {
+     "quote": "AMF altered the plant-to-soil Se ratio: whole-plant bioconcentration rose 18.1% (p = 0.005), whereas shoot Se concentration and root-to-shoot transfer did not.",
+     "truncated": false
+    }
+   ],
+   "numbers": [
+    {
+     "span": "50",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "1 mg",
+     "role": "CONDITION_NUMBER",
+     "rule": "R4: unit-bearing number, no spread language",
+     "unit": "mg",
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "1",
+     "role": "UNCHECKED",
+     "rule": "R5: role not settled by the rules",
+     "unit": null,
+     "pm": false,
+     "pct": false
+    },
+    {
+     "span": "± 2.6%",
+     "role": "DEVIATION_CANDIDATE",
+     "rule": "R1: explicit ±",
+     "unit": null,
+     "pm": true,
+     "pct": true
+    }
+   ],
+   "reading_state": "AWAITING_READER"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H:HX1:C:43238527:MY:phosphorus_transfer_efficiency",
+   "rule": "HX1",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43238527:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract gives numbers on a value-like scale; one may bear on MY.phosphorus_transfer_efficiency = 0.85.",
+   "falsifier": "A reader finds each number measures a different quantity from the field's scope.definition.",
+   "evidence_spans": [
+    "± 2.6%"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX1"
+  },
+  {
+   "id": "H:HX3:C:43238527:MY:phosphorus_transfer_efficiency",
+   "rule": "HX3",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43238527:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract states a ± spread; the field's own prose has no deviation candidate.",
+   "falsifier": "A reader finds the ± is for a different quantity than the field's value.",
+   "evidence_spans": [
+    "± 2.6%"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX3"
+  },
+  {
+   "id": "H:HX4:C:43238527:MY:phosphorus_transfer_efficiency",
+   "rule": "HX4",
+   "touches": {
+    "entity": "MY",
+    "field": "phosphorus_transfer_efficiency",
+    "candidate": "C:43238527:MY:phosphorus_transfer_efficiency"
+   },
+   "statement": "The abstract names biosphere-carried conditions (nutrient, soil) for MY, a BIOSPHERE dependency candidate.",
+   "falsifier": "A reader finds the condition is not one the entity depends on, or the dependency runs the other way.",
+   "evidence_spans": [
+    "nutrient",
+    "soil"
+   ],
+   "status": "PROPOSED",
+   "generated_by": "HX4"
+  }
+ ]
+}
