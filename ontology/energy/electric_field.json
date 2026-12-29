@@ -3,10 +3,10 @@
   "name": "Electric Field",
   "emoji": "⚡",
   "ontology": "energy",
-  "symbolic_code": "[ELEC_FIELD_CHARGE_GRADIENT]",
-  "description": "Charge-gradient intelligence mediating force between charged bodies. Governs signal propagation, potential difference, and electromagnetic coupling.",
+  "symbolic_code": "[ELEC_FIELD_POTENTIAL_GRADIENT]",
+  "description": "Force per unit charge at a point in space. In statics the field is the negative gradient of a scalar potential, E = -grad(phi), and charge density is the source of that potential: div E = rho/eps0. With changing fields a second term enters, E = -grad(phi) - dA/dt. It is not a gradient of charge.",
   "core_attributes": {
-    "pattern": "charge gradient, field line propagation, potential difference",
+    "pattern": "negative gradient of the electric potential, charge density as source, potential difference as the line integral of the field",
     "energy_mode": "directive"
   },
   "links": [
@@ -50,7 +50,80 @@
             "atomic orbital energy levels: Coulomb's law predicts H atom spectrum to 10⁻¹² accuracy (quantum corrections)"
           ],
           "relational_dependencies_verified": true,
-          "relational_confidence": 0.99
+          "relational_confidence": 0.99,
+          "correction": {
+            "source": "Williams, Faller, Hill (1971) Phys Rev Lett 26:721-724 [original NOT OPENED; result read as quoted in Spavieri, Gillies, Rodriguez (2004) Metrologia 41:S159-S170, 2026-12-29]",
+            "scope": "value, definition, cross_domain_examples, relational_confidence, falsifiability and measurement_limits of coulomb_force_precision",
+            "class": "SOURCE_DOES_NOT_SUPPORT",
+            "note": "0.99 is unsourced. The entry cites two sources, Cavendish 1773 and Williams, Faller, Hill 1971. Both were checked as reported in Spavieri, Gillies, Rodriguez 2004, and neither original was opened. As reported there, neither gives 0.99: Cavendish bounds the departure of the exponent from 2 at about 3 x 10^-2, and Williams et al. give (2.7 +/- 3.1) x 10^-16. Read as a fractional accuracy, 0.99 is one part in a hundred. The old value is kept and marked, not replaced; a consumer should treat it as VOID.",
+            "measured": [
+              {
+                "quantity": "deviation q of the exponent from 2 in F ~ 1/r^(2+q)",
+                "value": 2.7e-16,
+                "uncertainty": 3.1e-16,
+                "unit": null,
+                "status": "OBSERVED",
+                "source": [
+                  "Williams, Faller, Hill (1971) Phys Rev Lett 26:721-724 [original NOT OPENED; result read as quoted in Spavieri, Gillies, Rodriguez (2004) Metrologia 41:S159-S170, 2026-12-29]"
+                ]
+              },
+              {
+                "quantity": "bound on |q|, Cavendish null experiment of 1772-73, unpublished by him",
+                "value": 0.03,
+                "unit": null,
+                "status": "OBSERVED",
+                "source": [
+                  "Spavieri, Gillies, Rodriguez (2004) Physical implications of Coulomb's Law. Metrologia 41:S159-S170. doi:10.1088/0026-1394/41/5/S06, Table 1 [text read 2026-12-29 through a page reader]"
+                ]
+              },
+              {
+                "quantity": "photon mass upper limit, stated by the listing as 1e-18 eV",
+                "value": 1.78e-54,
+                "unit": "kg",
+                "status": "DERIVED (basis: OBSERVED)",
+                "source": [
+                  "Particle Data Group listing for the photon mass, citing Ryutov (2007) [listing read 2026-12-29; Ryutov NOT OPENED]"
+                ]
+              }
+            ],
+            "line_by_line": [
+              {
+                "text": "15 orders of magnitude in charge separation",
+                "reading": "UNSOURCED",
+                "note": "Spavieri et al. (2004) list tests from nuclear scale, about 10^-13 cm, to about 10^6 km in Jupiter's field, each at its own precision. That is about 24 orders, no single precision covers it, and no source read gives 15."
+              },
+              {
+                "text": "verified to 1 part in 10^16",
+                "reading": "SUPPORTED",
+                "note": "As a bound on the exponent, in one laboratory geometry."
+              },
+              {
+                "text": "photon mass < 10^-54 kg confirmed by galactic magnetic field observations, explains why Coulomb's law is exact",
+                "reading": "SOURCE_DOES_NOT_SUPPORT",
+                "note": "The listed limit is about 1.8 x 10^-54 kg and comes from the solar wind. A limit is evidence that no departure was seen. It does not explain the law or show it is exact."
+              },
+              {
+                "text": "gravitational inverse-square law verified to 1 part in 10^4 at human scales",
+                "reading": null,
+                "note": "Not checked for this record."
+              },
+              {
+                "text": "Coulomb's law predicts the H atom spectrum to 10^-12",
+                "reading": "CONTRADICTED",
+                "note": "The 1S Lamb shift is about 2.5 x 10^-6 of the 1S binding energy, so the Coulomb potential alone stops well short of 10^-12. Relativistic, recoil and QED terms supply the rest. DERIVED from the listed contributions, Hydrogen 1S Lamb shift contributions, arXiv:2211.05411 [read 2026-12-29]"
+              },
+              {
+                "text": "deviation above 1 part in 10^6 at any accessible scale requires modification",
+                "reading": "CONTRADICTED",
+                "note": "Vacuum polarization already modifies the potential at short range and is visible in hydrogen (about -215 MHz of the 1S shift). The test holds only for the long-range static law. DERIVED, Hydrogen 1S Lamb shift contributions, arXiv:2211.05411 [read 2026-12-29]"
+              },
+              {
+                "text": "quantum corrections become significant below 10^-15 m",
+                "reading": "CONTRADICTED",
+                "note": "They are measured in the hydrogen atom, whose size is near 10^-10 m. The distance at which they reach a stated size: VOID, no source opened gives one."
+              }
+            ]
+          }
         },
         "falsifiability": "If measured electrostatic force deviates from F=kq₁q₂/r² by more than 1 part in 10⁶ at any accessible scale, Coulomb's law requires modification.",
         "measurement_limits": "Near-perfect precision applies only to point charges in vacuum — in dielectric media, effective permittivity modifies the force constant. Quantum corrections become significant below 10⁻¹⁵ m.",
@@ -61,5 +134,49 @@
         ]
       }
     }
+  },
+  "metadata": {
+    "status": "OBSERVED for the field relations; the kept numeric block is marked, see evidence.correction",
+    "corrected": "2026-12-29",
+    "sources": {
+      "electrostatic relation": [
+        "Jackson (1998) Classical Electrodynamics, 3rd edition, Wiley, section 1.5 [electrostatic relation as already recorded in the merged entry ELECTROSTATIC, ontology/energy/electrostatic_field.json; book not reopened for this record]",
+        "Feynman, Leighton, Sands, The Feynman Lectures on Physics, vol. II, ch. 15, Table 15-1 [chapter page read online 2026-12-29 through a page reader, table rows quoted back]"
+      ],
+      "time-varying relation": [
+        "Feynman, Leighton, Sands, The Feynman Lectures on Physics, vol. II, ch. 15, Table 15-1 [chapter page read online 2026-12-29 through a page reader, table rows quoted back]"
+      ],
+      "Gauss' law": [
+        "Feynman, Leighton, Sands, The Feynman Lectures on Physics, vol. II, ch. 15, Table 15-1 [chapter page read online 2026-12-29 through a page reader, table rows quoted back]"
+      ]
+    },
+    "replaced_text": {
+      "note": "Words that stood on main until this correction, kept so the change can be traced.",
+      "text": {
+        "symbolic_code": "[ELEC_FIELD_CHARGE_GRADIENT]",
+        "description": "Charge-gradient intelligence mediating force between charged bodies. Governs signal propagation, potential difference, and electromagnetic coupling.",
+        "core_attributes.pattern": "charge gradient, field line propagation, potential difference"
+      },
+      "reasons": {
+        "charge gradient": "The gradient is of the potential. Charge density is a source term, not the thing whose gradient is taken. A uniformly charged region has zero charge gradient and still has a field.",
+        "governs signal propagation": "A static electric field carries no propagating signal. Propagation needs the coupled, time-varying electric and magnetic fields; see EM_FIELD.",
+        "field line propagation": "Field lines are a drawing of direction and density. Nothing propagates along them in statics."
+      }
+    },
+    "void": [
+      {
+        "slot": "coordination, gate_sensing, functional_intelligence, observation_context",
+        "why": "No information entered. A field is not an organism; whether these blocks apply is not decided here."
+      },
+      {
+        "slot": "transmission_modes, conversion_efficiency, pattern_couplings",
+        "why": "No source read gives a value."
+      },
+      {
+        "slot": "distance at which quantum corrections pass a stated size",
+        "why": "No source opened gives one."
+      }
+    ],
+    "anchor_point": "Not settled by evidence: whether 0.99 should be kept and marked, or set to null. Kept, because the repo rule is to mark and not overwrite. Circle back if any script reads the value as a measurement."
   }
 }
