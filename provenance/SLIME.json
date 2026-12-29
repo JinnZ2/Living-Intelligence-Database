@@ -15,7 +15,7 @@
    "params": {
     "entity": "SLIME",
     "field": "attributes.core_efficiency_factor",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65",
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853",
     "evidence_type": "lab_measurement",
     "reproducibility": "high"
    },
@@ -40,7 +40,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.carrier",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -66,7 +66,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.signal",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -92,7 +92,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.record",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -118,7 +118,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.closure",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -144,7 +144,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.trust_basis",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -170,7 +170,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.energy_cost",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -196,7 +196,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.loop_topology",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": null,
    "assumptions": [],
@@ -224,7 +224,7 @@
    "params": {
     "entity": "SLIME",
     "field": "coordination.assumption_trace",
-    "entity_file_sha256": "b401f1ae6c8e72a9a1f559a6260a34e2d4e5fd4e774f2187c23b3ffeec39cd65"
+    "entity_file_sha256": "b8cbdc7e61dba706f1525aaafd6d519b1418986b568556f78824ecede2257853"
    },
    "value": [
     "optimization requires an optimizer",

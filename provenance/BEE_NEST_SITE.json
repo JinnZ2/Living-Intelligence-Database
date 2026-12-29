@@ -15,7 +15,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "attributes.quorum_threshold_at_site",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1",
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161",
     "evidence_type": "not_assessed",
     "reproducibility": "not_assessed"
    },
@@ -52,7 +52,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "attributes.time_to_decision",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1",
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161",
     "evidence_type": "not_assessed",
     "reproducibility": "not_assessed"
    },
@@ -89,7 +89,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "attributes.choice_accuracy",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1",
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161",
     "evidence_type": "not_assessed",
     "reproducibility": "not_assessed"
    },
@@ -124,7 +124,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.carrier",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -150,7 +150,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.signal",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -176,7 +176,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.record",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -202,7 +202,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.closure",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -228,7 +228,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.trust_basis",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -254,7 +254,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.energy_cost",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -280,7 +280,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.loop_topology",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": null,
    "assumptions": [],
@@ -308,7 +308,7 @@
    "params": {
     "entity": "BEE_NEST_SITE",
     "field": "coordination.assumption_trace",
-    "entity_file_sha256": "78cd93c9ca9307f181d54b7e466b36f1854d573a6a07abba67ccd7f977abd9b1"
+    "entity_file_sha256": "4c3b104bf3438aa2372d81496afaab76ccd3212e9e15fe0f47684b29c40ca161"
    },
    "value": [
     "coordination requires money",

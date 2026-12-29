@@ -742,8 +742,8 @@
       "source_path": "registry/sources.json",
       "status": "PRESENT",
       "snapshot": "snapshots/base/registry/sources.json",
-      "sha256": "e379cb03fc94322b5cfa61f8448c5cfa26b4432ad9de59692b0808fef8000008",
-      "git_blob": "72758ca8311aeaa8cd9cb6c29ae8dcd1f3169416",
+      "sha256": "39f5ff67ff2dc3991a0740b680b551f39900d3cee6b35d54fcef94da9c533d5d",
+      "git_blob": "1f0ffd9b4862c650b991485e9896b2258f287d90",
       "source_url": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/ad2ae9b6c8e7bb685c07c989f11c9e528c9f323d/registry/sources.json"
     },
     {
@@ -752,8 +752,8 @@
       "source_path": "registry/sources.json",
       "status": "PRESENT",
       "snapshot": "snapshots/main/registry/sources.json",
-      "sha256": "e5ced39a807e8ad8e02c2427923a716d568e88e5d4d92b99de14b84dc4d295da",
-      "git_blob": "7b6a3262ae4ad7f0c030a95f96bff15de0e8be99",
+      "sha256": "c24aaa6bee0d5dd6b20cef8a7ca1884c041999228cffce551f9aca49b7305e17",
+      "git_blob": "1b085e12858e903c18b6db05cc8e981c22f63e92",
       "source_url": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb/registry/sources.json"
     },
     {
@@ -762,8 +762,8 @@
       "source_path": "registry/sources.json",
       "status": "PRESENT",
       "snapshot": "snapshots/original-head/registry/sources.json",
-      "sha256": "ed046dbabdfa5ec15cfb3149cfdae2e6c00afe93fdbcebfe8a27e4bf7dabd0be",
-      "git_blob": "f11f5b5f256cfb972fb2751fb3fd0b03716034f9",
+      "sha256": "7b194ffcbf630ee155840da5ada40f67355c859447a3b31bf4fe978ab0b81df3",
+      "git_blob": "fd8e0f7c2d58fdad651d3e78df29abad072e8c22",
       "source_url": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/72e6831fcc5699e2e29e6659cdcf7d61c44e1863/registry/sources.json"
     },
     {

@@ -174,7 +174,7 @@
       "canonical_path": "registry/sources.json",
       "action": "BOTH_SIDE_APPEND_UNION",
       "original_alternative": "snapshots/original-head/registry/sources.json",
-      "original_sha256": "ed046dbabdfa5ec15cfb3149cfdae2e6c00afe93fdbcebfe8a27e4bf7dabd0be",
+      "original_sha256": "7b194ffcbf630ee155840da5ada40f67355c859447a3b31bf4fe978ab0b81df3",
       "source_url": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/72e6831fcc5699e2e29e6659cdcf7d61c44e1863/registry/sources.json"
     },
     {
