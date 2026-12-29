@@ -342,7 +342,7 @@
   {
    "entity": "ELECTRIC_FIELD",
    "path": "ontology/energy/electric_field.json",
-   "steps": 1,
+   "steps": 2,
    "head_steps": 1
   },
   {

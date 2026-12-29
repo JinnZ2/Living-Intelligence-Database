@@ -29,6 +29,38 @@
    "claim": null,
    "void": null,
    "snapshot_class": null
+  },
+  {
+   "id": "86144f688fcc2b4ec4e963fe6ec1d04e88a7d3aa10fab429b35ea111fbc849c1",
+   "inputs": [
+    "1435cc4389f2258769b830e43f540181100b3b1bb917555bad80c185dd808852",
+    "894e00a93151fcafc4bd284a65c2003ba36d9be7c2e204df03df2b5ff0ce9c41"
+   ],
+   "method": {
+    "name": "manual_entry",
+    "version": "1"
+   },
+   "params": {
+    "entity": "ELECTRIC_FIELD",
+    "field": "attributes.coulomb_force_precision",
+    "entity_file_sha256": "917b3ed6cc87cf02c95eeef835abed7929de38672c8fb1ba91780fdcfbcaa662",
+    "evidence_type": "lab_measurement",
+    "reproducibility": "certain",
+    "correction": {
+     "scope": "value, definition, cross_domain_examples, relational_confidence, falsifiability and measurement_limits of coulomb_force_precision",
+     "note": "0.99 is in neither cited source. Williams et al. bound the deviation of the exponent from 2 at (2.7 +/- 3.1) x 10^-16. Read as a fractional accuracy, 0.99 is one part in a hundred. The old value is kept and marked, not replaced; a consumer should treat it as VOID."
+    }
+   },
+   "value": 0.99,
+   "assumptions": null,
+   "scope": null,
+   "status": null,
+   "status_note": "not assessed in this vocabulary",
+   "supersedes": "c56c616ea7890cfd9a1d4afa39c7307ecd1e9135d973cb1c3c55db53f10653a2",
+   "declared_pre_run": "1c5336845f1d8862e864adff777ac0dfb5e5eabb",
+   "claim": null,
+   "void": null,
+   "snapshot_class": null
   }
  ]
 }

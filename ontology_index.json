@@ -1013,7 +1013,7 @@
       "name": "Electric Field",
       "ontology": "energy",
       "path": "ontology/energy/electric_field.json",
-      "description": "Charge-gradient intelligence mediating force between charged bodies. Governs signal propagation, potential difference, and electromagnetic coupling.",
+      "description": "Force per unit charge at a point in space. In statics the field is the negative gradient of a scalar potential, E = -grad(phi), and charge density is the source of that potential: div E = rho/eps0. With changing fields a second term enters, E = -grad(phi) - dA/dt. It is not a gradient of charge.",
       "entropy_profile": {
         "stability": "high",
         "adaptability": "medium",
