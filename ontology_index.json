@@ -476,7 +476,7 @@
       "name": "Mantis shrimp",
       "ontology": "animal",
       "path": "ontology/animal/mantis_shrimp.json",
-      "description": "The midband of the stomatopod eye carries carotenoid colour filters and tiered microvilli associated with colour and polarization vision.",
+      "description": "Stomatopods read many narrow channels and sort by them rather than finely comparing them: 12 colour receptor types from 300 to 720 nm, linear and circular polarization, light on the brain itself, water-borne chemistry, vibration and touch. A spring and latch then delivers a strike set up in advance, too fast to correct on the way.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -690,7 +690,7 @@
       "name": "Snapping shrimp",
       "ontology": "animal",
       "path": "ontology/animal/snapping_shrimp.json",
-      "description": "The snap of Alpheus heterochaelis comes from collapse of a cavitation bubble made by a fast water jet, not from claw contact.",
+      "description": "Pistol or snapping shrimp, family Alpheidae. One large claw stores force, latches and snaps shut in about half a millisecond, throwing a water jet. The sound comes from collapse of the cavitation bubble the jet makes, not from claw contact. The animal also feels jets and touch, senses low-frequency water motion, sees through a clear hood that shields its brain from its own shock waves, and pairs with gobies as lookouts.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -790,6 +790,14 @@
         "adaptability": "high",
         "archetype": "engine"
       },
+      "substrate_layer": "substrate_primary"
+    },
+    {
+      "id": "WOOD_FROG",
+      "name": "Wood frog",
+      "ontology": "animal",
+      "path": "ontology/animal/wood_frog.json",
+      "description": "Rana sylvatica (also Lithobates sylvaticus) freezes and restarts. Ice starting at the skin is the trigger. The liver answers within minutes, circulation runs for about 20 hours while glucose is spread and organs give up water, then the heart stops. On thaw the heart returns first and function returns in stages. Recovery is not instant or whole: endurance is still 40% down four days later.",
       "substrate_layer": "substrate_primary"
     },
     {
@@ -3562,6 +3570,21 @@
     {
       "source": "WOLF",
       "target": "BIOGRID2",
+      "relation": "energy_coupling"
+    },
+    {
+      "source": "WOOD_FROG",
+      "target": "TARDI",
+      "relation": "synergy"
+    },
+    {
+      "source": "WOOD_FROG",
+      "target": "RESURRECTION",
+      "relation": "synergy"
+    },
+    {
+      "source": "WOOD_FROG",
+      "target": "ICE",
       "relation": "energy_coupling"
     },
     {

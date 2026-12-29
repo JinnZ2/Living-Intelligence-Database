@@ -2,7 +2,7 @@
   "id": "MANTIS_SHRIMP",
   "name": "Mantis shrimp",
   "ontology": "animal",
-  "description": "The midband of the stomatopod eye carries carotenoid colour filters and tiered microvilli associated with colour and polarization vision.",
+  "description": "Stomatopods read many narrow channels and sort by them rather than finely comparing them: 12 colour receptor types from 300 to 720 nm, linear and circular polarization, light on the brain itself, water-borne chemistry, vibration and touch. A spring and latch then delivers a strike set up in advance, too fast to correct on the way.",
   "links": [
     {
       "relation": "synergy",
@@ -15,9 +15,396 @@
   ],
   "substrate_layer": "substrate_primary",
   "metadata": {
-    "status": "PROPOSED",
+    "status": "OBSERVED where a source is named; expanded record, not yet reviewed by a second family",
+    "reading_depth": "Read from abstracts, not full papers, except Streets 2022 (PMID 35224643) and Donohue 2018 (PMID 29946145), read in full. Each citation states its own depth.",
+    "second_family_review": "None. No second model family has reviewed this entry.",
     "added": "2026-12-23",
+    "expanded": "2026-12-29",
     "source_checked": "Marshall (1988) Nature 333:557-560, DOI 10.1038/333557a0.",
-    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+    "channels": [
+      {
+        "channel": "colour",
+        "reads": "12 receptor types, 300 to 720 nm. Fine discrimination is poor. It recognizes rather than compares, though 2025 work finds some comparison as well.",
+        "status": "OBSERVED",
+        "source": [
+          "Thoen HH, How MJ, Chiou TH, et al. (2014) A different form of color vision in mantis shrimp. Science 343(6169):411-3. doi:10.1126/science.1245824. PMID 24458639 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Wang CJ, Marshall NJ (2025) Behavioural evidence of spectral opponent processing in the visual system of stomatopod crustaceans. J Exp Biol 228(1). doi:10.1242/jeb.247952. PMID 39670570 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "ultraviolet",
+        "reads": "One receptor class peaks at 345 nm. Six types are built from two pigments plus filters.",
+        "status": "OBSERVED",
+        "source": [
+          "Cronin TW, Marshall NJ, Quinn CA, et al. (1994) Ultraviolet photoreception in mantis shrimp. Vision Res 34(11):1443-52. doi:10.1016/0042-6989(94)90145-7. PMID 8023455 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Bok MJ, Porter ML, Place AR, et al. (2014) Biological sunscreens tune polychromatic ultraviolet vision in mantis shrimp. Curr Biol 24(14):1636-1642. doi:10.1016/j.cub.2014.05.071. PMID 24998530 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "linear polarization",
+        "reads": "The eye rolls to line receptors up with the light and raise contrast.",
+        "status": "OBSERVED",
+        "source": [
+          "Daly IM, How MJ, Partridge JC, et al. (2016) Dynamic polarization vision in mantis shrimps. Nat Commun 7:12140. doi:10.1038/ncomms12140. PMID 27401817 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "circular polarization",
+        "reads": "Tells left from right handed light.",
+        "status": "OBSERVED",
+        "source": [
+          "Chiou TH, Kleinlogel S, Cronin T, et al. (2008) Circular polarization vision in a stomatopod crustacean. Curr Biol 18(6):429-34. doi:10.1016/j.cub.2008.02.066. PMID 18356053 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Gagnon YL, Templin RM, How MJ, et al. (2015) Circularly Polarized Light as a Communication Signal in Mantis Shrimps. Curr Biol 25(23):3074-8. doi:10.1016/j.cub.2015.10.047. PMID 26585281 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "light on the brain",
+        "reads": "Sensors outside the eyes. 76.9% of animals without eyes still reacted to light, against 27.3% in the dark.",
+        "status": "OBSERVED",
+        "source": [
+          "Donohue MW, Cohen JH, Cronin TW (2018) Cerebral photoreception in mantis shrimp. Sci Rep 8(1):9689. doi:10.1038/s41598-018-28004-w. PMID 29946145 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "channel": "water chemistry",
+        "reads": "Antennules flick and sample odour in pulses, mostly on the outward stroke.",
+        "status": "OBSERVED",
+        "source": [
+          "Mead KS, Koehl MA (2000) Stomatopod antennule design: the asymmetry, sampling efficiency and ontogeny of olfactory flicking. J Exp Biol 203(Pt 24):3795-808. doi:10.1242/jeb.203.24.3795. PMID 11076742 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "vibration and touch",
+        "reads": "Graded escape, from a backward lurch of up to one-third of body length to a full loop and swim.",
+        "status": "OBSERVED",
+        "source": [
+          "Heitler WJ, Fraser K, Ferrero EA (2000) Escape behaviour in the stomatopod crustacean Squilla mantis, and the evolution of the caridoid escape reaction. J Exp Biol 203(Pt 2):183-92. doi:10.1242/jeb.203.2.183. PMID 10607528 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "position",
+        "reads": "Path integration home from the sun, then sky polarization, then its own movement.",
+        "status": "OBSERVED",
+        "source": [
+          "Patel RN, Cronin TW (2020) Mantis Shrimp Navigate Home Using Celestial and Idiothetic Path Integration. Curr Biol 30(11):1981-1987.e3. doi:10.1016/j.cub.2020.03.023. PMID 32275879 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      }
+    ],
+    "strike_order": [
+      "muscle loads the spring while the latch holds",
+      "aim and force are set before release",
+      "latch lets go and the limb strikes",
+      "bubble collapse gives a second hit"
+    ],
+    "strike_order_source": {
+      "status": "OBSERVED",
+      "source": [
+        "Zack TI, Claverie T, Patek SN (2009) Elastic energy storage in the mantis shrimp's fast predatory strike. J Exp Biol 212(Pt 24):4002-9. doi:10.1242/jeb.034801. PMID 19946078 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Crane RL, Cox SM, Kisare SA, et al. (2018) Smashing mantis shrimp strategically impact shells. J Exp Biol 221(Pt 11). doi:10.1242/jeb.176099. PMID 29903746 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Patek SN, Caldwell RL (2005) Extreme impact and cavitation forces of a biological hammer: strike forces of the peacock mantis shrimp Odontodactylus scyllarus. J Exp Biol 208(Pt 19):3655-64. doi:10.1242/jeb.01831. PMID 16169943 [abstract read via PubMed 2026-12-29; full text not read]"
+      ]
+    },
+    "measured_values": [
+      {
+        "quantity": "peak impact force of a strike",
+        "value": [
+          400,
+          1501
+        ],
+        "unit": "N",
+        "conditions": "Odontodactylus scyllarus, range",
+        "status": "OBSERVED",
+        "source": [
+          "Patek SN, Caldwell RL (2005) Extreme impact and cavitation forces of a biological hammer: strike forces of the peacock mantis shrimp Odontodactylus scyllarus. J Exp Biol 208(Pt 19):3655-64. doi:10.1242/jeb.01831. PMID 16169943 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "peak cavitation force",
+        "value": 504,
+        "unit": "N, highest",
+        "conditions": "same animals; on average 50% of the impact force",
+        "status": "OBSERVED",
+        "source": [
+          "Patek SN, Caldwell RL (2005) Extreme impact and cavitation forces of a biological hammer: strike forces of the peacock mantis shrimp Odontodactylus scyllarus. J Exp Biol 208(Pt 19):3655-64. doi:10.1242/jeb.01831. PMID 16169943 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "gap between impact and bubble collapse",
+        "value": [
+          390,
+          480
+        ],
+        "unit": "us",
+        "conditions": "typical range",
+        "status": "OBSERVED",
+        "source": [
+          "Patek SN, Caldwell RL (2005) Extreme impact and cavitation forces of a biological hammer: strike forces of the peacock mantis shrimp Odontodactylus scyllarus. J Exp Biol 208(Pt 19):3655-64. doi:10.1242/jeb.01831. PMID 16169943 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "strike peak speed, small spearer",
+        "value": 5.72,
+        "unit": "m/s",
+        "uncertainty": 0.91,
+        "conditions": "Alachosquilla vicina; 3.26 ms long",
+        "status": "OBSERVED",
+        "source": [
+          "deVries MS, Murphy EA, Patek SN (2012) Strike mechanics of an ambush predator: the spearing mantis shrimp. J Exp Biol 215(Pt 24):4374-84. doi:10.1242/jeb.075317. PMID 23175528 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "strike peak speed, large spearer",
+        "value": 2.3,
+        "unit": "m/s",
+        "uncertainty": 0.85,
+        "conditions": "Lysiosquillina maculata; 24.98 ms long",
+        "status": "OBSERVED",
+        "source": [
+          "deVries MS, Murphy EA, Patek SN (2012) Strike mechanics of an ambush predator: the spearing mantis shrimp. J Exp Biol 215(Pt 24):4374-84. doi:10.1242/jeb.075317. PMID 23175528 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "spring resilience",
+        "value": 81,
+        "unit": "percent",
+        "conditions": "Gonodactylaceus falcatus; energy returned by the spring alone, not efficiency of the whole strike",
+        "status": "OBSERVED",
+        "source": [
+          "Zack TI, Claverie T, Patek SN (2009) Elastic energy storage in the mantis shrimp's fast predatory strike. J Exp Biol 212(Pt 24):4002-9. doi:10.1242/jeb.034801. PMID 19946078 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "share of spring force from the saddle",
+        "value": 11,
+        "unit": "percent, approximate",
+        "conditions": "same species",
+        "status": "OBSERVED",
+        "source": [
+          "Zack TI, Claverie T, Patek SN (2009) Elastic energy storage in the mantis shrimp's fast predatory strike. J Exp Biol 212(Pt 24):4002-9. doi:10.1242/jeb.034801. PMID 19946078 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "strikes to open a shell",
+        "value": "tens to hundreds",
+        "unit": "strikes",
+        "conditions": "Neogonodactylus bredini on snails; strike sites chosen by shell shape",
+        "status": "OBSERVED",
+        "source": [
+          "Crane RL, Cox SM, Kisare SA, et al. (2018) Smashing mantis shrimp strategically impact shells. J Exp Biol 221(Pt 11). doi:10.1242/jeb.176099. PMID 29903746 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "extra impact energy shed by coiling the tail plate",
+        "value": 20,
+        "unit": "percent, approximate",
+        "conditions": "against armour alone",
+        "status": "OBSERVED",
+        "source": [
+          "Green PA (2024) Behavior and morphology combine to influence energy dissipation in mantis shrimp (Stomatopoda). J Exp Biol 227(9). doi:10.1242/jeb.247063. PMID 38722696 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "response of the ventral eye to a flash",
+        "value": 31,
+        "unit": "ms",
+        "uncertainty": 12,
+        "conditions": "Neogonodactylus oerstedii",
+        "status": "OBSERVED",
+        "source": [
+          "Donohue MW, Cohen JH, Cronin TW (2018) Cerebral photoreception in mantis shrimp. Sci Rep 8(1):9689. doi:10.1038/s41598-018-28004-w. PMID 29946145 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "quantity": "escape after whole-body light, sighted",
+        "value": 6.7,
+        "unit": "s",
+        "uncertainty": 4.28,
+        "conditions": "mean",
+        "status": "OBSERVED",
+        "source": [
+          "Donohue MW, Cohen JH, Cronin TW (2018) Cerebral photoreception in mantis shrimp. Sci Rep 8(1):9689. doi:10.1038/s41598-018-28004-w. PMID 29946145 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "quantity": "escape after whole-body light, eyes removed",
+        "value": 26.5,
+        "unit": "s",
+        "uncertainty": 19.31,
+        "conditions": "mean",
+        "status": "OBSERVED",
+        "source": [
+          "Donohue MW, Cohen JH, Cronin TW (2018) Cerebral photoreception in mantis shrimp. Sci Rep 8(1):9689. doi:10.1038/s41598-018-28004-w. PMID 29946145 [full text read via PubMed Central 2026-12-29]"
+        ]
+      }
+    ],
+    "void": [
+      {
+        "slot": "joules per strike",
+        "why": "Modelled in Green 2019; the number is not in the abstract."
+      },
+      {
+        "slot": "efficiency of the whole strike",
+        "why": "Not found. The 81% is for the spring only."
+      },
+      {
+        "slot": "hearing threshold",
+        "why": "No species-specific measurement found."
+      },
+      {
+        "slot": "chemical detection threshold",
+        "why": "Not found in the sources read."
+      },
+      {
+        "slot": "time from threat cue to strike",
+        "why": "Not found."
+      },
+      {
+        "slot": "what 12 colour channels are for in the wild",
+        "why": "A 2022 review, abstract read, says much of the operation and use in nature remains a mystery (doi:10.1098/rstb.2021.0278)."
+      },
+      {
+        "slot": "patterns",
+        "why": "Each item needs an efficiency_factor. No source read gives an efficiency with a boundary and units."
+      },
+      {
+        "slot": "entropy_profile",
+        "why": "Stability, adaptability and archetype are ratings. No source read rates them."
+      },
+      {
+        "slot": "primary_optimizations, synergies",
+        "why": "No source read names what the animal is optimized for. Links carry the relations that are proposed."
+      }
+    ],
+    "species_scope": "Each value names its species where the source does. Stomatopods split into smashers and spearers, and one species' figure does not stand for the group.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record. That sentence covers the 2026-12-23 record. Numbers added 2026-12-29 are in measured_values, each with its source; none is an efficiency of the whole animal.",
+    "replaced_text": {
+      "description": "The midband of the stomatopod eye carries carotenoid colour filters and tiered microvilli associated with colour and polarization vision."
+    }
+  },
+  "coordination": {
+    "carrier": "Colour patch display, chemical cues and ritual strikes on the armoured tail plate.",
+    "signal": "Chemical cues from an occupied refuge and the reflectance of the meral spot. Darker spots go with higher strike impulse.",
+    "record": null,
+    "closure": null,
+    "trust_basis": null,
+    "energy_cost": {
+      "joules": null,
+      "per": null,
+      "note": "unmeasured here: strike energy was modelled in the 2019 source, but no joule figure is in the abstract read"
+    },
+    "loop_topology": null,
+    "assumption_trace": null,
+    "sources": {
+      "carrier": [
+        "Franklin AM, Marshall NJ, Lewis SM (2016) Multimodal signals: ultraviolet reflectance and chemical cues in stomatopod agonistic encounters. R Soc Open Sci 3(8):160329. doi:10.1098/rsos.160329. PMID 27853613 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Green PA, Patek SN (2018) Mutual assessment during ritualized fighting in mantis shrimp (Stomatopoda). Proc Biol Sci 285(1871). doi:10.1098/rspb.2017.2542. PMID 29343603 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "signal": [
+        "Franklin AM, Marshall NJ, Lewis SM (2016) Multimodal signals: ultraviolet reflectance and chemical cues in stomatopod agonistic encounters. R Soc Open Sci 3(8):160329. doi:10.1098/rsos.160329. PMID 27853613 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Franklin AM, Donatelli CM, Culligan CR, et al. (2019) Meral-Spot Reflectance Signals Weapon Performance in the Mantis Shrimp Neogonodactylus oerstedii (Stomatopoda). Biol Bull 236(1):43-54. doi:10.1086/700836. PMID 30707606 [abstract read via PubMed 2026-12-29; full text not read]"
+      ]
+    },
+    "status": {
+      "carrier": "OBSERVED",
+      "signal": "OBSERVED",
+      "record": null,
+      "closure": null,
+      "trust_basis": null,
+      "energy_cost": null,
+      "loop_topology": null,
+      "assumption_trace": null
+    },
+    "notes": {
+      "_scope": "Contests over a refuge, Neogonodactylus species."
+    }
+  },
+  "gate_sensing": {
+    "limit_sensed": "Injury or death from an opponent's strike in a fight over a refuge.",
+    "early_signal": "Chemical cues from the occupied refuge, then the meral spot in a threat display.",
+    "response": "With chemical cues present the animal approaches an occupied refuge more slowly. Display comes before strikes. In a fight each animal weighs both itself and the other, and takes strikes on a coiled tail plate that sheds about 20% more energy than its armour alone.",
+    "lead_time": {
+      "value": null,
+      "unit": null,
+      "note": "unmeasured: no source read gives a time from cue to strike"
+    },
+    "status": {
+      "limit_sensed": "OBSERVED",
+      "early_signal": "OBSERVED",
+      "response": "OBSERVED",
+      "lead_time": null
+    },
+    "sources": {
+      "limit_sensed": [
+        "Franklin AM, Donatelli CM, Culligan CR, et al. (2019) Meral-Spot Reflectance Signals Weapon Performance in the Mantis Shrimp Neogonodactylus oerstedii (Stomatopoda). Biol Bull 236(1):43-54. doi:10.1086/700836. PMID 30707606 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "early_signal": [
+        "Franklin AM, Marshall NJ, Lewis SM (2016) Multimodal signals: ultraviolet reflectance and chemical cues in stomatopod agonistic encounters. R Soc Open Sci 3(8):160329. doi:10.1098/rsos.160329. PMID 27853613 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "response": [
+        "Franklin AM, Marshall NJ, Lewis SM (2016) Multimodal signals: ultraviolet reflectance and chemical cues in stomatopod agonistic encounters. R Soc Open Sci 3(8):160329. doi:10.1098/rsos.160329. PMID 27853613 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Green PA, Patek SN (2018) Mutual assessment during ritualized fighting in mantis shrimp (Stomatopoda). Proc Biol Sci 285(1871). doi:10.1098/rspb.2017.2542. PMID 29343603 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Green PA (2024) Behavior and morphology combine to influence energy dissipation in mantis shrimp (Stomatopoda). J Exp Biol 227(9). doi:10.1242/jeb.247063. PMID 38722696 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "lead_time": null
+    },
+    "notes": {
+      "other_gate": "Light on the brain is a second gate. The ventral eye answers a flash within 31 +/- 12 ms. Whole-body light sets off escape after 6.7 s on average in sighted animals and 26.5 s in animals without eyes.",
+      "_depth": "Abstracts, except Donohue 2018, read in full."
+    }
+  },
+  "functional_intelligence": {
+    "adapts": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Streets A, England H, Marshall J (2022) Colour vision in stomatopod crustaceans: more questions than answers. J Exp Biol 225(6). doi:10.1242/jeb.243699. PMID 35224643 [full text read via PubMed Central 2026-12-29]",
+        "Patel RN, Khil V, Abdurahmonova L, et al. (2021) Mantis shrimp identify an object by its shape rather than its color during visual recognition. J Exp Biol 224(8). doi:10.1242/jeb.242256. PMID 33737389 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "Learns the shape of a target. Colour discrimination fell to chance after 10 to 20 weeks under narrow artificial light."
+    },
+    "signals": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Gagnon YL, Templin RM, How MJ, et al. (2015) Circularly Polarized Light as a Communication Signal in Mantis Shrimps. Curr Biol 25(23):3074-8. doi:10.1016/j.cub.2015.10.047. PMID 26585281 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Franklin AM, Donatelli CM, Culligan CR, et al. (2019) Meral-Spot Reflectance Signals Weapon Performance in the Mantis Shrimp Neogonodactylus oerstedii (Stomatopoda). Biol Bull 236(1):43-54. doi:10.1086/700836. PMID 30707606 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "Circularly polarized body patterns and meral spot darkness are read by others of the species."
+    },
+    "responds_to_other": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Green PA, Patek SN (2018) Mutual assessment during ritualized fighting in mantis shrimp (Stomatopoda). Proc Biol Sci 285(1871). doi:10.1098/rspb.2017.2542. PMID 29343603 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Green PA, McHenry MJ, Patek SN (2019) Context-dependent scaling of kinematics and energetics during contests and feeding in mantis shrimp. J Exp Biol 222(Pt 7). doi:10.1242/jeb.198085. PMID 30890620 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "Mutual assessment in fights. Strikes on larger opponents are faster and carry more energy."
+    },
+    "changes_environment": {
+      "value": "unmeasured",
+      "status": null,
+      "source": null,
+      "note": "Burrow use is stated as background. No source read measures the effect on the seabed."
+    },
+    "co_adapts": {
+      "value": "unmeasured",
+      "status": null,
+      "source": null,
+      "note": "No source read tests change in prey or opponents in response."
+    },
+    "coupling_note": "Burrow or refuge, sun and sky polarization overhead, prey shells, opponents of the same species.",
+    "contested_label": null
+  },
+  "observation_context": {
+    "coordination.carrier": "mixed",
+    "coordination.signal": "mixed",
+    "gate_sensing.limit_sensed": null,
+    "gate_sensing.early_signal": "mixed",
+    "gate_sensing.response": "mixed",
+    "functional_intelligence.adapts": "lab",
+    "functional_intelligence.signals": "lab",
+    "functional_intelligence.responds_to_other": "lab",
+    "functional_intelligence.changes_environment": null,
+    "functional_intelligence.co_adapts": null
   }
 }

@@ -2,7 +2,7 @@
   "id": "SNAP_SHRIMP",
   "name": "Snapping shrimp",
   "ontology": "animal",
-  "description": "The snap of Alpheus heterochaelis comes from collapse of a cavitation bubble made by a fast water jet, not from claw contact.",
+  "description": "Pistol or snapping shrimp, family Alpheidae. One large claw stores force, latches and snaps shut in about half a millisecond, throwing a water jet. The sound comes from collapse of the cavitation bubble the jet makes, not from claw contact. The animal also feels jets and touch, senses low-frequency water motion, sees through a clear hood that shields its brain from its own shock waves, and pairs with gobies as lookouts.",
   "links": [
     {
       "relation": "energy_mode",
@@ -15,9 +15,369 @@
   ],
   "substrate_layer": "substrate_primary",
   "metadata": {
-    "status": "PROPOSED",
+    "status": "OBSERVED where a source is named; expanded record, not yet reviewed by a second family",
+    "reading_depth": "Read from abstracts, not full papers, except Bohnenstiehl 2016 (PMID 26761645) and Hess 2013 (PMID 24244273), read in full. Each citation states its own depth.",
+    "second_family_review": "None. No second model family has reviewed this entry.",
     "added": "2026-12-23",
+    "expanded": "2026-12-29",
+    "common_names": [
+      "pistol shrimp",
+      "snapping shrimp"
+    ],
     "source_checked": "Versluis et al. (2000) Science 289:2114-2117, DOI 10.1126/science.289.5487.2114.",
-    "numbers": "No efficiency number is stated. None was taken from the cited source for this record."
+    "channels": [
+      {
+        "channel": "water motion",
+        "reads": "Low-frequency particle motion through the statocyst, best at 80 to 100 Hz, up to 1500 Hz. Crushing the statocyst reduced or removed it.",
+        "status": "OBSERVED",
+        "source": [
+          "Dinh JP, Radford C (2021) Acoustic particle motion detection in the snapping shrimp (Alpheus richardsoni). J Comp Physiol A Neuroethol Sens Neural Behav Physiol 207(5):641-655. doi:10.1007/s00359-021-01503-4. PMID 34241712 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "jets and touch",
+        "reads": "Hairs on the claw read the rival's jet, from a mean 0.9 cm away.",
+        "status": "OBSERVED",
+        "source": [
+          "Herberholz J, Schmitz B (1998) Role of Mechanosensory Stimuli in Intraspecific Agonistic Encounters of the Snapping Shrimp (Alpheus heterochaelis). Biol Bull 195(2):156-167. doi:10.2307/1542823. PMID 28570181 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "vision",
+        "reads": "About 8 degrees of detail, more than 40 samples a second, two receptor classes at 500 and 519 nm, seen through a hood 80 to 90% as clear as seawater.",
+        "status": "OBSERVED",
+        "source": [
+          "Kingston ACN, Lucia RL, Havens HM, et al. (2019) Vision in the snapping shrimp Alpheus heterochaelis. J Exp Biol 222(Pt 21). doi:10.1242/jeb.209015. PMID 31624099 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "water chemistry",
+        "reads": "Gill currents to the side probably help it smell. Forward ones reach the rival's antennules.",
+        "status": "OBSERVED",
+        "source": [
+          "Herberholz J, Schmitz B (2001) Signaling via water currents in behavioral interactions of snapping shrimp (Alpheus heterochaelis). Biol Bull 201(1):6-16. doi:10.2307/1543520. PMID 11526058 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "channel": "partner",
+        "reads": "Touch from the goby.",
+        "status": "OBSERVED",
+        "source": [
+          "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Manera JL, Martin JM, Palacios MM, et al. (2025) Boat noise alters individual behaviors but not communication between partners in a fish-shrimp mutualism. Behav Ecol 36(5):araf110. doi:10.1093/beheco/araf110. PMID 41104079 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      }
+    ],
+    "snap_order": {
+      "order": [
+        "claw opens and cocks, held for about 500 ms in a fight",
+        "joint flips and the claw shuts in about 0.5 ms",
+        "a tooth drives into its socket and throws a jet",
+        "pressure in the jet drops and a bubble forms",
+        "the bubble collapses: sound, shock wave, faint flash"
+      ],
+      "status": "OBSERVED",
+      "source": [
+        "Herberholz J, Schmitz B (1998) Role of Mechanosensory Stimuli in Intraspecific Agonistic Encounters of the Snapping Shrimp (Alpheus heterochaelis). Biol Bull 195(2):156-167. doi:10.2307/1542823. PMID 28570181 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Kaji T, Anker A, Wirkner CS, et al. (2018) Parallel Saltational Evolution of Ultrafast Movements in Snapping Shrimp Claws. Curr Biol 28(1):106-113.e4. doi:10.1016/j.cub.2017.11.044. PMID 29290559 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Hess D, Brücker C, Hegner F, et al. (2013) Vortex formation with a snapping shrimp claw. PLoS One 8(11):e77120. doi:10.1371/journal.pone.0077120. PMID 24244273 [full text read via PubMed Central 2026-12-29]",
+        "Lohse D, Schmitz B, Versluis M (2001) Snapping shrimp make flashing bubbles. Nature 413(6855):477-8. doi:10.1038/35097152. PMID 11586346 [abstract read via PubMed 2026-12-29; full text not read]"
+      ]
+    },
+    "self_protection": {
+      "what": "A clear hood of shell over the eyes damps shock waves. Shrimp without it were slower to shelter and lost motor control after shock waves; shrimp with it did not.",
+      "status": "OBSERVED",
+      "source": [
+        "Kingston ACN, Woodin SA, Wethey DS, et al. (2022) Snapping shrimp have helmets that protect their brains by dampening shock waves. Curr Biol 32(16):3576-3583.e3. doi:10.1016/j.cub.2022.06.042. PMID 35793681 [abstract read via PubMed 2026-12-29; full text not read]"
+      ]
+    },
+    "measured_values": [
+      {
+        "quantity": "claw closure",
+        "value": 0.5,
+        "unit": "ms, approximate",
+        "conditions": "snapping species",
+        "status": "OBSERVED",
+        "source": [
+          "Kaji T, Anker A, Wirkner CS, et al. (2018) Parallel Saltational Evolution of Ultrafast Movements in Snapping Shrimp Claws. Curr Biol 28(1):106-113.e4. doi:10.1016/j.cub.2017.11.044. PMID 29290559 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "claw closing speed",
+        "value": 5.9,
+        "unit": "m/s",
+        "conditions": "mean; reported by Hess 2013 from Herberholz and Schmitz, original not opened",
+        "status": "OBSERVED",
+        "source": [
+          "Hess D, Brücker C, Hegner F, et al. (2013) Vortex formation with a snapping shrimp claw. PLoS One 8(11):e77120. doi:10.1371/journal.pone.0077120. PMID 24244273 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "quantity": "water jet, highest speed",
+        "value": 6.5,
+        "unit": "m/s",
+        "conditions": "mean of maxima; same secondary report. Hess 2013 scales its own model from about 17 m/s, so the peak near the nozzle is not settled",
+        "status": "OBSERVED",
+        "source": [
+          "Hess D, Brücker C, Hegner F, et al. (2013) Vortex formation with a snapping shrimp claw. PLoS One 8(11):e77120. doi:10.1371/journal.pone.0077120. PMID 24244273 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "quantity": "claw cocking before a snap in a fight",
+        "value": 500,
+        "unit": "ms, approximate",
+        "conditions": "Alpheus heterochaelis",
+        "status": "OBSERVED",
+        "source": [
+          "Herberholz J, Schmitz B (1998) Role of Mechanosensory Stimuli in Intraspecific Agonistic Encounters of the Snapping Shrimp (Alpheus heterochaelis). Biol Bull 195(2):156-167. doi:10.2307/1542823. PMID 28570181 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "temperature inside the collapsing bubble",
+        "value": 5000,
+        "unit": "K, at least",
+        "conditions": "inferred from the light flash",
+        "status": "OBSERVED",
+        "source": [
+          "Lohse D, Schmitz B, Versluis M (2001) Snapping shrimp make flashing bubbles. Nature 413(6855):477-8. doi:10.1038/35097152. PMID 11586346 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "juvenile snap acceleration",
+        "value": 580000.0,
+        "unit": "m/s2",
+        "uncertainty": 330000.0,
+        "conditions": "snapping starts about one month after hatching",
+        "status": "OBSERVED",
+        "source": [
+          "Harrison JS, Patek SN (2023) Developing elastic mechanisms: ultrafast motion and cavitation emerge at the millimeter scale in juvenile snapping shrimp. J Exp Biol 226(4). doi:10.1242/jeb.244645. PMID 36854255 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "peak frequency of the snap",
+        "value": 10,
+        "unit": "kHz, below",
+        "conditions": "two species, 35 animals",
+        "status": "OBSERVED",
+        "source": [
+          "Song Z, Salas AK, Montie EW, et al. (2021) Sound pressure and particle motion components of the snaps produced by two snapping shrimp species (Alpheus heterochaelis and Alpheus angulosus). J Acoust Soc Am 150(5):3288. doi:10.1121/10.0006973. PMID 34852610 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "best hearing",
+        "value": [
+          80,
+          100
+        ],
+        "unit": "Hz",
+        "conditions": "Alpheus richardsoni; detected up to 1500 Hz",
+        "status": "OBSERVED",
+        "source": [
+          "Dinh JP, Radford C (2021) Acoustic particle motion detection in the snapping shrimp (Alpheus richardsoni). J Comp Physiol A Neuroethol Sens Neural Behav Physiol 207(5):641-655. doi:10.1007/s00359-021-01503-4. PMID 34241712 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "shock strain and stress kept off nerve tissue by the hood",
+        "value": [
+          28,
+          22
+        ],
+        "unit": "percent",
+        "conditions": "simulation, not measured in a live animal",
+        "status": "OBSERVED",
+        "source": [
+          "Kazel M, Cammack RE, Kingston ACN, et al. (2026) Structural and mechanical properties facilitate shock wave damping by helmet-like orbital hoods in snapping shrimp. J R Soc Interface 23(235). doi:10.1098/rsif.2025.0769. PMID 41667082 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "snaps heard in an estuary",
+        "value": [
+          1500,
+          2000
+        ],
+        "unit": "snaps per minute, summer",
+        "conditions": "fewer than 100 in winter; follows water temperature",
+        "status": "OBSERVED",
+        "source": [
+          "Bohnenstiehl DR, Lillis A, Eggleston DB (2016) The Curious Acoustic Behavior of Estuarine Snapping Shrimp: Temporal Patterns of Snapping Shrimp Sound in Sub-Tidal Oyster Reef Habitat. PLoS One 11(1):e0143691. doi:10.1371/journal.pone.0143691. PMID 26761645 [full text read via PubMed Central 2026-12-29]"
+        ]
+      }
+    ],
+    "void": [
+      {
+        "slot": "energy per snap",
+        "why": "Not found in the sources read."
+      },
+      {
+        "slot": "efficiency of the snap",
+        "why": "Not found. Hess 2013 says the claw \"might work at maximum efficiency\" for vortex forming, from a model claw. That is not an energy ratio."
+      },
+      {
+        "slot": "warning time given by the goby",
+        "why": "Not found."
+      },
+      {
+        "slot": "whether the shrimp hears its own snap as sound",
+        "why": "Its snaps peak at kilohertz, its best hearing is near 100 Hz. The overlap is untested in the sources read."
+      },
+      {
+        "slot": "sound level",
+        "why": "A figure above 190 dB is quoted in Bohnenstiehl 2016 from other work, not opened."
+      },
+      {
+        "slot": "loop_topology, assumption_trace, closure, trust_basis",
+        "why": "No source read fills them."
+      },
+      {
+        "slot": "patterns",
+        "why": "Each item needs an efficiency_factor. No source read gives an efficiency with a boundary and units."
+      },
+      {
+        "slot": "entropy_profile",
+        "why": "Stability, adaptability and archetype are ratings. No source read rates them."
+      },
+      {
+        "slot": "primary_optimizations, synergies",
+        "why": "No source read names what the animal is optimized for. Links carry the relations that are proposed."
+      }
+    ],
+    "species_scope": "Values come from several Alpheus species and are not pooled. Social colonies are Synalpheus. The goby partners are a further set of species.",
+    "numbers": "No efficiency number is stated. None was taken from the cited source for this record. That sentence covers the 2026-12-23 record. Numbers added 2026-12-29 are in measured_values, each with its source; none is an efficiency.",
+    "replaced_text": {
+      "description": "The snap of Alpheus heterochaelis comes from collapse of a cavitation bubble made by a fast water jet, not from claw contact."
+    }
+  },
+  "coordination": {
+    "carrier": "A shared burrow, dug by the shrimp, and touch between the partners.",
+    "signal": "The goby warns of predators by touch.",
+    "record": "The burrow, which both live in.",
+    "closure": null,
+    "trust_basis": null,
+    "energy_cost": {
+      "joules": null,
+      "per": null,
+      "note": "unmeasured"
+    },
+    "loop_topology": null,
+    "assumption_trace": null,
+    "sources": {
+      "carrier": [
+        "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Manera JL, Martin JM, Palacios MM, et al. (2025) Boat noise alters individual behaviors but not communication between partners in a fish-shrimp mutualism. Behav Ecol 36(5):araf110. doi:10.1093/beheco/araf110. PMID 41104079 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "signal": [
+        "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Manera JL, Martin JM, Palacios MM, et al. (2025) Boat noise alters individual behaviors but not communication between partners in a fish-shrimp mutualism. Behav Ecol 36(5):araf110. doi:10.1093/beheco/araf110. PMID 41104079 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "record": [
+        "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]"
+      ]
+    },
+    "status": {
+      "carrier": "OBSERVED",
+      "signal": "OBSERVED",
+      "record": "DERIVED (basis: OBSERVED)",
+      "closure": null,
+      "trust_basis": null,
+      "energy_cost": null,
+      "loop_topology": null,
+      "assumption_trace": null
+    },
+    "notes": {
+      "_scope": "Goby and shrimp pairs. Thompson states the roles as background from earlier work. Not all Alpheidae pair with gobies.",
+      "colony": "In social sponge-dwelling shrimp a sentinel recruits others to snap together for several to tens of seconds, and this repels intruders. Tóth E, Duffy JE (2005) Coordinated group response to nest intruders in social shrimp. Biol Lett 1(1):49-52. doi:10.1098/rsbl.2004.0237. PMID 17148125 [abstract read via PubMed 2026-12-29; full text not read]"
+    }
+  },
+  "gate_sensing": {
+    "limit_sensed": "Capture by a predator at the burrow.",
+    "early_signal": "A touch signal from the partner goby.",
+    "response": "Both partners shelter in the burrow. How much risk each takes when a threat approaches depends strongly on the other.",
+    "lead_time": {
+      "value": null,
+      "unit": null,
+      "note": "unmeasured: no source read gives the time between the goby's signal and the threat arriving"
+    },
+    "status": {
+      "limit_sensed": "DERIVED (basis: OBSERVED)",
+      "early_signal": "OBSERVED",
+      "response": "OBSERVED",
+      "lead_time": null
+    },
+    "sources": {
+      "limit_sensed": [
+        "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "early_signal": [
+        "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Manera JL, Martin JM, Palacios MM, et al. (2025) Boat noise alters individual behaviors but not communication between partners in a fish-shrimp mutualism. Behav Ecol 36(5):araf110. doi:10.1093/beheco/araf110. PMID 41104079 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "response": [
+        "Polverino G, Lehtonen TK, Geschke A, et al. (2024) Size dependent antipredator responses in a fish-shrimp mutualism. Biol Lett 20(3):20230285. doi:10.1098/rsbl.2023.0285. PMID 38471565 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "lead_time": null
+    },
+    "notes": {
+      "other_gate": "In fights the snapper cocks its claw for about 500 ms before the snap. That is time a rival could use. Whether it does: VOID.",
+      "_depth": "Abstracts only."
+    }
+  },
+  "functional_intelligence": {
+    "adapts": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Read AT, Govind CK (1997) Claw Transformation and Regeneration in Adult Snapping Shrimp: Test of the Inhibition Hypothesis for Maintaining Bilateral Asymmetry. Biol Bull 193(3):401-409. doi:10.2307/1542942. PMID 28574765 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Govind CK, Pearce J (1988) Remodeling of nerves during claw reversal in adult snapping shrimps. J Comp Neurol 268(1):121-30. doi:10.1002/cne.902680112. PMID 3346380 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "If the snapping claw is lost the small claw turns into a snapping claw and a new small claw grows on the other side. Nerves convert within several days, ahead of muscle and shell."
+    },
+    "signals": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Herberholz J, Schmitz B (1998) Role of Mechanosensory Stimuli in Intraspecific Agonistic Encounters of the Snapping Shrimp (Alpheus heterochaelis). Biol Bull 195(2):156-167. doi:10.2307/1542823. PMID 28570181 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Herberholz J, Schmitz B (2001) Signaling via water currents in behavioral interactions of snapping shrimp (Alpheus heterochaelis). Biol Bull 201(1):6-16. doi:10.2307/1543520. PMID 11526058 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "Water jets are read by hairs on the receiver's claw. Forward gill currents may carry chemical news of rank."
+    },
+    "responds_to_other": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Herberholz J, Schmitz B (1998) Role of Mechanosensory Stimuli in Intraspecific Agonistic Encounters of the Snapping Shrimp (Alpheus heterochaelis). Biol Bull 195(2):156-167. doi:10.2307/1542823. PMID 28570181 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Polverino G, Lehtonen TK, Geschke A, et al. (2024) Size dependent antipredator responses in a fish-shrimp mutualism. Biol Lett 20(3):20230285. doi:10.1098/rsbl.2023.0285. PMID 38471565 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "With the claw hairs covered, a struck rival mostly retreats where an intact one usually approaches."
+    },
+    "changes_environment": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Thompson AR (2005) Dynamics of demographically open mutualists: immigration, intraspecific competition, and predation impact goby populations. Oecologia 143(1):61-9. doi:10.1007/s00442-004-1775-0. PMID 15583942 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Bohnenstiehl DR, Lillis A, Eggleston DB (2016) The Curious Acoustic Behavior of Estuarine Snapping Shrimp: Temporal Patterns of Snapping Shrimp Sound in Sub-Tidal Oyster Reef Habitat. PLoS One 11(1):e0143691. doi:10.1371/journal.pone.0143691. PMID 26761645 [full text read via PubMed Central 2026-12-29]"
+      ],
+      "note": "Digs burrows, and its snapping dominates the high-frequency sound of the oyster reef that was recorded."
+    },
+    "co_adapts": {
+      "value": "unmeasured",
+      "status": null,
+      "source": null,
+      "note": "Goby and shrimp in a burrow match in size and risk-taking. No source read shows change in one driving change in the other."
+    },
+    "coupling_note": "Goby partner, burrow, water temperature, rivals within about a centimetre, the shock waves of its own snaps.",
+    "contested_label": null
+  },
+  "observation_context": {
+    "coordination.carrier": "field",
+    "coordination.signal": "field",
+    "coordination.record": "field",
+    "gate_sensing.limit_sensed": null,
+    "gate_sensing.early_signal": "field",
+    "gate_sensing.response": "field",
+    "functional_intelligence.adapts": "lab",
+    "functional_intelligence.signals": "lab",
+    "functional_intelligence.responds_to_other": "mixed",
+    "functional_intelligence.changes_environment": "field",
+    "functional_intelligence.co_adapts": null
   }
 }
