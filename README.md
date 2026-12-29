@@ -143,6 +143,10 @@ other two are kept here as they were written, and both documents stay in the rep
   > Read `manifest.json` first for a complete map of the repo, ID lookups, constants, and relation types
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
