@@ -55,7 +55,7 @@
             "source": "Williams, Faller, Hill (1971) Phys Rev Lett 26:721-724 [original NOT OPENED; result read as quoted in Spavieri, Gillies, Rodriguez (2004) Metrologia 41:S159-S170, 2026-12-29]",
             "scope": "value, definition, cross_domain_examples, relational_confidence, falsifiability and measurement_limits of coulomb_force_precision",
             "class": "SOURCE_DOES_NOT_SUPPORT",
-            "note": "0.99 is in neither cited source. Williams et al. bound the deviation of the exponent from 2 at (2.7 +/- 3.1) x 10^-16. Read as a fractional accuracy, 0.99 is one part in a hundred. The old value is kept and marked, not replaced; a consumer should treat it as VOID.",
+            "note": "0.99 is unsourced. The entry cites two sources, Cavendish 1773 and Williams, Faller, Hill 1971. Both were checked as reported in Spavieri, Gillies, Rodriguez 2004, and neither original was opened. As reported there, neither gives 0.99: Cavendish bounds the departure of the exponent from 2 at about 3 x 10^-2, and Williams et al. give (2.7 +/- 3.1) x 10^-16. Read as a fractional accuracy, 0.99 is one part in a hundred. The old value is kept and marked, not replaced; a consumer should treat it as VOID.",
             "measured": [
               {
                 "quantity": "deviation q of the exponent from 2 in F ~ 1/r^(2+q)",

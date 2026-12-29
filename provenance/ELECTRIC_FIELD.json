@@ -31,7 +31,7 @@
    "snapshot_class": null
   },
   {
-   "id": "86144f688fcc2b4ec4e963fe6ec1d04e88a7d3aa10fab429b35ea111fbc849c1",
+   "id": "61d5267e4d841ad51286a90763ab086a93f38f83adf0c23bd23d20a5deeb7cfe",
    "inputs": [
     "1435cc4389f2258769b830e43f540181100b3b1bb917555bad80c185dd808852",
     "894e00a93151fcafc4bd284a65c2003ba36d9be7c2e204df03df2b5ff0ce9c41"
@@ -43,12 +43,12 @@
    "params": {
     "entity": "ELECTRIC_FIELD",
     "field": "attributes.coulomb_force_precision",
-    "entity_file_sha256": "917b3ed6cc87cf02c95eeef835abed7929de38672c8fb1ba91780fdcfbcaa662",
+    "entity_file_sha256": "2a8846b5c139b5eba2413778984400146d0a5fe59614b4fd5a68c0fde6172748",
     "evidence_type": "lab_measurement",
     "reproducibility": "certain",
     "correction": {
      "scope": "value, definition, cross_domain_examples, relational_confidence, falsifiability and measurement_limits of coulomb_force_precision",
-     "note": "0.99 is in neither cited source. Williams et al. bound the deviation of the exponent from 2 at (2.7 +/- 3.1) x 10^-16. Read as a fractional accuracy, 0.99 is one part in a hundred. The old value is kept and marked, not replaced; a consumer should treat it as VOID."
+     "note": "0.99 is unsourced. The entry cites two sources, Cavendish 1773 and Williams, Faller, Hill 1971. Both were checked as reported in Spavieri, Gillies, Rodriguez 2004, and neither original was opened. As reported there, neither gives 0.99: Cavendish bounds the departure of the exponent from 2 at about 3 x 10^-2, and Williams et al. give (2.7 +/- 3.1) x 10^-16. Read as a fractional accuracy, 0.99 is one part in a hundred. The old value is kept and marked, not replaced; a consumer should treat it as VOID."
     }
    },
    "value": 0.99,

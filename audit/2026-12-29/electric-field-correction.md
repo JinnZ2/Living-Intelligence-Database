@@ -23,7 +23,7 @@ Status: OBSERVED where a source is named as read, DERIVED where marked. Reader: 
 
 | line | reading | basis |
 |---|---|---|
-| value 0.99, confidence 0.99 | SOURCE_DOES_NOT_SUPPORT | In neither cited source. Williams et al. 1971: exponent departs from 2 by (2.7 +/- 3.1) x 10^-16 |
+| value 0.99, confidence 0.99 | SOURCE_DOES_NOT_SUPPORT | Unsourced. The two cited sources, Cavendish 1773 and Williams et al. 1971, were checked as reported in the 2004 review; neither original was opened. As reported there neither gives 0.99: about 3 x 10^-2 and (2.7 +/- 3.1) x 10^-16, as departures of the exponent from 2 |
 | 15 orders of magnitude in separation | UNSOURCED | The review read lists about 24 orders, each at its own precision |
 | 1 part in 10^16 | SUPPORTED | As a bound on the exponent, in one laboratory geometry |
 | photon mass < 10^-54 kg, galactic field, explains exactness | SOURCE_DOES_NOT_SUPPORT | Listed limit is about 1.8 x 10^-54 kg, from the solar wind. A limit explains nothing |

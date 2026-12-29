@@ -7158,7 +7158,7 @@
    "method": "manual_entry",
    "fill_condition": "a source showing the measurement/observation/proof, or relabel evidence_type and mark VOID",
    "reviewer": "Claude (task thread), for the owner, 2026-12-29",
-   "review_outcome": "NUMBER_PROVENANCE = SOURCE_DOES_NOT_SUPPORT. 0.99 is in neither cited source. Williams, Faller, Hill 1971 bound the deviation of the exponent from 2 at (2.7 +/- 3.1) x 10^-16 (read as quoted in Spavieri, Gillies, Rodriguez 2004, Metrologia 41:S159-S170; original not opened). Value 0.99 stays; correction beside it in ontology/energy/electric_field.json. See audit/2026-12-29/electric-field-correction.md.",
+   "review_outcome": "NUMBER_PROVENANCE = SOURCE_DOES_NOT_SUPPORT. 0.99 is unsourced: neither cited source, Cavendish 1773 or Williams 1971, gives it as reported in the 2004 review; neither original was opened. Williams, Faller, Hill 1971 bound the deviation of the exponent from 2 at (2.7 +/- 3.1) x 10^-16 (read as quoted in Spavieri, Gillies, Rodriguez 2004, Metrologia 41:S159-S170; original not opened). Value 0.99 stays; correction beside it in ontology/energy/electric_field.json. See audit/2026-12-29/electric-field-correction.md.",
    "status": "PROPOSED",
    "boundary": null,
    "environment_window": null
