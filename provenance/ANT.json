@@ -15,7 +15,7 @@
    "params": {
     "entity": "ANT",
     "field": "attributes.foraging_efficiency",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8",
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954",
     "evidence_type": "cyclic_observation",
     "reproducibility": "high"
    },
@@ -51,7 +51,7 @@
    "params": {
     "entity": "ANT",
     "field": "attributes.quorum_sensing_threshold",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8",
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954",
     "evidence_type": "cross_domain_rhyme",
     "reproducibility": "medium"
    },
@@ -86,7 +86,7 @@
    "params": {
     "entity": "ANT",
     "field": "attributes.collective_resilience",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8",
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954",
     "evidence_type": "cyclic_observation",
     "reproducibility": "high"
    },
@@ -119,7 +119,7 @@
    "params": {
     "entity": "ANT",
     "field": "attributes.division_of_labor",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "Emergent role differentiation without central assignment: workers shift roles based on colony need and local pheromone density.",
    "assumptions": null,
@@ -145,7 +145,7 @@
    "params": {
     "entity": "ANT",
     "field": "attributes.communication_mode",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "Pheromone gradient + antennal contact. No vocalizations. Signal degrades in ~10 minutes, preventing false trails from persisting.",
    "assumptions": null,
@@ -171,7 +171,7 @@
    "params": {
     "entity": "ANT",
     "field": "attributes.pattern",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "decentralized emergence, positive feedback with natural decay",
    "assumptions": null,
@@ -201,7 +201,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.carrier",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "Trail pheromone deposited on the substrate by walking foragers.",
    "assumptions": [],
@@ -228,7 +228,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.signal",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "Local pheromone concentration on the ground at a branch point; a forager's branch choice is biased toward the stronger trail.",
    "assumptions": [],
@@ -253,7 +253,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.record",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "The environment: the trail on the ground. No individual ant holds the map; the state is outside the bodies.",
    "assumptions": [],
@@ -278,7 +278,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.closure",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "A round trip nest -> food -> nest. A completed trip is visible to others only as added pheromone on the path walked.",
    "assumptions": [],
@@ -304,7 +304,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.trust_basis",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": "Reinforcement: pheromone accumulated from completed trips, set against loss of the mark over time. A shorter path is completed more often per unit time and so accumulates faster.",
    "assumptions": [],
@@ -327,7 +327,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.energy_cost",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": null,
    "assumptions": [],
@@ -353,7 +353,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.loop_topology",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": {
     "cycles": [
@@ -424,7 +424,7 @@
    "params": {
     "entity": "ANT",
     "field": "coordination.assumption_trace",
-    "entity_file_sha256": "b1fd5b6430878749dcf26cf1d53b3832bcc6f6dd04530ab4f6e46a727ff123e8"
+    "entity_file_sha256": "55ef4c4c5945fe8436abe2c66bbe349e86813d49df5e4ad5fe2b4f27d5743954"
    },
    "value": [
     "coordination requires money",

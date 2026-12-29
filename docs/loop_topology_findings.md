@@ -100,6 +100,6 @@ inside the record.
 ## Provenance
 
 Findings 1 to 6 and the two proposals: stated in the work order of
-2026-11-24 (Kavik + Claude), dated 2026-11-23 there. The numbers table: a
+2026-11-24 (JinnZ2 + Claude), dated 2026-11-23 there. The numbers table: a
 second work order of 2026-11-24, same date tag. The repository
 instance: run in this repository on branch `coordination-layer`.

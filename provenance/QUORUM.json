@@ -15,7 +15,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "attributes.core_efficiency_factor",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e",
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0",
     "evidence_type": "lab_measurement",
     "reproducibility": "high"
    },
@@ -40,7 +40,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.carrier",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -66,7 +66,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.signal",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -92,7 +92,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.record",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -118,7 +118,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.closure",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -144,7 +144,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.trust_basis",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -170,7 +170,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.energy_cost",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -196,7 +196,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.loop_topology",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": null,
    "assumptions": [],
@@ -224,7 +224,7 @@
    "params": {
     "entity": "QUORUM",
     "field": "coordination.assumption_trace",
-    "entity_file_sha256": "623ef8073e42f046bc1f7ea5e42cecf85cf4e3a837230a35cf11c9cdc535590e"
+    "entity_file_sha256": "cbf426370c6704d7b224392a4e897e0611498e293891b8be93e0ae9ad9f817a0"
    },
    "value": [
     "coordination requires money",
