@@ -16,6 +16,8 @@
   "substrate_layer": "substrate_primary",
   "metadata": {
     "status": "OBSERVED where a source is named; expanded record, not yet reviewed by a second family",
+    "reading_depth": "Read from abstracts, not full papers, except Bohnenstiehl 2016 (PMID 26761645) and Hess 2013 (PMID 24244273), read in full. Each citation states its own depth.",
+    "second_family_review": "None. No second model family has reviewed this entry.",
     "added": "2026-12-23",
     "expanded": "2026-12-29",
     "common_names": [
