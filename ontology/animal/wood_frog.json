@@ -1,0 +1,662 @@
+{
+  "id": "WOOD_FROG",
+  "name": "Wood frog",
+  "ontology": "animal",
+  "description": "Rana sylvatica (also Lithobates sylvaticus) freezes and restarts. Ice starting at the skin is the trigger. The liver answers within minutes, circulation runs for about 20 hours while glucose is spread and organs give up water, then the heart stops. On thaw the heart returns first and function returns in stages. Recovery is not instant or whole: endurance is still 40% down four days later.",
+  "links": [
+    {
+      "relation": "synergy",
+      "target": "TARDI"
+    },
+    {
+      "relation": "synergy",
+      "target": "RESURRECTION"
+    },
+    {
+      "relation": "energy_coupling",
+      "target": "ICE"
+    }
+  ],
+  "substrate_layer": "substrate_primary",
+  "coordination": null,
+  "gate_sensing": {
+    "limit_sensed": "Loss of circulation. Once the heart stops, no more glucose can be carried to the organs, so the spread has to be finished before that.",
+    "early_signal": "Ice beginning to form, usually where the skin touches frozen ground. It is not a forecast and not a temperature: a frog that is just as cold but has no ice makes no extra glucose.",
+    "response": "In order: heart rate nearly doubles (1 minute), the liver switches on glucose output (2 to 4 minutes), blood carries it round while outer vessels close down, organs give up water, core organs freeze last, the heart stops. The full order is in metadata.shutdown_sequence.",
+    "lead_time": {
+      "value": 20,
+      "unit": "h",
+      "note": "Approximate, from ice onset to heart stop in one nonlethal freeze. It is the working time the animal has, not a warning ahead of tissue damage. That lead is VOID. Fast cooling can kill, and one source suggests the heart then fails early."
+    },
+    "status": {
+      "limit_sensed": "DERIVED (basis: OBSERVED)",
+      "early_signal": "OBSERVED",
+      "response": "OBSERVED",
+      "lead_time": "OBSERVED"
+    },
+    "sources": {
+      "limit_sensed": [
+        "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Costanzo JP, Lee RE, Wright MF (1992) Cooling rate influences cryoprotectant distribution and organ dehydration in freezing wood frogs. J Exp Zool 261(4):373-8. doi:10.1002/jez.1402610403. PMID 1569408 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "early_signal": [
+        "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]",
+        "Larson DJ, Barnes BM (2016) Cryoprotectant Production in Freeze-Tolerant Wood Frogs Is Augmented by Multiple Freeze-Thaw Cycles. Physiol Biochem Zool 89(4):340-6. doi:10.1086/687305. PMID 27327184 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Costanzo JP, Bayuk JM, Lee RE (1999) Inoculative freezing by environmental ice nuclei in the freeze-tolerant wood frog, Rana sylvatica. J Exp Zool 284(1):7-14. doi:10.1002/(sici)1097-010x(19990615)284:1<7::aid-jez2>3.0.co;2-4. PMID 10368930 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "response": [
+        "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Holden CP, Storey KB (1996) Signal transduction, second messenger, and protein kinase responses during freezing exposures in wood frogs. Am J Physiol 271(5 Pt 2):R1205-11. doi:10.1152/ajpregu.1996.271.5.R1205. PMID 8945955 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]",
+        "Rubinsky B, Wong ST, Hong JS, et al. (1994) 1H magnetic resonance imaging of freezing and thawing in freeze-tolerant frogs. Am J Physiol 266(6 Pt 2):R1771-7. doi:10.1152/ajpregu.1994.266.6.R1771. PMID 8024027 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Storey KB (1987) Organ-specific metabolism during freezing and thawing in a freeze-tolerant frog. Am J Physiol 253(2 Pt 2):R292-7. doi:10.1152/ajpregu.1987.253.2.R292. PMID 3618830 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Costanzo JP, Reynolds AM, do Amaral MC, et al. (2015) Cryoprotectants and extreme freeze tolerance in a subarctic population of the wood frog. PLoS One 10(2):e0117234. doi:10.1371/journal.pone.0117234. PMID 25688861 [full text read via PubMed Central 2026-12-29]"
+      ],
+      "lead_time": [
+        "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]"
+      ]
+    },
+    "notes": {
+      "limit_sensed": "This record's reading. Fast-cooled frogs die with little glucose spread, and the 1992 source suggests early heart failure as the reason.",
+      "early_signal": "Two slower preparations come before ice: the autumn stocking of glycogen and urea, and a small CO2 pulse at +1 C.",
+      "_depth": "All fields rest on abstracts except Costanzo 2015, read in full."
+    }
+  },
+  "functional_intelligence": {
+    "adapts": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Larson DJ, Barnes BM (2016) Cryoprotectant Production in Freeze-Tolerant Wood Frogs Is Augmented by Multiple Freeze-Thaw Cycles. Physiol Biochem Zool 89(4):340-6. doi:10.1086/687305. PMID 27327184 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Costanzo JP, do Amaral MC, Rosendale AJ, et al. (2013) Hibernation physiology, freezing adaptation and extreme freeze tolerance in a northern population of the wood frog. J Exp Biol 216(Pt 18):3461-73. doi:10.1242/jeb.089342. PMID 23966588 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "Glucose rises stepwise over repeated freezes. Northern frogs stock more and survive about 10 to 13 C colder than southern ones."
+    },
+    "signals": {
+      "value": "yes",
+      "status": "OBSERVED",
+      "source": [
+        "Storey KB, Mommsen TP (1994) Effects of temperature and freezing on hepatocytes isolated from a freeze-tolerant frog. Am J Physiol 266(5 Pt 2):R1477-82. doi:10.1152/ajpregu.1994.266.5.R1477. PMID 8203623 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Holden CP, Storey KB (1996) Signal transduction, second messenger, and protein kinase responses during freezing exposures in wood frogs. Am J Physiol 271(5 Pt 2):R1205-11. doi:10.1152/ajpregu.1996.271.5.R1205. PMID 8945955 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "note": "Inside the body only. Isolated liver cells do not respond to cold or freezing by themselves, so the message comes from elsewhere in the animal."
+    },
+    "responds_to_other": {
+      "value": "unmeasured",
+      "status": null,
+      "source": null,
+      "note": "No source read tests whether the freeze or thaw response depends on another animal."
+    },
+    "changes_environment": {
+      "value": "unmeasured",
+      "status": null,
+      "source": null,
+      "note": "No source read addresses this for the frozen frog."
+    },
+    "co_adapts": {
+      "value": "unmeasured",
+      "status": null,
+      "source": null,
+      "note": "No source read addresses this."
+    },
+    "coupling_note": "Frozen soil and leaf mould start the ice. Snow cover holds the temperature the frog meets.",
+    "contested_label": null
+  },
+  "observation_context": {
+    "gate_sensing.limit_sensed": null,
+    "gate_sensing.early_signal": "lab",
+    "gate_sensing.response": "lab",
+    "gate_sensing.lead_time": "lab",
+    "functional_intelligence.adapts": "mixed",
+    "functional_intelligence.signals": "lab",
+    "functional_intelligence.responds_to_other": null,
+    "functional_intelligence.changes_environment": null,
+    "functional_intelligence.co_adapts": null
+  },
+  "metadata": {
+    "status": "OBSERVED where a source is named, DERIVED where marked; new record, not yet reviewed by a second family",
+    "added": "2026-12-29",
+    "shutdown_sequence": [
+      {
+        "order": 1,
+        "when": "autumn, before any ice",
+        "event": "Liver glycogen is stocked and urea builds up in the blood. In Alaska the glycogen store rises 233%, paid for by fat body and muscle. Ohio frogs stock much less.",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, do Amaral MC, Rosendale AJ, et al. (2013) Hibernation physiology, freezing adaptation and extreme freeze tolerance in a northern population of the wood frog. J Exp Biol 216(Pt 18):3461-73. doi:10.1242/jeb.089342. PMID 23966588 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 2,
+        "when": "cooling, about +1 C, before ice",
+        "event": "A small pulse of CO2 output, 104 +/- 17 microlitres per frog. The source reads it as preparation.",
+        "status": "OBSERVED",
+        "source": [
+          "Sinclair BJ, Stinziano JR, Williams CM, et al. (2013) Real-time measurement of metabolic rate during freezing and thawing of the wood frog, Rana sylvatica: implications for overwinter energy use. J Exp Biol 216(Pt 2):292-302. doi:10.1242/jeb.076331. PMID 23255194 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 3,
+        "when": "ice starts, at the skin",
+        "event": "Contact with frozen or nucleating soil starts ice across the permeable skin. This is the trigger. No glucose is made ahead of it.",
+        "status": "OBSERVED",
+        "source": [
+          "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]",
+          "Larson DJ, Barnes BM (2016) Cryoprotectant Production in Freeze-Tolerant Wood Frogs Is Augmented by Multiple Freeze-Thaw Cycles. Physiol Biochem Zool 89(4):340-6. doi:10.1086/687305. PMID 27327184 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Costanzo JP, Bayuk JM, Lee RE (1999) Inoculative freezing by environmental ice nuclei in the freeze-tolerant wood frog, Rana sylvatica. J Exp Zool 284(1):7-14. doi:10.1002/(sici)1097-010x(19990615)284:1<7::aid-jez2>3.0.co;2-4. PMID 10368930 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 4,
+        "when": "within 1 minute of ice",
+        "event": "Heart rate nearly doubles, to about 8 beats per minute. Latent heat warms the body by 1.7 C.",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 5,
+        "when": "within 2 to 4 minutes of ice",
+        "event": "Liver cAMP doubles and active protein kinase A rises 6-fold by 2 minutes. Glucose is already up in liver and blood by 4 minutes.",
+        "status": "OBSERVED",
+        "source": [
+          "Holden CP, Storey KB (1996) Signal transduction, second messenger, and protein kinase responses during freezing exposures in wood frogs. Am J Physiol 271(5 Pt 2):R1205-11. doi:10.1152/ajpregu.1996.271.5.R1205. PMID 8945955 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 6,
+        "when": "first hours",
+        "event": "Ice moves from the outside inward. The pattern of glucose suggests outer vessels close down, with flow kept open to liver, heart and brain for as long as possible. Organs give up water.",
+        "status": "OBSERVED",
+        "source": [
+          "Rubinsky B, Wong ST, Hong JS, et al. (1994) 1H magnetic resonance imaging of freezing and thawing in freeze-tolerant frogs. Am J Physiol 266(6 Pt 2):R1771-7. doi:10.1152/ajpregu.1994.266.6.R1771. PMID 8024027 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Storey KB (1987) Organ-specific metabolism during freezing and thawing in a freeze-tolerant frog. Am J Physiol 253(2 Pt 2):R292-7. doi:10.1152/ajpregu.1987.253.2.R292. PMID 3618830 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Costanzo JP, Reynolds AM, do Amaral MC, et al. (2015) Cryoprotectants and extreme freeze tolerance in a subarctic population of the wood frog. PLoS One 10(2):e0117234. doi:10.1371/journal.pone.0117234. PMID 25688861 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "order": 7,
+        "when": "after the first hour",
+        "event": "The heart slows.",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 8,
+        "when": "hours in, after surrounding ice has formed",
+        "event": "Liver and heart freeze late, once they are already surrounded by ice.",
+        "status": "OBSERVED",
+        "source": [
+          "Rubinsky B, Wong ST, Hong JS, et al. (1994) 1H magnetic resonance imaging of freezing and thawing in freeze-tolerant frogs. Am J Physiol 266(6 Pt 2):R1771-7. doi:10.1152/ajpregu.1994.266.6.R1771. PMID 8024027 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 9,
+        "when": "about 20 hours after ice starts",
+        "event": "The heart stops, near the end of ice formation. Frozen state: no heartbeat, no breathing, no movement, no measurable brain activity, up to about 65% of body water as ice.",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Hadj-Moussa H, Storey KB (2018) Micromanaging freeze tolerance: the biogenesis and regulation of neuroprotective microRNAs in frozen brains. Cell Mol Life Sci 75(19):3635-3647. doi:10.1007/s00018-018-2821-0. PMID 29681008 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      }
+    ],
+    "given_up": [
+      {
+        "what": "stored fuel",
+        "detail": "About two-thirds of liver glycogen in one freeze and nearly 95% after repeated cycles. Fat and muscle were spent in autumn to build it.",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Reynolds AM, do Amaral MC, et al. (2015) Cryoprotectants and extreme freeze tolerance in a subarctic population of the wood frog. PLoS One 10(2):e0117234. doi:10.1371/journal.pone.0117234. PMID 25688861 [full text read via PubMed Central 2026-12-29]",
+          "Costanzo JP, do Amaral MC, Rosendale AJ, et al. (2013) Hibernation physiology, freezing adaptation and extreme freeze tolerance in a northern population of the wood frog. J Exp Biol 216(Pt 18):3461-73. doi:10.1242/jeb.089342. PMID 23966588 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "what": "water in the organs",
+        "detail": "Up to one-half from muscle and two-thirds from liver.",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Reynolds AM, do Amaral MC, et al. (2015) Cryoprotectants and extreme freeze tolerance in a subarctic population of the wood frog. PLoS One 10(2):e0117234. doi:10.1371/journal.pone.0117234. PMID 25688861 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "what": "circulation, breathing and brain activity",
+        "detail": "All stop. Organs run without oxygen; lactate and alanine build up and are cleared on thaw.",
+        "status": "OBSERVED",
+        "source": [
+          "Hadj-Moussa H, Storey KB (2018) Micromanaging freeze tolerance: the biogenesis and regulation of neuroprotective microRNAs in frozen brains. Cell Mol Life Sci 75(19):3635-3647. doi:10.1007/s00018-018-2821-0. PMID 29681008 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Storey KB (1987) Organ-specific metabolism during freezing and thawing in a freeze-tolerant frog. Am J Physiol 253(2 Pt 2):R292-7. doi:10.1152/ajpregu.1987.253.2.R292. PMID 3618830 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "what": "order of loss",
+        "detail": "The outside goes first and the core last. The core is delayed, not spared: it freezes too.",
+        "status": "OBSERVED",
+        "source": [
+          "Rubinsky B, Wong ST, Hong JS, et al. (1994) 1H magnetic resonance imaging of freezing and thawing in freeze-tolerant frogs. Am J Physiol 266(6 Pt 2):R1771-7. doi:10.1152/ajpregu.1994.266.6.R1771. PMID 8024027 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      }
+    ],
+    "restart_sequence": [
+      {
+        "order": 1,
+        "when": "thaw begins",
+        "event": "Thaw starts throughout the body, but the core organs melt faster than the outer ones.",
+        "status": "OBSERVED",
+        "source": [
+          "Rubinsky B, Wong ST, Hong JS, et al. (1994) 1H magnetic resonance imaging of freezing and thawing in freeze-tolerant frogs. Am J Physiol 266(6 Pt 2):R1771-7. doi:10.1152/ajpregu.1994.266.6.R1771. PMID 8024027 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 2,
+        "when": "within 1 hour of thaw",
+        "event": "Heartbeat returns first. Timing from a recording of a single frog.",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Layne JR, First MC (1991) Resumption of physiological functions in the wood frog (Rana sylvatica) after freezing. Am J Physiol 261(1 Pt 2):R134-7. doi:10.1152/ajpregu.1991.261.1.R134. PMID 1858939 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 3,
+        "when": "within 2 hours",
+        "event": "Nerve and leg muscle have their water back.",
+        "status": "OBSERVED",
+        "source": [
+          "Kling KB, Costanzo JP, Lee RE (1994) Post-freeze recovery of peripheral nerve function in the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 164(4):316-20. doi:10.1007/BF00346449. PMID 7962786 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 4,
+        "when": "after the heart, some frogs not yet at 3 to 4 hours",
+        "event": "Breathing and hindleg reflexes.",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, First MC (1991) Resumption of physiological functions in the wood frog (Rana sylvatica) after freezing. Am J Physiol 261(1 Pt 2):R134-7. doi:10.1152/ajpregu.1991.261.1.R134. PMID 1858939 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 5,
+        "when": "usually within 5 hours",
+        "event": "The sciatic nerve responds again, with a slight loss of excitability.",
+        "status": "OBSERVED",
+        "source": [
+          "Kling KB, Costanzo JP, Lee RE (1994) Post-freeze recovery of peripheral nerve function in the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 164(4):316-20. doi:10.1007/BF00346449. PMID 7962786 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 6,
+        "when": "8 hours, then 14 hours",
+        "event": "Leg withdrawal, then righting itself.",
+        "status": "OBSERVED",
+        "source": [
+          "Kling KB, Costanzo JP, Lee RE (1994) Post-freeze recovery of peripheral nerve function in the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 164(4):316-20. doi:10.1007/BF00346449. PMID 7962786 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 7,
+        "when": "16 to 24 hours",
+        "event": "Males can clasp a mate again. They still lose out to never-frozen males.",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Irwin JT, Lee RE (1997) Freezing impairment of male reproductive behaviors of the freeze-tolerant wood frog, Rana sylvatica. Physiol Zool 70(2):158-66. doi:10.1086/639568. PMID 9231388 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 8,
+        "when": "24 hours",
+        "event": "Normal behaviour and near-normal glycogen, glucose and lactate after one 36 hour freeze at -2 C.",
+        "status": "OBSERVED",
+        "source": [
+          "Irwin JT, Costanzo JP, Lee RE (2003) Postfreeze reduction of locomotor endurance in the freeze-tolerant wood frog, Rana sylvatica. Physiol Biochem Zool 76(3):331-8. doi:10.1086/374282. PMID 12905119 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 9,
+        "when": "60 hours and later",
+        "event": "Glucose in nerve and muscle is still raised at 60 hours.",
+        "status": "OBSERVED",
+        "source": [
+          "Kling KB, Costanzo JP, Lee RE (1994) Post-freeze recovery of peripheral nerve function in the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 164(4):316-20. doi:10.1007/BF00346449. PMID 7962786 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "order": 10,
+        "when": "96 hours and later",
+        "event": "Endurance is still 40% down. When it comes back: VOID.",
+        "status": "OBSERVED",
+        "source": [
+          "Irwin JT, Costanzo JP, Lee RE (2003) Postfreeze reduction of locomotor endurance in the freeze-tolerant wood frog, Rana sylvatica. Physiol Biochem Zool 76(3):331-8. doi:10.1086/374282. PMID 12905119 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      }
+    ],
+    "restart_cost": [
+      {
+        "what": "metabolic",
+        "detail": "As much CO2 after thaw as at the start of freezing (564 against 565 microlitres). Joules: VOID.",
+        "status": "OBSERVED",
+        "source": [
+          "Sinclair BJ, Stinziano JR, Williams CM, et al. (2013) Real-time measurement of metabolic rate during freezing and thawing of the wood frog, Rana sylvatica: implications for overwinter energy use. J Exp Biol 216(Pt 2):292-302. doi:10.1242/jeb.076331. PMID 23255194 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "what": "endurance",
+        "detail": "40% lower for at least 96 h, with more lactate during exercise.",
+        "status": "OBSERVED",
+        "source": [
+          "Irwin JT, Costanzo JP, Lee RE (2003) Postfreeze reduction of locomotor endurance in the freeze-tolerant wood frog, Rana sylvatica. Physiol Biochem Zool 76(3):331-8. doi:10.1086/374282. PMID 12905119 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "what": "breeding",
+        "detail": "Less searching for mates, no clasping for 16 to 24 h, and poor results against never-frozen males. Worse after harder freezes.",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Irwin JT, Lee RE (1997) Freezing impairment of male reproductive behaviors of the freeze-tolerant wood frog, Rana sylvatica. Physiol Zool 70(2):158-66. doi:10.1086/639568. PMID 9231388 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "what": "muscle",
+        "detail": "Two studies of isolated calf muscle disagree. One found no loss of force an hour after thaw. The other found reduced function, eased by urea.",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, First MC (1991) Resumption of physiological functions in the wood frog (Rana sylvatica) after freezing. Am J Physiol 261(1 Pt 2):R134-7. doi:10.1152/ajpregu.1991.261.1.R134. PMID 1858939 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Costanzo JP, Marjanovic M, Fincel EA, et al. (2008) Urea loading enhances postfreeze performance of frog skeletal muscle. J Comp Physiol B 178(3):413-20. doi:10.1007/s00360-007-0233-9. PMID 18084769 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "what": "tissue",
+        "detail": "Little oxidative damage. Cell proteins leak into the blood, presumably from broken cells. The liver raises immune, heat shock and antioxidant genes on thaw.",
+        "status": "OBSERVED",
+        "source": [
+          "Joanisse DR, Storey KB (1996) Oxidative damage and antioxidants in Rana sylvatica, the freeze-tolerant wood frog. Am J Physiol 271(3 Pt 2):R545-53. doi:10.1152/ajpregu.1996.271.3.R545. PMID 8853374 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Costanzo JP, Lee RE (2008) Urea loading enhances freezing survival and postfreeze recovery in a terrestrially hibernating frog. J Exp Biol 211(Pt 18):2969-75. doi:10.1242/jeb.019695. PMID 18775934 [abstract read via PubMed 2026-12-29; full text not read]",
+          "Alshwairikh YA, Skelly DK (2026) The transcriptomics and differential gene expression of freezing and thawing in a freeze-tolerant vertebrate. BMC Genomics 27(1):167. doi:10.1186/s12864-026-12535-y. PMID 41527028 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      }
+    ],
+    "completeness": {
+      "reading": "Partial over the hours and days measured. Structure mostly holds: at survivable temperatures nerve tissue looks little changed. Function comes back in stages, and at least one measure is still down when the longest test ended.",
+      "status": "DERIVED (basis: OBSERVED)",
+      "source": [
+        "Costanzo JP, Allenspach AL, Lee RE (1999) Electrophysiological and ultrastructural correlates of cryoinjury in sciatic nerve of the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 169(4-5):351-9. doi:10.1007/s003600050231. PMID 10466222 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Kling KB, Costanzo JP, Lee RE (1994) Post-freeze recovery of peripheral nerve function in the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 164(4):316-20. doi:10.1007/BF00346449. PMID 7962786 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Irwin JT, Costanzo JP, Lee RE (2003) Postfreeze reduction of locomotor endurance in the freeze-tolerant wood frog, Rana sylvatica. Physiol Biochem Zool 76(3):331-8. doi:10.1086/374282. PMID 12905119 [abstract read via PubMed 2026-12-29; full text not read]",
+        "Costanzo JP, Irwin JT, Lee RE (1997) Freezing impairment of male reproductive behaviors of the freeze-tolerant wood frog, Rana sylvatica. Physiol Zool 70(2):158-66. doi:10.1086/639568. PMID 9231388 [abstract read via PubMed 2026-12-29; full text not read]"
+      ],
+      "limits": "Conditions decide the answer: how cold, how fast, how long, which population. A bare statement that the animal survives freezing leaves all four out."
+    },
+    "measured_values": [
+      {
+        "quantity": "blood glucose, supercooled but not frozen",
+        "value": 1.66,
+        "unit": "umol/ml",
+        "uncertainty": 0.44,
+        "conditions": "controls with no ice",
+        "status": "OBSERVED",
+        "source": [
+          "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "blood glucose, frozen",
+        "value": 181,
+        "unit": "umol/ml",
+        "uncertainty": 16,
+        "conditions": "same study",
+        "status": "OBSERVED",
+        "source": [
+          "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "blood glucose 4 minutes after ice starts",
+        "value": 16,
+        "unit": "umol/ml",
+        "conditions": "same study",
+        "status": "OBSERVED",
+        "source": [
+          "Storey JM, Storey KB (1985) Triggering of cryoprotectant synthesis by the initiation of ice nucleation in the freeze tolerant frog, Rana sylvatica. J Comp Physiol B 156:191-195. doi:10.1007/BF00695773 [publisher abstract read 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "liver cAMP rise by 2 minutes after ice starts",
+        "value": 2,
+        "unit": "fold",
+        "conditions": "frozen at -2.5 C",
+        "status": "OBSERVED",
+        "source": [
+          "Holden CP, Storey KB (1996) Signal transduction, second messenger, and protein kinase responses during freezing exposures in wood frogs. Am J Physiol 271(5 Pt 2):R1205-11. doi:10.1152/ajpregu.1996.271.5.R1205. PMID 8945955 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "heart stops after ice starts",
+        "value": 20,
+        "unit": "h",
+        "conditions": "approximate; nonlethal freeze",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, Lee RE, Heil TL (1989) Freezing-induced changes in the heart rate of wood frogs (Rana sylvatica). Am J Physiol 257(5 Pt 2):R1046-9. doi:10.1152/ajpregu.1989.257.5.R1046. PMID 2589531 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "CO2 released at the start of freezing",
+        "value": 565,
+        "unit": "ul per frog per event",
+        "uncertainty": 85,
+        "conditions": "flow-through respirometry",
+        "status": "OBSERVED",
+        "source": [
+          "Sinclair BJ, Stinziano JR, Williams CM, et al. (2013) Real-time measurement of metabolic rate during freezing and thawing of the wood frog, Rana sylvatica: implications for overwinter energy use. J Exp Biol 216(Pt 2):292-302. doi:10.1242/jeb.076331. PMID 23255194 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "CO2 released after thaw",
+        "value": 564,
+        "unit": "ul per frog per event",
+        "uncertainty": 75,
+        "conditions": "read by the source as re-establishing balance and repair",
+        "status": "OBSERVED",
+        "source": [
+          "Sinclair BJ, Stinziano JR, Williams CM, et al. (2013) Real-time measurement of metabolic rate during freezing and thawing of the wood frog, Rana sylvatica: implications for overwinter energy use. J Exp Biol 216(Pt 2):292-302. doi:10.1242/jeb.076331. PMID 23255194 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "CO2 released before ice, at +1 C",
+        "value": 104,
+        "unit": "ul per frog per event",
+        "uncertainty": 17,
+        "conditions": "read by the source as preparation",
+        "status": "OBSERVED",
+        "source": [
+          "Sinclair BJ, Stinziano JR, Williams CM, et al. (2013) Real-time measurement of metabolic rate during freezing and thawing of the wood frog, Rana sylvatica: implications for overwinter energy use. J Exp Biol 216(Pt 2):292-302. doi:10.1242/jeb.076331. PMID 23255194 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "freeze and thaw cycles predicted in one winter",
+        "value": 23,
+        "unit": "cycles",
+        "conditions": "upper figure, modelled from one site's microclimate, not counted in frogs",
+        "status": "OBSERVED",
+        "source": [
+          "Sinclair BJ, Stinziano JR, Williams CM, et al. (2013) Real-time measurement of metabolic rate during freezing and thawing of the wood frog, Rana sylvatica: implications for overwinter energy use. J Exp Biol 216(Pt 2):292-302. doi:10.1242/jeb.076331. PMID 23255194 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "survival by cooling rate, survived",
+        "value": [
+          -0.16,
+          -0.18
+        ],
+        "unit": "C per hour",
+        "conditions": "cooled to -2.5 C",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Lee RE, Wright MF (1991) Effect of cooling rate on the survival of frozen wood frogs, Rana sylvatica. J Comp Physiol B 161(3):225-9. doi:10.1007/BF00262302. PMID 1939737 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "survival by cooling rate, deaths occurred",
+        "value": [
+          -0.3,
+          -1.03,
+          -1.17
+        ],
+        "unit": "C per hour",
+        "conditions": "cooled to -2.5 C; survivors took longer and had passing nerve and muscle injury; some of the dead had dying skin and burst vessels",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Lee RE, Wright MF (1991) Effect of cooling rate on the survival of frozen wood frogs, Rana sylvatica. J Comp Physiol B 161(3):225-9. doi:10.1007/BF00262302. PMID 1939737 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "cooling rate in the wild in Alaska, survived",
+        "value": [
+          -0.35,
+          -1.6
+        ],
+        "unit": "C per hour",
+        "conditions": "range; frogs had been through several freeze and thaw cycles first",
+        "status": "OBSERVED",
+        "source": [
+          "Larson DJ, Barnes BM (2016) Cryoprotectant Production in Freeze-Tolerant Wood Frogs Is Augmented by Multiple Freeze-Thaw Cycles. Physiol Biochem Zool 89(4):340-6. doi:10.1086/687305. PMID 27327184 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "recovered after -2.5 C, -5.0 C, -7.5 C",
+        "value": [
+          100,
+          71,
+          0
+        ],
+        "unit": "percent of frogs",
+        "conditions": "Northwest Territories frogs; recovery judged within 14 h",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Allenspach AL, Lee RE (1999) Electrophysiological and ultrastructural correlates of cryoinjury in sciatic nerve of the freeze-tolerant wood frog, Rana sylvatica. J Comp Physiol B 169(4-5):351-9. doi:10.1007/s003600050231. PMID 10466222 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "lowest temperature survived",
+        "value": -16,
+        "unit": "C",
+        "conditions": "Alaska frogs, winter-conditioned, in the lab",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, do Amaral MC, Rosendale AJ, et al. (2013) Hibernation physiology, freezing adaptation and extreme freeze tolerance in a northern population of the wood frog. J Exp Biol 216(Pt 18):3461-73. doi:10.1242/jeb.089342. PMID 23966588 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "survival after 28 days frozen at -1.5 C",
+        "value": 50,
+        "unit": "percent",
+        "conditions": "autumn juveniles; 3 and 9 days were readily tolerated",
+        "status": "OBSERVED",
+        "source": [
+          "Layne JR, Costanzo JP, Lee RE (1998) Freeze duration influences postfreeze survival in the frog Rana sylvatica. J Exp Zool 280(2):197-201. doi:None. PMID 9433805 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "survival after a whole winter frozen",
+        "value": 100,
+        "unit": "percent, N = 18",
+        "conditions": "Interior Alaska, natural sites; 193 +/- 11 days frozen, average minimum -14.6 C",
+        "status": "OBSERVED",
+        "source": [
+          "Larson DJ, Middle L, Vu H, et al. (2014) Wood frog adaptations to overwintering in Alaska: new limits to freezing tolerance. J Exp Biol 217(Pt 12):2193-200. doi:10.1242/jeb.101931. PMID 24737762 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "winter survival under natural snow",
+        "value": 75.3,
+        "unit": "percent",
+        "conditions": "unusually cold winter; odds of surviving with snow removed were 21.6% of that",
+        "status": "OBSERVED",
+        "source": [
+          "O'Connor JH, Rittenhouse TA (2016) Snow cover and late fall movement influence wood frog survival during an unusually cold winter. Oecologia 181(3):635-44. doi:10.1007/s00442-015-3450-z. PMID 26497126 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "loss of endurance after thaw",
+        "value": 40,
+        "unit": "percent",
+        "conditions": "one 36 h freeze at -2 C, treadmill to exhaustion, against unfrozen controls; still present at 96 h",
+        "status": "OBSERVED",
+        "source": [
+          "Irwin JT, Costanzo JP, Lee RE (2003) Postfreeze reduction of locomotor endurance in the freeze-tolerant wood frog, Rana sylvatica. Physiol Biochem Zool 76(3):331-8. doi:10.1086/374282. PMID 12905119 [abstract read via PubMed 2026-12-29; full text not read]"
+        ]
+      },
+      {
+        "quantity": "liver glycogen used, repeated cycles",
+        "value": 95,
+        "unit": "percent, nearly",
+        "conditions": "three cycles, then -8 C; Alaska frogs",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Reynolds AM, do Amaral MC, et al. (2015) Cryoprotectants and extreme freeze tolerance in a subarctic population of the wood frog. PLoS One 10(2):e0117234. doi:10.1371/journal.pone.0117234. PMID 25688861 [full text read via PubMed Central 2026-12-29]"
+        ]
+      },
+      {
+        "quantity": "organ water given up",
+        "value": "one-half in muscle, two-thirds in liver",
+        "unit": "fraction, up to",
+        "conditions": "freezing to -8 C or -16 C",
+        "status": "OBSERVED",
+        "source": [
+          "Costanzo JP, Reynolds AM, do Amaral MC, et al. (2015) Cryoprotectants and extreme freeze tolerance in a subarctic population of the wood frog. PLoS One 10(2):e0117234. doi:10.1371/journal.pone.0117234. PMID 25688861 [full text read via PubMed Central 2026-12-29]"
+        ]
+      }
+    ],
+    "void": [
+      {
+        "slot": "completeness: memory, learning or recognition after thaw",
+        "why": "No study found. Whether anything learned before freezing is kept is not known from the sources searched."
+      },
+      {
+        "slot": "completeness: when endurance returns to normal",
+        "why": "Still 40% down at the last test, 96 h. No later test read."
+      },
+      {
+        "slot": "completeness: performance over many cycles, winters or a lifetime",
+        "why": "Survival has been counted after three cycles and after one winter. How well a frog performs after many has not been found."
+      },
+      {
+        "slot": "completeness: field survivors",
+        "why": "The 18 Alaska frogs were alive in spring. What they could do then is not in the abstract."
+      },
+      {
+        "slot": "restart cost in joules",
+        "why": "Only CO2 volume is given. Converting needs the fuel mix, which the source assumed and did not measure."
+      },
+      {
+        "slot": "how far ahead of tissue damage the signal arrives",
+        "why": "Not measured. The 20 h figure is ice onset to heart stop, not to damage."
+      },
+      {
+        "slot": "the sensor itself",
+        "why": "How ice at the skin becomes a signal at the liver is open. Liver cells alone do not respond to cold or freezing; adrenaline-type receptors and cell shrinkage are candidates (Hemmings 1994, PMID 7736347; Churchill 1993, PMID 8285273; abstracts read)."
+      },
+      {
+        "slot": "patterns",
+        "why": "Each item needs an efficiency_factor. No source read gives an efficiency with a boundary and units."
+      },
+      {
+        "slot": "entropy_profile",
+        "why": "Stability, adaptability and archetype are ratings. No source read rates them."
+      },
+      {
+        "slot": "primary_optimizations, synergies",
+        "why": "No source read names what the animal is optimized for. Links carry the relations that are proposed."
+      }
+    ],
+    "species_scope": "Rana sylvatica only. The American toad, Bufo americanus, was killed by 24 h of freezing in the same study in which four frog species survived.",
+    "species_scope_source": [
+      "Storey KB, Storey JM (1986) Freeze tolerance and intolerance as strategies of winter survival in terrestrially-hibernating amphibians. Comp Biochem Physiol A Comp Physiol 83(4):613-7. doi:10.1016/0300-9629(86)90699-7. PMID 2870854 [abstract read via PubMed 2026-12-29; full text not read]"
+    ],
+    "numbers": "No efficiency number is stated. None was found in the sources read."
+  }
+}
