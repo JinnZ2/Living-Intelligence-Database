@@ -1,0 +1,219 @@
+{
+  "record": "WEEKLY_INTAKE_MACHINE_READING",
+  "status": "PROPOSED; MACHINE_READ_NOT_REVIEWED. Not an owner decision; no claim_support or number_support is written.",
+  "intake": "intake/weekly/2026-12-28/intake.json",
+  "intake_sha256": "80cacda226acb9d51c37f8fda37c4c26452f5ece8fe1b13b60b58dcb03612dd4",
+  "intake_branch": "intake/weekly-2026-12-28",
+  "intake_branch_sha": "5997c555799115521efacff2b797d6bf21d0b2bc",
+  "issue": 61,
+  "reader": "Grok Bot, Cursor cloud agent",
+  "model": "unknown",
+  "date": "2026-12-30",
+  "reading_state": "MACHINE_READ_NOT_REVIEWED",
+  "scope": "Kept candidate abstract read from Europe PMC REST and PubMed. Full text was not opened. Removed records checked against snapshots and earlier intake.json files on main.",
+  "limits": "One machine reader. Relevance is not claim_support. intake.json, intake.md, and snapshots/ are unchanged. Model: unknown.",
+  "summary": {
+    "candidates": 1,
+    "relevance": {
+      "RELEVANT": 0,
+      "PARTIAL": 1,
+      "NOT_RELEVANT": 0
+    },
+    "dispositions": {
+      "REJECT": 1
+    },
+    "strict_relevant": 0,
+    "stub_verdicts": {
+      "HX1": "FALSIFIER_MET",
+      "HX3": "FALSIFIER_MET",
+      "HX4": "FALSIFIER_NOT_MET"
+    },
+    "removed_confirmed": {
+      "F1 NO_ABSTRACT": 2,
+      "F4 SEEN_IN_EARLIER_INTAKE": 9
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "C:43238527:MY:phosphorus_transfer_efficiency",
+      "work": "43238527",
+      "pmid": "43238527",
+      "pmcid": "PMC13907510",
+      "doi": "10.3390/jof12120959",
+      "title": "Phosphorus Supply and Mycorrhizal Inoculation Affect Selenium Accumulation and the Plant-to-Soil Selenium Ratio in Maize on a Calcareous Soil.",
+      "query_id": "my_phosphorus",
+      "touches": "MY.phosphorus_transfer_efficiency",
+      "field_value_on_entity": 0.85,
+      "field_definition": "Fraction of radiotracer-labeled phosphorus mobilized from mineral soil by mycorrhizal hyphae that reaches host plant roots within 72 hours, measured under field-comparable pot conditions.",
+      "abstract_sha256_intake": "6743cc0968ca26ce5ed5954b66a599ac5a8f859bc2902f8467b688507a9e0bbd",
+      "abstract_sha256_europepmc_2026-12-30": "6743cc0968ca26ce5ed5954b66a599ac5a8f859bc2902f8467b688507a9e0bbd",
+      "abstract_read": true,
+      "abstract_sources": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43238527%20AND%20SRC:MED&resultType=core&format=json",
+        "https://pubmed.ncbi.nlm.nih.gov/43238527/",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43238527&rettype=abstract&retmode=xml"
+      ],
+      "abstract_verbatim_europepmc": "Agronomic selenium (Se) biofortification is least efficient on calcareous soils, where selenite sorbs faster than roots absorb it. Phosphorus (P) supply and arbuscular mycorrhizal fungi (AMF) are proposed remedies, but whether they act on the same component is unresolved. Maize, with or without <i>Diversispora eburnea</i>, was grown for two months on an alkaline soil in a 2 × 2 × 2 design (P 0/50, Se 0/1 mg kg<sup>-1</sup>; <i>n</i> = 5), with the Se budget quantified against the input. The two levers affected Se acquisition and the plant-to-soil Se ratio differently, with the fungal effect being conditional on P. P governed acquisition, raising dry weight 3.7-fold and shoot Se content 4.2-fold. AMF altered the plant-to-soil Se ratio: whole-plant bioconcentration rose 18.1% (<i>p</i> = 0.005), whereas shoot Se concentration and root-to-shoot transfer did not. With P supplied, inoculated plants removed 18.4% less Se and had root P 27.5% lower, consistent with P dependence. Se shortened root length by 34.3% without detectable shoot biomass cost and shifted GRSP between operationally defined fractions. At harvest, 77.5-95.1% of Se input remained in soil and removal never exceeded 5.6% (recovery 92.0 ± 2.6%); here, adding the fungus did not make up for the absence of P supply.",
+      "quotes": [
+        {
+          "quote": "Phosphorus (P) supply and arbuscular mycorrhizal fungi (AMF) are proposed remedies, but whether they act on the same component is unresolved.",
+          "source": "Europe PMC abstract, PMID 43238527, DOI 10.3390/jof12120959",
+          "note": "Query-term sentence. Not claim_support."
+        },
+        {
+          "quote": "AMF altered the plant-to-soil Se ratio: whole-plant bioconcentration rose 18.1% (<i>p</i> = 0.005), whereas shoot Se concentration and root-to-shoot transfer did not.",
+          "source": "Europe PMC abstract, PMID 43238527, DOI 10.3390/jof12120959",
+          "note": "Root-to-shoot transfer here is selenium. Not claim_support."
+        },
+        {
+          "quote": "With P supplied, inoculated plants removed 18.4% less Se and had root P 27.5% lower, consistent with P dependence.",
+          "source": "Europe PMC abstract, PMID 43238527, DOI 10.3390/jof12120959",
+          "note": "Root P contrast, not the 72-hour radiotracer fraction. Not claim_support."
+        },
+        {
+          "quote": "At harvest, 77.5-95.1% of Se input remained in soil and removal never exceeded 5.6% (recovery 92.0 ± 2.6%)",
+          "source": "Europe PMC abstract, PMID 43238527, DOI 10.3390/jof12120959",
+          "note": "The ± belongs to Se recovery. Not claim_support."
+        }
+      ],
+      "what_the_work_measured": "Two-month maize pot experiment on alkaline/calcareous soil, with or without Diversispora eburnea, crossing P and Se supply. Named outcomes are Se acquisition, plant-to-soil Se ratio, dry weight, shoot Se, bioconcentration, root-to-shoot Se transfer, Se removal, root P, root length, GRSP fractions, and Se recovery.",
+      "relevance": "PARTIAL",
+      "reason": "AMF and P supply are experimental factors, and root P is named. The measured budget is selenium. No radiotracer, no 72-hour window, no phosphorus transfer fraction. The field value 0.85 is scoped to ectomycorrhizal networks in temperate forest soils; this work is AMF in maize.",
+      "disposition": "REJECT",
+      "reading_state": "MACHINE_READ_NOT_REVIEWED",
+      "claim_support": null,
+      "number_support": null,
+      "stubs": {
+        "HX1": {
+          "stub_id": "H:HX1:C:43238527:MY:phosphorus_transfer_efficiency",
+          "verdict": "FALSIFIER_MET",
+          "reason": "Named numbers are Se and growth quantities, plus design factors P 0/50 and Se 0/1 mg kg-1. None is the 72-hour radiotracer phosphorus fraction defined by the field."
+        },
+        "HX3": {
+          "stub_id": "H:HX3:C:43238527:MY:phosphorus_transfer_efficiency",
+          "verdict": "FALSIFIER_MET",
+          "reason": "The only ± is recovery 92.0 ± 2.6%, attached in the abstract to the Se budget at harvest."
+        },
+        "HX4": {
+          "stub_id": "H:HX4:C:43238527:MY:phosphorus_transfer_efficiency",
+          "verdict": "FALSIFIER_NOT_MET",
+          "reason": "Phosphorus supply is named, and the abstract says the fungal effect is conditional on P. soil_phosphorus_availability is a declared dependency of MY.phosphorus_transfer_efficiency. The direction in the abstract is condition to plant/AMF outcome. This does not by itself support a BIOSPHERE record edit."
+        }
+      }
+    }
+  ],
+  "removed": [
+    {
+      "title": "Functional hydrogel dressings for skin wound healing: from materials to clinical translation",
+      "ingested_id": "PMC13898831",
+      "source": "PMC",
+      "pmid": null,
+      "doi": null,
+      "reason_intake": "F1 NO_ABSTRACT",
+      "snapshot": "intake/weekly/2026-12-28/snapshots/be_comb_geometry.json",
+      "abstract_in_snapshot": false,
+      "confirmation": "F1 holds for the ingested PMC record: abstractText is absent.",
+      "live_note": "Europe PMC title search on 2026-12-30 also returns MED PMID 43237058, DOI 10.1093/burnst/tkag080, which carries an abstract. That MED record is not the ingested hit and is not added as a candidate here."
+    },
+    {
+      "title": "Bumble bee workers adopt new roles and reshape social networks after queen loss.",
+      "pmid": "43187701",
+      "doi": "10.1038/s42003-026-10795-8",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43187701:BE:collective_thermoregulation",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Ammonium-nitrogen coupled with phosphorus uptake and transport in the arbuscular fungus–cotton symbiotic system",
+      "pmid": null,
+      "doi": "10.64898/2026.12.15.774109",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "confirmation": "F4 holds: the DOI is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Root Exudation and Beneficial Microbes in the Rhizosphere.",
+      "pmid": "43210313",
+      "doi": "10.1007/978-1-0716-5803-1_19",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43210313:MY:phosphorus_transfer_efficiency",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Mixed inoculation with arbuscular mycorrhizal fungi alleviates drought stress and improves alfalfa forage quality, photosynthesis and nutrient absorption.",
+      "pmid": "43201009",
+      "doi": "10.3389/fpls.2026.1971832",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43201009:MY:phosphorus_transfer_efficiency",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Water uptake by arbuscular mycorrhizal extraradical hyphae: Important or not?",
+      "pmid": "43204913",
+      "doi": "10.1016/j.micres.2026.128882",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43204913:ROOT_NET:water_uptake_efficiency",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Spatio-temporal variation of deep soil water use patterns of dominant understory herbaceous plants in subtropical forests with seasonal drought.",
+      "pmid": "43206679",
+      "doi": "10.1186/s12870-026-09961-1",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43206679:ROOT_NET:water_uptake_efficiency",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Genome‑wide identification, evolutionary dynamics, and functional characterization of the CsOSCA gene family in tea plants.",
+      "pmid": "43187994",
+      "doi": "10.1186/s12870-026-09962-0",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43187994:ROOT_NET:water_uptake_efficiency",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Tomato crop monitoring through LoRaWAN IoT devices: the dataset of a three-year long testbed.",
+      "pmid": "43217083",
+      "doi": "10.1016/j.dib.2026.113505",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43217083:ROOT_NET:water_uptake_efficiency",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "Marine holobionts: a model arena for host-microbe biology, from ecosystem function to biotechnology.",
+      "pmid": "43202190",
+      "doi": "10.1093/sumbio/qvag045",
+      "reason_intake": "F4 SEEN_IN_EARLIER_INTAKE",
+      "earlier_intake": "intake/weekly/2026-12-21/intake.json",
+      "earlier_candidate_id": "C:43202190:BIOSPHERE:-",
+      "confirmation": "F4 holds: the work is a candidate in the 2026-12-21 intake."
+    },
+    {
+      "title": "How microbes could sustain life on the moon",
+      "ingested_id": "PMC13898394",
+      "source": "PMC",
+      "pmid": null,
+      "doi": null,
+      "reason_intake": "F1 NO_ABSTRACT",
+      "snapshot": "intake/weekly/2026-12-28/snapshots/biosphere_recycling.json",
+      "abstract_in_snapshot": false,
+      "confirmation": "F1 holds for the ingested PMC record: abstractText is absent.",
+      "live_note": "Europe PMC title search on 2026-12-30 also returns MED PMID 43236736, DOI 10.1093/femsml/uqag044, which carries an abstract. That MED record is not the ingested hit and is not added as a candidate here."
+    }
+  ],
+  "proposed_ontology_edits": [],
+  "rejected_candidates": [
+    {
+      "work": "43238527",
+      "doi": "10.3390/jof12120959",
+      "reason": "Abstract measures selenium biofortification on a calcareous soil. It does not report the 72-hour radiotracer phosphorus fraction defined by MY.phosphorus_transfer_efficiency."
+    }
+  ]
+}
